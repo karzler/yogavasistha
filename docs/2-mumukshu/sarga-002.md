@@ -97,6 +97,7 @@
 
 **Pointers for Reflection:**
 
+- **The golden line of the Yoga Vasiṣṭha — its definition of mokṣa.** <span class="parallel">वासनातानवं राम मोक्ष इत्युच्यते बुधैः</span>: mokṣa is वासना-तानव, the thinning of vāsanā; bandha is पदार्थ-वासना-दार्ढ्य, the hardening of vāsanā for objects. Worth learning by heart. Every other teaching of the text — inquiry, effort, good company, the stilling of the mind — serves this one measure (compare 1.16.26: sukha and duḥkha belong to vāsanā, not to circumstance; and 2.1.36: bound by one's own saṅkalpa, freed in its absence).
 - **A working definition of mokṣa.** Not a distant event after death, but a direction one can measure now: are one's tendencies thinning or hardening? This verse is one of the most practical in the whole text.
 - **The Buddha** gives the same measure: *rāgakkhayo dosakkhayo mohakkhayo — idaṃ vuccati nibbānaṃ* — *the wearing away of greed, hatred and delusion — this is called nibbāna* (Saṃyutta Nikāya 38.1).
 
