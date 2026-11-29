@@ -818,6 +818,8 @@
 
 - **निर्विकल्प समाधि.** Absorption without any mental construction (विकल्प) — the opposite of the स्वविकल्प that creates saṃsāra (2.1.33).
 - **A lamp without oil.** Not violently put out; it goes quiet when the fuel ends. This is the literal sense of *nirvāṇa*. The Buddha's disciples said of the liberated: *nibbanti dhīrā yathāyaṃ padīpo* — *the wise go out like this lamp* (Ratana Sutta).
+- **What happens in nirvikalpa samādhi.** It is the continuity of one thought for a long time — so unbroken that the holder, the knower, of the thought disappears. The doer is absorbed into the deed; the meditator (ध्याता) is absorbed into the meditated (ध्येय). Only meditation (ध्यान) is there. The triad of meditator, meditation and meditated — the त्रिपुटी — collapses into one. Patañjali: <span class="parallel">तदेवार्थमात्रनिर्भासं स्वरूपशून्यमिव समाधिः</span> — *when that same meditation shines as the object alone, as if empty of its own form, it is samādhi* (Yoga Sūtra 3.3).
+- **Not the stone-like samādhi.** This is not the blank, forced stillness Vasiṣṭha warns against (3.1.36–40). There, the seer sits suppressed, and the world returns on rising. Here, the knower merges in what is known, and Śuka comes to rest in the Self — the lamp does not go dark, it goes quiet.
 
 ## Verse 2.1.45 { #2-1-45 }
 
