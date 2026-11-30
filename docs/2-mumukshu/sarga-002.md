@@ -356,15 +356,15 @@
 ## Verse 2.2.20 { #2-2-20 }
 
 <p class="shloka">
-तज्ज्ञानं स च शास्त्रार्थस्त्वद्वैदग्ध्यमनिन्दितम् ।<br>
+तज्ज्ञानं स च शास्त्रार्थस्तद्वैदग्ध्यमनिन्दितम् ।<br>
 सच्छिष्याय विरक्ताय साधो यदुपदिश्यते ॥ २.२.२० ॥
 </p>
 
 <p class="anvaya">
-साधो (O good one), यत् (when) सत्-शिष्याय विरक्ताय उपदिश्यते (it is taught to a good, dispassionate student) — तत् ज्ञानं (that is knowledge), सः च शास्त्र-अर्थः (that is the meaning of scripture), त्वत्-वैदग्ध्यम् अनिन्दितम् (that is your blameless skill).
+साधो (O good one), यत् (when) सत्-शिष्याय विरक्ताय उपदिश्यते (it is taught to a good, dispassionate student) — तत् ज्ञानं (that is knowledge), सः च शास्त्र-अर्थः (that is the meaning of scripture), तत् वैदग्ध्यम् अनिन्दितम् (that is blameless skill).
 </p>
 
-**Translation:** "Good sir, knowledge, the meaning of scripture and your own faultless skill are truly themselves only when they are taught to a worthy, dispassionate student."
+**Translation:** "Good sir, what is taught to a worthy, dispassionate student — that is knowledge, that is the meaning of scripture, that is faultless skill."
 
 **Pointers for Reflection:**
 
