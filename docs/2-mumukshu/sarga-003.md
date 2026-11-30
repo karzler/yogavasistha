@@ -11,6 +11,31 @@
     4. This Vyāsa is the tenth appearance of himself, and already liberated while living (2.3.26–2.3.31).
     5. Māyā has no end, but the knower stands unveiled, at peace (2.3.32–2.3.36).
 
+!!! note "Reflections: the foundations of Vedānta in this sarga"
+    Vasiṣṭha begins the teaching with Vedānta itself. This sarga is technical; if the following principles are clear, every verse becomes easy — otherwise all of it is hard.
+
+    **1. Three bodies, three states, one consciousness.** Everyone has three bodies — स्थूल, सूक्ष्म and कारण शरीर — and there is a fourth thing, चैतन्य. In jāgrat all three bodies are present; in svapna the subtle and causal; in suṣupti only the causal; and in the samādhi of knowledge even the causal body is negated. But caitanya is present in all of them. This is the method of अन्वय-व्यतिरेक: what persists through every state is distinct from what comes and goes.
+
+    **2. Consciousness has no deśa, kāla or vastu.** The caitanya of suṣupti is consciousness free of deśa, kāla and vastu — which is why there is ānanda there. If deśa, kāla and vastu were its own properties (धर्म), it could never let them go. The same consciousness is present in svapna, with the dream's place, time and objects superimposed (अध्यस्त, अध्यारोपित) on it. In jāgrat this is harder to see, but it is the same consciousness — the one of suṣupti has not "entered the body". Consciousness without deśa-kāla, and the deśa-kāla now seen, can be together only if this deśa-kāla is superimposed on that consciousness, as the dream's was. And if it had a shape it would need space, and the shape would be found in suṣupti; so it is beyond space: all-pervading.
+
+    **3. Adhyāsa — not āśraya.** Ordinarily things relate as आश्रय and आश्रित, support and supported: the body on the seat, the mike on the table. These can exist apart. But a film on a screen is not "supported" by the screen: without the screen there is no film. For this Vedānta coined other words — **अधिष्ठान** (substratum) and **अध्यस्त** (superimposed). अध्यास: अधि, "upon", and आस, "to set" — to set one thing upon another, imaginarily. Is the body on the five elements āśrita or adhyasta? Adhyasta: the shape cannot be taken out of the elements; it is the elements appearing as a shape. So too the pot on clay, the wave on water. (Hair on the head, by contrast, is āśrita: it can leave.) Āśraya and āśrita can be separate; the adhyasta can never be separate from the adhiṣṭhāna — *but the adhiṣṭhāna has no relation at all with the adhyasta.* The screen has no relation with the picture; the five elements have nothing to do with the body's height or breadth. The whole of Vedānta runs on this.
+
+    **4. The cosmic bodies: Virāṭ, Hiraṇyagarbha, Īśvara.** As the individual (व्यष्टि) has three bodies, so does the totality (समष्टि). The cosmic gross body, with consciousness as its upādhi, is **Virāṭ** — the one whose eyes are the sun and moon. The cosmic subtle body, with consciousness, is **Hiraṇyagarbha**. The cosmic causal body — called prakṛti, māyā and so on — with consciousness, is **Īśvara**. Behind all three, consciousness is there.
+
+    **5. The consciousness behind the individual and the cosmos is one.** Is the consciousness behind one's own three bodies different from the one behind the cosmos? "It is far away" — but to say "far" is already to put it in deśa. This is our usual problem: Īśvara is always "very far". If the two were different, each would need a boundary, where one ends and the other begins; a boundary needs space; and that space would need a third thing in which both shapes are seen — an infinite regress (अनवस्था दोष). So the consciousness that is the adhiṣṭhāna of the whole creation and the one that is the adhiṣṭhāna of the three bodies are one. Sṛṣṭi, sthiti and pralaya of the world all take place in that consciousness — and that is "I am", caitanya. The Kaivalya Upaniṣad: <span class="parallel">मय्येव सकलं जातं मयि सर्वं प्रतिष्ठितम् । मयि सर्वं लयं याति तद्ब्रह्माद्वयमस्म्यहम्</span> — *in me alone everything is born, in me everything rests, into me everything dissolves; I am that non-dual Brahman* (19).
+
+    **6. Pralaya is not a story.** Everything comes from avyakta to vyakta and returns from vyakta to avyakta. The whole body was once unmanifest in a single drop in the mother's womb; then slowly face, eyes and nose appear. Coming to a satsaṅga camp, the trip first existed as vṛtti — booking the ticket, the flight, the taxi — and before that, unmanifest, as a tendency towards such satsaṅga. The hall existed in the architect's mind before it was built. When the world exists in the form of vṛtti, with only jñāna-śakti and kriyā-śakti, that with consciousness is called Hiraṇyagarbha; the Nāsadīya Sūkta of the Ṛg Veda sings of this. And every night one goes into a mini-pralaya. The Gītā: <span class="parallel">अव्यक्तादीनि भूतानि व्यक्तमध्यानि भारत । अव्यक्तनिधनान्येव</span> (2.28); <span class="parallel">सर्वभूतानि कौन्तेय प्रकृतिं यान्ति मामिकाम् । कल्पक्षये पुनस्तानि कल्पादौ विसृजाम्यहम्</span> (9.7). Pralaya cannot be proved by pratyakṣa — one cannot video-record it, for in pralaya earth dissolves into water, water into fire, and so on — but it is known from śāstra, from reasoning (यथा पिण्डे तथा ब्रह्माण्डे: insect, bird and tree all sleep), and from experience. Science, which accepts only what perception shows, cannot accept it — as it does not accept the Ātmā.
+
+    **7. If the effect comes without the cause changing, the effect is mithyā.** *If any effect comes without changing the cause, the effect is an illusion.* What comes and goes in consciousness does not change consciousness; therefore it is mithyā. And what is mithyā is never separate from its cause; so the whole creation is consciousness.
+
+    **The four principles, in short:** (i) in the individual, three bodies and one consciousness, beyond deśa-kāla, in which the three bodies come and go — and it is pūrṇa; (ii) the same in the totality, and the two consciousnesses are one; (iii) what comes and goes in consciousness without changing it is mithyā; (iv) what is mithyā is not separate from its cause — so all is consciousness. Arrange these in the cupboard of the mind: thinking too has sequence and hierarchy.
+
+    **What is the use of all this?** The world troubles us, and we are ready to be troubled. The pūrṇa caitanya, poor thing, becomes "father", "mother", "a failure" — "I am very unhappy today." Is the consciousness that was in suṣupti not in you even now, while you are unhappy? "They pushed me out" — they can push the body; how will they push *you*? One heap of five elements pushed another; where did you come in between? "They scold me" — does the Ātmā have ears to hear it? <span class="parallel">न पुण्यं न पापं न सौख्यं न दुःखं न मन्त्रो न तीर्थं न वेदा न यज्ञाः । अहं भोजनं नैव भोज्यं न भोक्ता चिदानन्दरूपः शिवोऽहं शिवोऽहम्</span> (Nirvāṇa-ṣaṭkam). Relax for a while — but relax in consciousness, not in matter. Relaxing in matter returns as tension; relaxing in consciousness becomes realisation. The trip was wonderful, and the joy went when the matter went; but that in which one relaxes every night in suṣupti — relax in that.
+
+    **Do not make yourself a victim.** When a vṛtti comes, do not sympathise with it too much. We make ourselves victims — of prārabdha, of someone's behaviour — and the moment one takes oneself as a victim, one becomes the culprit. "Such was my fate" — how is fate yours? There are two options: either take it as Bhagavān and Bhagavān's līlā, and watch the līlā; or take yourself as caitanya and this as mithyā. Do not keep using ahaṅkāra's "why did this happen to me?" — it has no substance.
+
+    **Contemplate with eyes open.** We have fallen into the habit of saying anything at all about the aham: "I am bald" — as though "I" were the absence of hair on the head; "I am lame"; "today was a terrible day" — whose? Keep the sanity and sanctity of the aham. Do not close the eyes to meditate on this; with eyes open, repeat this reflection and let it percolate into the psyche: how can that aham be "I"? How can I be a husband, a wife — how can I be sukhī or duḥkhī?
+
 ## Verse 2.3.1 { #2-3-1 }
 
 <p class="shloka">
@@ -29,6 +54,7 @@
 
 - **For the peace of the world.** लोकशान्त्यर्थम् — the teaching was given from compassion, not for display. Śāntideva's whole work turns on the same wish: *may all beings be at peace*.
 - **At the beginning.** The knowledge is as old as creation. It is not a late philosophy but the original medicine for the original disease.
+- **Not original — and not meant to be.** Vasiṣṭha does not claim the knowledge as his own: "what the lotus-born Brahmā taught, that I tell you." Such is the humility and the style of these teachers. Nothing here is "original": truth is not original; truth remains one.
 
 ## Verse 2.3.2 { #2-3-2 }
 
@@ -66,6 +92,7 @@
 
 - **A sharp question.** If Śuka merged like a drop in the ocean (2.1.45), and Janaka said Śuka surpassed Vyāsa (2.1.39), is Vyāsa, sitting here in the hall, not free? Rāma thinks clearly and asks directly.
 - **Embodied and disembodied freedom.** Behind the question is a real issue: is liberation only at death (विदेहमुक्ति), or can one be free while living (जीवन्मुक्ति)? Vasiṣṭha answers in Sarga 4.
+- **Jīvanmukti and videhamukti.** Rāma raises his hand, as it were, with a doubt. One who knows "I am Brahman" while living in this body is जीवन्मुक्त; not receiving another body after the body falls, once knowledge has dawned, is विदेहमुक्ति. How then is Śuka released from the body, while Vyāsa — who appears in every kalpa — is only jīvanmukta? Vasiṣṭha will come back to this; first he lays the foundations (see the reflection above).
 
 ## Verse 2.3.4 { #2-3-4 }
 
@@ -119,6 +146,8 @@
 **Pointers for Reflection:**
 
 - **Past, present, future** — all beyond number. The ocean is one; the waves are endless. Against this background, one sage's state is a small matter — but Vasiṣṭha will show it is also no contradiction.
+- **Brahmāṇḍa-nikāya — not one universe.** त्रैलोक्यगणकोटयः: crores of three-world systems, clusters of universes — not just one. The Rāmacaritamānasa: <span class="parallel">ब्रह्मांड निकाया निर्मित माया रोम रोम प्रति बेद कहै</span> — *clusters of universes formed by māyā, in every pore of His body, says the Veda.* They cannot be counted; they are waves (तरङ्ग) in the ocean of the supreme awareness (पराम्भोधि).
+- **The conclusion already here.** The world is अध्यस्त, and this परम बोध is its अधिष्ठान. Grasp this carefully.
 
 ## Verse 2.3.7 { #2-3-7 }
 
@@ -156,6 +185,7 @@
 
 - **Death opens a world.** At death the being does not go anywhere; right where it is, a new world appears to it. The Gītā: <span class="parallel">यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेवरम् । तं तमेवैति कौन्तेय</span> — *whatever state one remembers on leaving the body, to that one goes* (8.6).
 - **Each a private world.** This is how the present worlds are countless: every dying being sees its own.
+- **यस्मिन् … तदेव — the key words of the verse.** Rāma asks: why bring in the present — creation happened once and is over? Vasiṣṭha: no; creation in the middle, now, is also going on in consciousness itself. It did not happen and go. The discourse reads the pair **यस्मिन् … तदेव इदम्** as relative and correlative — that *in which* creation arose, *that very same* is what is seen *now*. In grammar, when a relative pronoun (यः, यस्मिन्) is spoken, the correlative (सः, तत्) must follow, and the two are equated: "the boy who was seen there yesterday — that same one came here today." So too: the consciousness in which the world was born is this very one, seen now. It is not history. The screen from which the picture began is the very screen seen in the middle of the picture; every scene is only screen. <span class="parallel">ईशा वास्यमिदं सर्वं यत्किंच जगत्यां जगत्</span> — *all this, whatever moves in the world, is clothed in the Lord* (Īśa 1): whatever picture is seen, all of it is screen. The one who was the seer in suṣupti and in svapna is here now; he has not gone anywhere. (The words तदैवेदम् are also read as *tadā eva*, "at that very moment"; the discourse draws out the deeper sense.) Such things are missed in translation — which is why the original text is studied.
 
 ## Verse 2.3.9 { #2-3-9 }
 
@@ -244,6 +274,7 @@
 **Pointers for Reflection:**
 
 - **खपुष्प — the sky-flower.** A standard example in Indian logic of something wholly unreal. Yet it can be imagined vividly. So with the after-death world.
+- **"I shall die" — who will witness the death?** The world is like a dream-city or a sky-flower born of memory, and the person himself experiences "I am born", "I died". But who would be the witness of one's own death? We live in a very illusory world of statements about the "I".
 
 ## Verse 2.3.14 { #2-3-14 }
 
@@ -262,6 +293,12 @@
 
 - **How imagination becomes solid.** Repeated and unquestioned, a mental picture hardens into "the world". This is the process the whole text will unravel: घनता, solidification, and its reversal.
 - **The Buddha** said: *mano-pubbaṅgamā dhammā … manomayā* — *things are led by mind, made of mind* (Dhammapada 1).
+- **Three ākāśas — and where the jīva is.**
+    - **भूताकाश** — the space in which the four elements, earth, water, fire and air, are seen.
+    - **चित्ताकाश** — the space in which vṛttis come and go: the aham-vṛtti itself. The idam-vṛtti depends on the aham-vṛtti, and the aham-vṛtti is what is called mind. We say "it came into my mind", "the thought came first" — that is the cittākāśa. This is why Patañjali says चित्तवृत्तिनिरोधः, not चित्तनिरोधः: yoga is the stilling of the vṛttis.
+    - **चिदाकाश** — that in which the cittākāśa itself comes and goes. The aham goes away in suṣupti; but that from which it comes and into which it goes — our attention never goes there. We stay stuck in the cittākāśa.
+    - **The jīva** is the cittākāśa that, forgetting the cidākāśa, takes itself as "I" — and has married the idam-vṛtti. There the knot of the inert and the conscious (जड-चेतन-ग्रन्थि) is tied; there the jīva appears. In deep sleep there is neither bhūtākāśa nor cittākāśa — only cidākāśa. When the dream begins, a body comes with a mind in it, and the dreamer forgets the cidākāśa: "I am walking, eating, drinking; this is mine." That is the jīva of the dream — who forgot the cidākāśa, called the citta "I", and called what belongs to the citta "mine". The Kaivalya: <span class="parallel">स एव मायापरिमोहितात्मा शरीरमास्थाय करोति सर्वम्</span> — *he himself, deluded by māyā, taking on a body, does everything* (12).
+- **घनतां गतम्.** In that very consciousness both the subtle and the gross bodies arise and grow dense — solid; and the jīvākāśa appears in it, "this world, here".
 
 ## Verse 2.3.15 { #2-3-15 }
 
@@ -280,6 +317,7 @@
 
 - **Worlds within worlds, endlessly.** Each death opens a new world, in which another death opens another. This is saṃsāra seen from inside.
 - **Reading note.** The online text prints a corrupt word (जग्नेद्वा); read here as जातो वा, "or, being born", which fits the sense.
+- **From death to death.** That which is the substratum of creation and dissolution "experiences" birth and death, and imagines another world: "after I die, I shall not be here — eat your meals, don't worry; who knows where I will be." It stays there a while, then comes back — from one death into another.
 
 ## Verse 2.3.16 { #2-3-16 }
 
@@ -297,6 +335,7 @@
 **Pointers for Reflection:**
 
 - **The plantain stem.** Peel one layer and another appears, and another — and in the centre, nothing. A perfect image of worlds within minds within worlds, with no solid core.
+- **The plantain stem.** Peel a plantain stem, and layer after layer keeps coming; so one goes from one birth to the next.
 
 ## Verse 2.3.17 { #2-3-17 }
 
@@ -314,6 +353,7 @@
 **Pointers for Reflection:**
 
 - **Worlds without matter.** The after-death world has no elements, yet it is fully experienced. So experience does not need matter; it needs only mind. The question is then whether this waking world is any different — a question the Utpatti Prakaraṇa will press.
+- **The absolute level.** Now the teaching reaches the absolute: in truth there is no earth here, no water, no fire — the fourth principle: all of it is mithyā. Yet people have the bhrama of a world: through avidyā the whole show goes on. All this is being told at the very start.
 
 ## Verse 2.3.18 { #2-3-18 }
 

@@ -387,6 +387,16 @@
 
 - **The vessel matters.** Pure milk is spoiled by an unclean container. Teaching given to an unready mind is distorted — turned into pride, argument or excuse.
 - **The Gītā's caution:** <span class="parallel">इदं ते नातपस्काय नाभक्ताय कदाचन</span> — *this is never to be told to one without austerity or devotion* (18.67).
+- **Adhikāra — in the Sanskrit sense.** In Hindi, अधिकार means a "right". In Sanskrit it means something else: fitness, eligibility. The Karma-mīmāṃsā defines the अधिकारी by four marks — <span class="parallel">अर्थी समर्थो विद्वान् शास्त्रेणापर्युदस्तः</span>:
+    1. **अर्थी** — one who has the desire for it.
+    2. **समर्थ** — one who has the capacity to fulfil that desire; the inner equipment (antaḥkaraṇa) for it. Someone may want to drive a car but be too young; someone may wish to become a doctor without the capacity. Desire without yogyatā does not work.
+    3. **विद्वान्** — one who knows well the very thing desired.
+    4. **शास्त्रेणापर्युदस्तः** — not excluded by śāstra: what is desired must be in accord with scripture. *Just because one can do it does not mean one should.*
+- **Viśvāmitra's example.** Viśvāmitra could have killed the rākṣasas himself: he was once a kṣatriya, a great warrior, and it was he who gave Bhagavān Rāma the knowledge of weapons. Yet he went to Daśaratha to ask for Rāma. Why? A curse uttered in the middle of the yajña would have spoiled the yajña — anger must not arise. And he had gone beyond the kṣatriya; he now stood among the brahmarṣis, sattva in him had grown very high, and such work would have meant bringing rajas back. He had the desire and the capacity, but śāstra did not ask it of him: it asks the brāhmaṇa not to take up the work of arms, so as not to lower one whose adhikāra is higher — to study, teach and give knowledge. As a saint used to say: where diamonds can be mined, why dig out coal? There are many such things which śāstra forbids even to one who is arthī, samartha and vidvān.
+- **Adhikāra for Self-knowledge.** Here the arthī is one who wants ātmajñāna; to be samartha, two qualities must be strong — vairāgya and mumukṣutva. Nisargadatta Mahārāj, though not widely read in śāstra, stressed exactly these two, calling mumukṣutva *earnestness* (*I Am That*). If knowledge has not come even after śravaṇa, it means something was lacking in adhikāra. There is no need to be sad about it: sometimes adhikāra itself grows by listening, again and again.
+- **अशिष्याय अविरक्ताय — two different words.** Śiṣya and virakta are not the same. One may be virakta and not a śiṣya; one may be a śiṣya and not virakta.
+    - **शिष्य** comes from the root **शास्** — to rule, to instruct: the one who can be ruled, who can be guided. When told "stand up", he does not ask "why?" Two qualities make a śiṣya: obedience and humility. Brilliance is not required — the śiṣya may be slow, not sharp in speech or study — yet it is these who are the horses for the long race; Bhagavān gives the understanding: <span class="parallel">ददामि बुद्धियोगं तं येन मामुपयान्ति ते</span> (Gītā 10.10). Brilliance has its place in education; here obedience, humility, surrender and sacrifice are the foundation stones of spiritual life. A new student often applies his own mind where the Guru, who has seen far more of life, sees further; it is understood by doing, not by arguing.
+    - A gṛhastha may be a śiṣya without being very virakta: to him karmakāṇḍa is taught, not jñānakāṇḍa yet. One who is neither śiṣya nor virakta — for him this teaching is "out of syllabus".
 
 ## Verse 2.2.22 { #2-2-22 }
 
@@ -405,6 +415,8 @@
 
 - **Rest in the presence of the free.** The words of a teacher matter, but so does who speaks them. The Gītā uses the very same compound: <span class="parallel">वीतरागभयक्रोधा मन्मया मामुपाश्रिताः</span> — *free of passion, fear and anger, absorbed in Me* (4.10).
 - **Satsaṅga in a sentence.** Being near such people already calms the mind. Vasiṣṭha will praise this at length (2.16).
+- **गलितैनसः — whose stiffness has fallen away.** एनस् is usually "fault, sin"; in the discourse it is explained as **अकड़** — the stubborn stiffness that digs its heels in. Viśvāmitra tells Vasiṣṭha: in you there is no rāga, no fear, no anger, no pride, no stiffness; wherever you speak, there the buddhi comes to rest (विश्राम्यति).
+- **Viśvāmitra's maturity.** He knew Rāma had studied under Vasiṣṭha and had more bhāva for him; so, rather than teach himself, he asked Vasiṣṭha to speak — "we too shall listen". Everyone assembled — siddhas, cāraṇas, munis — sat to hear the Yoga Vasiṣṭha. One may picture that court: questions and answers flowing, and whoever heard of it coming to listen. How high was the taste, how developed the emotions and bhāva, in that culture.
 
 ## Verse 2.2.23 { #2-2-23 }
 
@@ -441,6 +453,7 @@
 
 - **The teacher speaks at last.** From here to the end of the work, Vasiṣṭha is the main voice. Sixty-six sargas of Book 1 and Book 2 so far have led up to this moment.
 - **Son of Brahmā.** Brahmā's mind-born son (2.10.24). The Gītā: <span class="parallel">महर्षयः सप्त पूर्वे … मद्भावा मानसा जाताः</span> — *the seven great sages of old … born of My mind* (10.6).
+- **Time without a project.** Vasiṣṭha agrees at once to teach, and to stay until ignorance is removed. They had a great deal of time — because they had no project of their own. Ahaṅkāra and āsakti eat up a person's time; one who is not personally ambitious and not attached finds that a great deal of time comes to him (compare the reflection on ambition at Sarga 1.17).
 
 ## Verse 2.2.25 { #2-2-25 }
 
