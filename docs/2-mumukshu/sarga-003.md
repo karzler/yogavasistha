@@ -136,6 +136,16 @@
 - **Specks in a sunbeam.** त्रसरेणु — the dust that dances in a sunbeam through a window. Whole universes are like that in the light of consciousness. Vasiṣṭha answers Rāma's question about one sage by widening the frame to countless worlds.
 - **The Gītā's cosmic scale:** <span class="parallel">अव्यक्ताद्व्यक्तयः सर्वाः प्रभवन्त्यहरागमे</span> — *at the coming of Brahmā's day, all manifest things arise from the unmanifest* (8.18).
 - **Pralaya is not a story.** Everything comes from avyakta to vyakta and returns from vyakta to avyakta. The whole body was once unmanifest in a single drop in the mother's womb; then slowly face, eyes and nose appear. Coming to a satsaṅga camp, the trip first existed as vṛtti — booking the ticket, the flight, the taxi — and before that, unmanifest, as a tendency towards such satsaṅga. The hall existed in the architect's mind before it was built. When the world exists in the form of vṛtti, with only jñāna-śakti and kriyā-śakti, that with consciousness is called Hiraṇyagarbha; the Nāsadīya Sūkta of the Ṛg Veda sings of this. And every night one goes into a mini-pralaya. The Gītā: <span class="parallel">अव्यक्तादीनि भूतानि व्यक्तमध्यानि भारत । अव्यक्तनिधनान्येव</span> (2.28); <span class="parallel">सर्वभूतानि कौन्तेय प्रकृतिं यान्ति मामिकाम् । कल्पक्षये पुनस्तानि कल्पादौ विसृजाम्यहम्</span> (9.7). Pralaya cannot be proved by pratyakṣa — one cannot video-record it, for in pralaya earth dissolves into water, water into fire, and so on — but it is known from śāstra, from reasoning (यथा पिण्डे तथा ब्रह्माण्डे: insect, bird and tree all sleep), and from experience. Science, which accepts only what perception shows, cannot accept it — as it does not accept the Ātmā.
+- **Checking the claim — is it true?**
+    - *The claim:* The three worlds, in the light of the supreme consciousness, are like specks of dust in a sunbeam, rising and vanishing beyond counting.
+    - *Reasoning it out:*
+        1. A speck of dust is visible only in the beam; outside it, it is not seen at all. The light is not made of the specks; the specks are seen by the light.
+        2. Every object one knows — a mountain, a planet, one's own body — is known only in awareness (the reflection at the top of this sarga, section 4). Outside awareness nothing has ever been met.
+        3. Awareness does not change size when it knows a galaxy instead of a grain of sand: the knowing of the large is not large.
+        4. So, compared with that in which they appear, all worlds are equally small: specks in a beam.
+        5. And they rise and vanish: every morning a whole world appears; every night it is gone.
+    - *Seeing it:* Look at the widest view available — the sky. Then notice that this whole sky is appearing within one act of seeing, which is no bigger for holding it. Close the eyes: the sky is gone, the seeing remains.
+    - *So:* Vastness belongs to objects, never to awareness; and whatever is vast in awareness is still only a speck in its light.
 
 ## Verse 2.3.5 { #2-3-5 }
 
@@ -155,6 +165,16 @@
 - **Countless now.** Not only in the past: the present too holds innumerable worlds. Buddhist cosmology speaks likewise of world-systems as many as the grains of sand in the Ganges.
 - **The cosmic bodies: Virāṭ, Hiraṇyagarbha, Īśvara.** As the individual (व्यष्टि) has three bodies, so does the totality (समष्टि). The cosmic gross body, with consciousness as its upādhi, is **Virāṭ** — the one whose eyes are the sun and moon. The cosmic subtle body, with consciousness, is **Hiraṇyagarbha**. The cosmic causal body — called prakṛti, māyā and so on — with consciousness, is **Īśvara**. Behind all three, consciousness is there.
 - **The consciousness behind the individual and the cosmos is one.** Is the consciousness behind one's own three bodies different from the one behind the cosmos? "It is far away" — but to say "far" is already to put it in deśa. This is our usual problem: Īśvara is always "very far". If the two were different, each would need a boundary, where one ends and the other begins; a boundary needs space; and that space would need a third thing in which both shapes are seen — an infinite regress (अनवस्था दोष). So the consciousness that is the adhiṣṭhāna of the whole creation and the one that is the adhiṣṭhāna of the three bodies are one. Sṛṣṭi, sthiti and pralaya of the world all take place in that consciousness — and that is "I am", caitanya. The Kaivalya Upaniṣad: <span class="parallel">मय्येव सकलं जातं मयि सर्वं प्रतिष्ठितम् । मयि सर्वं लयं याति तद्ब्रह्माद्वयमस्म्यहम्</span> — *in me alone everything is born, in me everything rests, into me everything dissolves; I am that non-dual Brahman* (19).
+- **Checking the claim — is it true?**
+    - *The claim:* Even the world-systems existing now are countless.
+    - *Reasoning it out:*
+        1. Each being experiences a world: the world as it appears to it, coloured by its own senses and vāsanā.
+        2. The world of a bat, an ant and a human are not the same world; even two people in one room do not see the same room — each sees it through his own memories, fears and wishes.
+        3. If a world is the world-as-experienced, then there are as many worlds as there are experiencers.
+        4. Experiencers are beyond counting; so are worlds.
+    - *Seeing it:* Recall a family gathering. Ask each person afterwards what happened: each describes a different event. Each lived in a different world.
+    - *So:* 'Countless worlds' is not only cosmology; it is happening in every room.
+    - *What can and cannot be checked:* That there are crores of physical universes is accepted on śāstra; that each mind lives in its own world can be checked today.
 
 ## Verse 2.3.6 { #2-3-6 }
 
@@ -214,6 +234,16 @@
 - **Death opens a world.** At death the being does not go anywhere; right where it is, a new world appears to it. The Gītā: <span class="parallel">यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेवरम् । तं तमेवैति कौन्तेय</span> — *whatever state one remembers on leaving the body, to that one goes* (8.6).
 - **Each a private world.** This is how the present worlds are countless: every dying being sees its own.
 - **यस्मिन् … तदेव — the key words of the verse.** Rāma asks: why bring in the present — creation happened once and is over? Vasiṣṭha: no; creation in the middle, now, is also going on in consciousness itself. It did not happen and go. The discourse reads the pair **यस्मिन् … तदेव इदम्** as relative and correlative — that *in which* creation arose, *that very same* is what is seen *now*. In grammar, when a relative pronoun (यः, यस्मिन्) is spoken, the correlative (सः, तत्) must follow, and the two are equated: "the boy who was seen there yesterday — that same one came here today." So too: the consciousness in which the world was born is this very one, seen now. It is not history. The screen from which the picture began is the very screen seen in the middle of the picture; every scene is only screen. <span class="parallel">ईशा वास्यमिदं सर्वं यत्किंच जगत्यां जगत्</span> — *all this, whatever moves in the world, is clothed in the Lord* (Īśa 1): whatever picture is seen, all of it is screen. The one who was the seer in suṣupti and in svapna is here now; he has not gone anywhere. (The words तदैवेदम् are also read as *tadā eva*, "at that very moment"; the discourse draws out the deeper sense.) Such things are missed in translation — which is why the original text is studied.
+- **Checking the claim — is it true?**
+    - *The claim:* Whoever dies, at that very place and moment, begins to see a world.
+    - *Reasoning it out:*
+        1. No one remembers his own death; but everyone goes through a small death every night — the waking world dissolves in sleep.
+        2. When a dream begins, one does not travel anywhere to reach the dream-world. It appears right where one is, at once, complete with its own past.
+        3. The dream-world appears out of the vāsanās and memories already present in the mind.
+        4. If the waking world too is an appearance in consciousness (2.3.6), then when the waking body falls, there is no 'journey' needed for the next appearance: it arises right there, in the same consciousness, from the same store of vāsanā.
+    - *Seeing it:* Watch the moment of falling asleep, or recall waking from a vivid dream: the dream-world was simply there, instantly, without any road leading to it.
+    - *So:* Death, for consciousness, is like the change from waking to dream: not a going, but a new appearing in the same place — which is no place.
+    - *What can and cannot be checked:* What happens after the body's death cannot be checked directly; the nightly dream is the example one can check, and śāstra speaks of the rest.
 
 ## Verse 2.3.9 { #2-3-9 }
 
@@ -235,6 +265,15 @@
 - **Three bodies, three states, one consciousness.** Everyone has three bodies — स्थूल, सूक्ष्म and कारण शरीर — and there is a fourth thing, चैतन्य. In jāgrat all three bodies are present; in svapna the subtle and causal; in suṣupti only the causal; and in the samādhi of knowledge even the causal body is negated. But caitanya is present in all of them. This is the method of अन्वय-व्यतिरेक: what persists through every state is distinct from what comes and goes.
 - **Consciousness has no deśa, kāla or vastu.** The caitanya of suṣupti is consciousness free of deśa, kāla and vastu — which is why there is ānanda there. If deśa, kāla and vastu were its own properties (धर्म), it could never let them go. The same consciousness is present in svapna, with the dream's place, time and objects superimposed (अध्यस्त, अध्यारोपित) on it. In jāgrat this is harder to see, but it is the same consciousness — the one of suṣupti has not "entered the body". Consciousness without deśa-kāla, and the deśa-kāla now seen, can be together only if this deśa-kāla is superimposed on that consciousness, as the dream's was. And if it had a shape it would need space, and the shape would be found in suṣupti; so it is beyond space: all-pervading.
 - **To see this, not only to understand it:** see the reflection at the top of this sarga, sections 1–4.
+- **Checking the claim — is it true?**
+    - *The claim:* The unborn, whose nature is space, experiences the three worlds within its own heart, through a body made of mind (ātivāhika).
+    - *Reasoning it out:*
+        1. In a dream there is a body — one walks, eats, feels — yet the physical body is lying in bed. So experience of a body does not need a physical body; a 'body made of mind' is enough.
+        2. The dream's three worlds — earth below, sky above, people around — are all 'within the heart', within one's own consciousness.
+        3. The one who experiences them is not born when the dream begins: the same 'I' was there before the dream and is there after.
+        4. And that 'I' has no location within the dream; the dream's space is in it (section 1 of the reflection above).
+    - *Seeing it:* Recall any dream: notice that there was a dream-body, a dream-world, and a knower of both who was not made of dream-stuff and did not end when the dream ended.
+    - *So:* What is plainly true of the dream is what the verse says of every world: experienced within, through a body of mind, by the unborn.
 
 ## Verse 2.3.10 { #2-3-10 }
 
@@ -252,6 +291,15 @@
 **Pointers for Reflection:**
 
 - **Longing shapes the world.** आशा — desire, hope, expectation — is the seed of the next world. The Bṛhadāraṇyaka: <span class="parallel">स यथाकामो भवति तत्क्रतुर्भवति</span> — *as is one's desire, so is one's resolve* (4.4.5).
+- **Checking the claim — is it true?**
+    - *The claim:* For each being, according to its own longing (आशा), a world arises separately.
+    - *Reasoning it out:*
+        1. What one longs for determines what one notices: the hungry see restaurants, the worried see dangers, the devotee sees signs of Bhagavān.
+        2. What one notices becomes one's world; what one never notices might as well not exist for oneself.
+        3. Dreams are built from longing and fear more openly still.
+        4. So the world each one lives in is shaped by āśā — and different longings make different worlds.
+    - *Seeing it:* Walk down one street twice: once while hungry, once while anxious about money. Note how different the two streets are.
+    - *So:* The world one lives in is cut to the shape of one's longing — which is why thinning vāsanā (2.2.5) changes one's world.
 
 ## Verse 2.3.11 { #2-3-11 }
 
@@ -270,6 +318,15 @@
 
 - **The Yoga Vasiṣṭha's images.** Here begins a stream of similes that will run through the whole work. Each picks out one feature: vividness without substance.
 - **A story's scenes.** When we hear a story, a whole world appears to us — real while it lasts, nowhere afterwards. This is the text's own method: its stories create worlds to show how worlds are created.
+- **Checking the claim — is it true?**
+    - *The claim:* These worlds are like things built by imagination, like a daydream-kingdom, like conjuring, like scenes that form while listening to a story.
+    - *Reasoning it out:*
+        1. When listening to a story, a whole world appears — the hero's house, the forest, the battle — vivid and moving, yet made only of attention and imagination.
+        2. While absorbed, one forgets it is a story; one feels fear and joy.
+        3. The waking world appears in the same awareness, with the same vividness and the same power to move one.
+        4. The only difference is that the story is known to be a story.
+    - *Seeing it:* Read a gripping page of a novel, then look up at the room. Notice: both the story and the room appeared in the same awareness; one is labelled 'imagination', one 'real'. Look for the difference in how they *appear*, apart from the label.
+    - *So:* The verse does not say the world is nothing; it says it has the same status as these familiar appearances.
 
 ## Verse 2.3.12 { #2-3-12 }
 
@@ -290,6 +347,14 @@
 - **The moving shore.** Classic Indian example of superimposing one's own motion on the world. Śaṅkara uses it too.
 - **What is the use of all this?** The world troubles us, and we are ready to be troubled. The pūrṇa caitanya, poor thing, becomes "father", "mother", "a failure" — "I am very unhappy today." Is the consciousness that was in suṣupti not in you even now, while you are unhappy? "They pushed me out" — they can push the body; how will they push *you*? One heap of five elements pushed another; where did you come in between? "They scold me" — does the Ātmā have ears to hear it? <span class="parallel">न पुण्यं न पापं न सौख्यं न दुःखं न मन्त्रो न तीर्थं न वेदा न यज्ञाः । अहं भोजनं नैव भोज्यं न भोक्ता चिदानन्दरूपः शिवोऽहं शिवोऽहम्</span> (Nirvāṇa-ṣaṭkam). Relax for a while — but relax in consciousness, not in matter. Relaxing in matter returns as tension; relaxing in consciousness becomes realisation. The trip was wonderful, and the joy went when the matter went; but that in which one relaxes every night in suṣupti — relax in that.
 - **Do not make yourself a victim.** When a vṛtti comes, do not sympathise with it too much. We make ourselves victims — of prārabdha, of someone's behaviour — and the moment one takes oneself as a victim, one becomes the culprit. "Such was my fate" — how is fate yours? There are two options: either take it as Bhagavān and Bhagavān's līlā, and watch the līlā; or take yourself as caitanya and this as mithyā. Do not keep using ahaṅkāra's "why did this happen to me?" — it has no substance.
+- **Checking the claim — is it true?**
+    - *The claim:* The worlds are like the shaking felt in a gale, like a frightened child's ghost, like 'pearls' seen in a clear sky, like trees that seem to move from a boat.
+    - *Reasoning it out:*
+        1. Each example is an experience that is fully real as experience and false as interpretation: the ground does not shake; the ghost is not there; the specks are in the eye; the trees are still, the boat moves.
+        2. In each case the error lies not in what is seen but in where it is placed — 'out there', 'on its own'.
+        3. So with the world: the experience is undeniable; what is mistaken is the belief that it stands apart from consciousness.
+    - *Seeing it:* Notice a strong reaction today — fear, insult, craving. Separate what was actually experienced (sounds, sights, sensations) from the story laid on it ('he despises me'). The first is real; the second is the child's ghost.
+    - *So:* Mithyā does not mean 'not experienced'; it means 'not what it is taken to be'.
 
 ## Verse 2.3.13 { #2-3-13 }
 
@@ -309,6 +374,15 @@
 - **खपुष्प — the sky-flower.** A standard example in Indian logic of something wholly unreal. Yet it can be imagined vividly. So with the after-death world.
 - **"I shall die" — who will witness the death?** The world is like a dream-city or a sky-flower born of memory, and the person himself experiences "I am born", "I died". But who would be the witness of one's own death? We live in a very illusory world of statements about the "I".
 - **Contemplate with eyes open.** We have fallen into the habit of saying anything at all about the aham: "I am bald" — as though "I" were the absence of hair on the head; "I am lame"; "today was a terrible day" — whose? Keep the sanity and sanctity of the aham. Do not close the eyes to meditate on this; with eyes open, repeat this reflection and let it percolate into the psyche: how can that aham be "I"? How can I be a husband, a wife — how can I be sukhī or duḥkhī?
+- **Checking the claim — is it true?**
+    - *The claim:* The one who dies experiences the passage through a world within himself, by himself — like a dream-city, like a sky-flower of memory.
+    - *Reasoning it out:*
+        1. A sky-flower does not exist; yet a memory of flowers can project one onto the sky in imagination. Memory supplies the material for what appears.
+        2. Dreams are made of memory rearranged — faces, places and fears from waking life.
+        3. If after death a world appears, its material too is memory and vāsanā — 'within himself, by himself'.
+        4. No outside agency is needed to build it, just as no one builds one's dreams.
+    - *Seeing it:* Recall a recent dream and trace its pieces: which faces, places, worries came from the days before? The 'new world' was made of the old store.
+    - *So:* Each one is the builder of the world he passes through — which is why vāsanā, not circumstance, decides one's lot.
 
 ## Verse 2.3.14 { #2-3-14 }
 
@@ -333,6 +407,15 @@
     - **चिदाकाश** — that in which the cittākāśa itself comes and goes. The aham goes away in suṣupti; but that from which it comes and into which it goes — our attention never goes there. We stay stuck in the cittākāśa.
     - **The jīva** is the cittākāśa that, forgetting the cidākāśa, takes itself as "I" — and has married the idam-vṛtti. There the knot of the inert and the conscious (जड-चेतन-ग्रन्थि) is tied; there the jīva appears. In deep sleep there is neither bhūtākāśa nor cittākāśa — only cidākāśa. When the dream begins, a body comes with a mind in it, and the dreamer forgets the cidākāśa: "I am walking, eating, drinking; this is mine." That is the jīva of the dream — who forgot the cidākāśa, called the citta "I", and called what belongs to the citta "mine". The Kaivalya: <span class="parallel">स एव मायापरिमोहितात्मा शरीरमास्थाय करोति सर्वम्</span> — *he himself, deluded by māyā, taking on a body, does everything* (12).
 - **घनतां गतम्.** In that very consciousness both the subtle and the gross bodies arise and grow dense — solid; and the jīvākāśa appears in it, "this world, here".
+- **Checking the claim — is it true?**
+    - *The claim:* By long maturing, that same imagining grows dense, and unfolds in the individual's inner space as 'this world, here'.
+    - *Reasoning it out:*
+        1. A thought thought once is light; thought daily for years it becomes a conviction, then a 'fact' one no longer questions.
+        2. Habits work the same way: first chosen, then automatic, then felt to be simply 'how I am'.
+        3. If the world is imagining (2.3.11), then imagining repeated through countless days and lives would grow just as solid — 'this world, here' — without any new ingredient.
+        4. Density is not proof of a different substance; ice is still water.
+    - *Seeing it:* Take one strongly held belief about oneself ('I am not good enough', 'I am a practical person'). Trace how it became solid — by repetition. Notice that it feels like a fact, yet it is a thought grown dense.
+    - *So:* The world's solidity is the same kind of solidity: घनता of saṅkalpa. What became solid by repetition can thin by inquiry.
 
 ## Verse 2.3.15 { #2-3-15 }
 
@@ -352,6 +435,15 @@
 - **Worlds within worlds, endlessly.** Each death opens a new world, in which another death opens another. This is saṃsāra seen from inside.
 - **Reading note.** The online text prints a corrupt word (जग्नेद्वा); read here as जातो वा, "or, being born", which fits the sense.
 - **From death to death.** That which is the substratum of creation and dissolution "experiences" birth and death, and imagines another world: "after I die, I shall not be here — eat your meals, don't worry; who knows where I will be." It stays there a while, then comes back — from one death into another.
+- **Checking the claim — is it true?**
+    - *The claim:* Born again there, going through death and the rest, he imagines another world — and so on.
+    - *Reasoning it out:*
+        1. Each night the waking world dissolves and a dream appears; each morning the dream dissolves and the waking world appears. This cycle is already experienced daily.
+        2. In each, one takes the current world as real and the previous one as gone.
+        3. As long as the vāsanā that projects worlds remains, the projecting goes on.
+        4. Nothing in the cycle itself brings it to an end; only knowing the screen does.
+    - *Seeing it:* Notice tonight, as sleep comes: the waking world releasing, the next one forming. It happens by itself.
+    - *So:* Saṃsāra is not a theory about the next life; it is the daily rhythm of appearing and disappearing, prolonged.
 
 ## Verse 2.3.16 { #2-3-16 }
 
@@ -370,6 +462,14 @@
 
 - **The plantain stem.** Peel one layer and another appears, and another — and in the centre, nothing. A perfect image of worlds within minds within worlds, with no solid core.
 - **The plantain stem.** Peel a plantain stem, and layer after layer keeps coming; so one goes from one birth to the next.
+- **Checking the claim — is it true?**
+    - *The claim:* Within each world are other persons, and within theirs still others — like the layers of a plantain stem.
+    - *Reasoning it out:*
+        1. In a dream, there are other people — and each of them, if asked, would speak of their own life, their own hopes, their own world.
+        2. Within one's own imagining, others imagine.
+        3. So worlds sit within worlds, layer within layer, with no solid core — peel a plantain stem and there is no wood at the centre.
+    - *Seeing it:* Recall a dream character who spoke of their own plans. Whose world were those plans in?
+    - *So:* Look for the core of saṃsāra, and there is none: only layer after layer of appearing.
 
 ## Verse 2.3.17 { #2-3-17 }
 
@@ -390,6 +490,15 @@
 - **The absolute level.** Now the teaching reaches the absolute: in truth there is no earth here, no water, no fire — the fourth principle: all of it is mithyā. Yet people have the bhrama of a world: through avidyā the whole show goes on. All this is being told at the very start.
 - **If the effect comes without the cause changing, the effect is mithyā.** *If any effect comes without changing the cause, the effect is an illusion.* What comes and goes in consciousness does not change consciousness; therefore it is mithyā. And what is mithyā is never separate from its cause; so the whole creation is consciousness.
 - **The four principles, in short:** (i) in the individual, three bodies and one consciousness, beyond deśa-kāla, in which the three bodies come and go — and it is pūrṇa; (ii) the same in the totality, and the two consciousnesses are one; (iii) what comes and goes in consciousness without changing it is mithyā; (iv) what is mithyā is not separate from its cause — so all is consciousness. Arrange these in the cupboard of the mind: thinking too has sequence and hierarchy.
+- **Checking the claim — is it true?**
+    - *The claim:* For the dead there is no earth or element, nor any order of a world; and yet they have the illusion of one.
+    - *Reasoning it out:*
+        1. In a dream there is no physical earth under one's feet; yet the dream-ground holds one up.
+        2. The 'order' of the dream-world — its laws, its gravity — exists only while it is being dreamt.
+        3. Absence of physical elements does not stop a world from being experienced.
+        4. So a world can be fully experienced without any of the elements it seems to contain.
+    - *Seeing it:* In memory, stand once more on the floor of a dream. It held you; there was no floor.
+    - *So:* The elements are not the ground of the world; awareness is. The world is bhrama only when it is taken to be made of something other than awareness.
 
 ## Verse 2.3.18 { #2-3-18 }
 
@@ -408,6 +517,15 @@
 
 - **अविद्या.** Not "lack of information" but the basic misreading of reality. It is endless in its forms, though not in its existence — it ends with knowledge.
 - **The river.** One cannot count its waves, but one can cross it. Vasiṣṭha's interest is not in the waves but in the crossing.
+- **Checking the claim — is it true?**
+    - *The claim:* This is avidyā itself — endless, spreading in countless ways; for the unawakened, a long river rolling with waves of creation.
+    - *Reasoning it out:*
+        1. Avidyā is not a thing but a not-knowing: not seeing the screen while watching the film.
+        2. Not-knowing has no beginning one can find: one never remembers the moment of first forgetting.
+        3. It expresses itself as every kind of world, every kind of story.
+        4. But a not-knowing ends the moment knowing comes; it does not need to be removed piece by piece.
+    - *Seeing it:* Remember a time a misunderstanding about someone was cleared in an instant: years of resentment dissolved at one piece of information. That is how avidyā ends — not by fighting its waves, but by seeing.
+    - *So:* The river is endless for the one swimming in it; it is nothing for one who sees it is a river of not-knowing.
 
 ## Verse 2.3.19 { #2-3-19 }
 
@@ -425,6 +543,16 @@
 **Pointers for Reflection:**
 
 - **Recurrence.** The same patterns return: the Purāṇas speak of the same events in each cosmic cycle. Vasiṣṭha now turns this towards Rāma's question about Vyāsa.
+- **Checking the claim — is it true?**
+    - *The claim:* In the ocean of reality, waves of creation keep returning — some the same as before, some new.
+    - *Reasoning it out:*
+        1. Look at a single life: the same situations, the same kinds of people, the same arguments recur — sometimes identical, sometimes varied.
+        2. They recur because the same vāsanās keep projecting them.
+        3. If creation is the projection of saṅkalpa and vāsanā, its patterns too will repeat, alike or altered.
+        4. Waves are of the ocean; what repeats is shape, not substance.
+    - *Seeing it:* Write down three situations that keep recurring in one's own life. Ask what tendency in oneself keeps producing them.
+    - *So:* Recurrence is the signature of vāsanā — at the scale of a life and, says the text, of the cosmos.
+    - *What can and cannot be checked:* The repetition of whole cosmic cycles is accepted on śāstra; the repetition of patterns through vāsanā is visible in one's own life.
 
 ## Verse 2.3.20 { #2-3-20 }
 
@@ -547,6 +675,15 @@
 **Pointers for Reflection:**
 
 - **The same soul, again.** This Vyāsa has come ten times. His presence here is not a lack of freedom but a returning — as Vasiṣṭha will say in verse 31, he is already free.
+- **Checking the claim — is it true?**
+    - *The claim:* Seventy-two cycles of Brahmā's creation have been, are and will be — Vyāsa, the worlds, 'you and I'.
+    - *Reasoning it out:*
+        1. Vasiṣṭha speaks from his own direct knowledge ("this I know"); this is not something reasoning alone can confirm.
+        2. What reasoning can confirm is the principle: if 'you and I' are appearances in one consciousness, they can reappear as the waves of the ocean reappear.
+        3. The details are given for wonder and for loosening the grip of this one life's importance.
+    - *Seeing it:* Reflect: how many times in one's own life has 'I' been born anew — the child, the student, the parent? Each felt final; each passed.
+    - *So:* The point is not the number seventy-two but the perspective: this life is one wave among countless.
+    - *What can and cannot be checked:* Such numbers are received from the seer with śraddhā; what can be checked is the perspective they open.
 
 ## Verse 2.3.27 { #2-3-27 }
 
@@ -633,6 +770,15 @@
 
 - **The answer to Rāma.** Vyāsa is already free — a जीवन्मुक्त. Śuka is free without a body, Vyāsa free with one. No contradiction: Sarga 4 will say there is no difference.
 - **Freedom does not end activity.** Vyāsa writes, teaches and returns. Jaina tradition too has the *kevalin* who, having reached omniscience, continues to live and teach until his life-span ends.
+- **Checking the claim — is it true?**
+    - *The claim:* Vyāsa is free of grief and fear, at peace, beyond mental construction, liberated while living.
+    - *Reasoning it out:*
+        1. Grief is the mind holding on to what has gone; fear is the mind holding on to what may go.
+        2. Both depend on taking the passing as one's own and as real.
+        3. One who knows himself as the unchanging awareness in which all passes has nothing to lose — so nothing to grieve or fear.
+        4. Such freedom does not require the body to drop; hence jīvanmukti.
+    - *Seeing it:* Notice in a small loss today: the grief attaches to 'mine'. Where 'mine' is loosened, the grief loosens with it.
+    - *So:* Freedom from grief and fear is not a mood; it is the natural result of seeing what one is.
 
 ## Verse 2.3.32 { #2-3-32 }
 
@@ -668,6 +814,14 @@
 **Pointers for Reflection:**
 
 - **Endless māyā.** As a process it has no end; but for one who sees through it, it ends at once. The Gītā: <span class="parallel">दैवी ह्येषा गुणमयी मम माया दुरत्यया । मामेव ये प्रपद्यन्ते मायामेतां तरन्ति ते</span> — *this divine māyā is hard to cross; those who take refuge in Me cross over it* (7.14).
+- **Checking the claim — is it true?**
+    - *The claim:* Sometimes beings appear over hundreds of creations, sometimes not; so this māyā never ends.
+    - *Reasoning it out:*
+        1. Māyā is the power of appearing. As long as consciousness is, its power to appear is.
+        2. Appearances can stop for one person — by knowledge — but appearing as such does not end, any more than the sun's light ends because one person closes the shutters.
+        3. So liberation is not the ending of the world but the ending of being deceived by it.
+    - *Seeing it:* Notice that thoughts never stop arising altogether; yet one can stop being carried away by them.
+    - *So:* Do not wait for māyā to end. It need not end for one to be free of it.
 
 ## Verse 2.3.34 { #2-3-34 }
 
@@ -721,3 +875,12 @@
 
 - **After the cosmic vision, the knower.** Worlds come and go without end; the one who knows himself is untouched. This is why Vyāsa can be free while worlds recur around him.
 - **निरावरण — unveiled.** Nothing covers him any longer. The Gītā: <span class="parallel">आत्मन्येवात्मना तुष्टः</span> — *content in the Self, by the Self* (2.55).
+- **Checking the claim — is it true?**
+    - *The claim:* The knower stands unveiled, at ease, constructions stilled, made of his own nature, filled with supreme calm.
+    - *Reasoning it out:*
+        1. Calm is disturbed by vikalpa — the constructions 'I', 'mine', 'should', 'should not'.
+        2. When these are seen as appearances in awareness, they lose the power to disturb.
+        3. What remains is not something added — calm is the nature of awareness, as clarity is the nature of the sky when clouds pass.
+        4. So the knower is not *made* calm; he is unveiled as calm.
+    - *Seeing it:* In a quiet moment, notice the background stillness that is present even when thoughts move — the sky behind the clouds.
+    - *So:* The goal is not to produce peace but to stop covering it.
