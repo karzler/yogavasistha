@@ -11,6 +11,54 @@
     4. This Vyāsa is the tenth appearance of himself, and already liberated while living (2.3.26–2.3.31).
     5. Māyā has no end, but the knower stands unveiled, at peace (2.3.32–2.3.36).
 
+!!! note "Reflections: seeing that consciousness has no deśa or kāla"
+    The pointers of this sarga give the principles: consciousness is without deśa (space), kāla (time) and vastu (objecthood); the world of jāgrat is superimposed (अध्यस्त) on it, as the dream is; the consciousness behind the individual and the cosmos is one; and whatever comes and goes in it is mithyā. One can be intellectually clear about all of this and still not *know* it. The gap is not closed by more thinking, but by looking — by turning the attention from the conclusion to the experience the conclusion describes. What follows are ways of looking. Each takes a few minutes, with the eyes open, as the discourse advises: not to produce a special state, but to notice what is already the case.
+
+    **Why intellectual clarity is not enough.** Understanding says, "consciousness has no space." But the felt sense goes on saying, "I am in here, behind the eyes, and the world is out there." That felt sense is not a thought one can argue with; it is a habit of attention, an assumption made before any thinking starts. It loosens only when it is examined directly, again and again, until the assumption is seen to have nothing under it. Then what was understood becomes obvious — not believed, seen.
+
+    **1. Looking for the place of awareness (deśa).**
+
+    - *Sounds.* Sit and listen. A sound far away, a sound near by — a car outside, the breath, a clock. The sounds are at different distances. Now notice the hearing of them. Is the hearing of the far sound far away, and the hearing of the near sound near? Or are both heard in one and the same hearing, which is neither near nor far? Distance belongs to the sounds; it is a quality of what appears. The hearing has no distance.
+    - *The body.* Feel the toes; feel the top of the head. They are about two metres apart. Is the awareness of the toes two metres from the awareness of the head? Both are known in one knowing. The body has a length; the knowing of the body has none. The head is not where awareness is; the head is something that appears *in* awareness, as the toes do.
+    - *Sight.* Look at the room. Near things, far things, a wall, a window. Where is the seeing? Try to find its edge — the place where seeing stops and something else begins. There is no such edge to be found: whatever is seen, the edge included, is seen within the seeing.
+    - *The dream.* Last night's dream had wide spaces — streets, mountains, a sky. Where was that space? In the bed? Inside the skull, which is a few centimetres wide? The dream-space was not anywhere; it was a content of awareness, with its own near and far. That is exactly what space is now.
+    - *Deep sleep.* In suṣupti there was no space at all — no near, no far, no "here". Yet one woke and said, "I slept well." Something was there with no space. That something is here now, and it has not acquired a location by waking.
+
+    What is seen: *space appears in awareness; awareness does not appear in space.* Awareness is not small and inside the body; the body, the room and the sky are within it. This is why the consciousness of suṣupti, "without deśa", is said not to "enter the body" on waking.
+
+    **2. Looking for the time of awareness (kāla).**
+
+    - *Past and future.* Recall a childhood scene. Where is it? It is a memory, appearing *now*. Think of tomorrow. Where is it? It is a thought, appearing *now*. Past and future are never met anywhere but as present appearances in awareness.
+    - *The moving clock.* Watch a second-hand for a minute. The seconds change, one after another. Is the seeing of the first second older than the seeing of the last? The contents move; the knowing of them does not move with them. Moments pass through awareness; awareness does not pass through moments.
+    - *The age of awareness.* The body is now many years old. The awareness that knows the childhood memory and the awareness that knows this room — are they of different ages? Does awareness feel older than it did at ten? The body ages; the one that knows the body's ageing has no age at all.
+    - *Sleep and dream.* A dream may hold years in a few minutes; deep sleep holds no time at all — on waking one cannot tell whether it was a minute or eight hours, except by inference. Time stretches, shrinks or vanishes with the state; the knower of every state is the same. Time is the krama of vṛttis, superimposed on what knows them (see 1.23.5).
+
+    What is seen: *time appears in awareness; awareness does not appear in time.* There is no "before" or "after" for that which knows both.
+
+    **3. Looking for the shape of awareness (vastu).** Every object has edges: the cup ends where the table begins. Look at the cup, and notice the seeing of the cup. Is the seeing cup-shaped? Look at the table: has the seeing become table-shaped? The awareness of a small thing is not small; the awareness of a large thing is not large. Objects have form; the knowing of form has none. This is why it is called *without vastu*: it is never a thing among things.
+
+    **4. Seeing that jāgrat is superimposed, as svapna is.** Intellectually, one accepts that the dream was superimposed on consciousness. The waking world feels different — solid, shared, continuous. Test it the same way the dream is tested:
+
+    - *It appears with its own mind.* The dream-world appeared only when the dreaming mind appeared, and vanished with it. The waking world appears only when the waking mind appears — every morning — and vanishes with it every night. It has never been met without its mind.
+    - *It comes and goes; the knower does not.* The dream went; the waking world came. In between, suṣupti, where neither was. The same "I" was present to all three. What comes and goes is superimposed; what remains through all is the substratum (अधिष्ठान).
+    - *It is made of knowing.* Take any sound now. Try to find the sound apart from the hearing of it. Take any colour. Try to find the colour apart from the seeing of it. Take any sensation in the hand. Try to find it apart from the feeling of it. Nothing of the world is ever found apart from the knowing of it — as no wave is ever found apart from water. That is what *adhyasta* means: not supported by consciousness, as a cup by a table, but *made of* it, as a picture is made of the screen's light.
+    - *Its solidity proves nothing.* The dream was also solid, shared and continuous while it lasted; the dream-people agreed with you; a dream-wall stopped the dream-hand. Solidity is a quality of experience, not evidence of something outside experience.
+
+    Then, in an ordinary moment — walking, eating, talking — notice: the room, the body, the people, the sounds are appearing in awareness *exactly as the dream did*. Nothing needs to be denied; the room stays a room. What changes is the seeing of its status: it is a film on the screen, and one has always been the screen. This is not imagination added to experience; it is the removal of an assumption that was added to it.
+
+    **5. Seeing that the consciousness is one.** Look for the boundary of awareness — the line where "my" awareness ends and the world, or another awareness, begins. Feel around the body: the sensations of the skin have an edge, but the awareness of those sensations does not stop at the skin; it is also aware of the room beyond. Is there an edge anywhere? Every edge one finds is something seen, inside the seeing. A second consciousness would need a boundary to be second; no boundary is ever found. "Far away" is a quality of objects, never of the knower. Īśvara is not far.
+
+    **6. Seeing that what comes and goes is mithyā.** Watch for a while: thoughts come and go, moods come and go, sounds and sights come and go. Has any of it changed the awareness? When a sad thought appears, is the awareness of it sad? When an angry thought appears, is the awareness angry? The contents colour nothing. What appears without changing that in which it appears is mithyā — real as appearance, not real as a second thing. And because it is never found apart from awareness, it is awareness itself appearing: <span class="parallel">रूपं दृश्यं लोचनं दृक् तद्दृश्यं दृक्तु मानसम् । दृश्या धीवृत्तयः साक्षी दृगेव न तु दृश्यते</span> — *form is seen, the eye sees; the eye is seen, the mind sees; the thoughts of the mind are seen, the witness sees — and the witness is never seen* (Dṛg-Dṛśya-Viveka 1).
+
+    **How to practise this.**
+
+    - Take one of the six lookings a day, for a few minutes, eyes open. Do not hurry to the conclusion; let the looking itself show it.
+    - Through the day, take short moments: at a sound, ask "where is the hearing?"; at a memory, "when is this?"; at a strong feeling, "is the awareness of it affected?"
+    - In the evening, write one line: where today the assumption "I am in here, in time" was noticed, and where it loosened.
+    - Expect the old sense of being "in here" to return again and again. That is the habit, not a failure. Each time it is seen through, it weakens; this is the वासनातानव of 2.2.5, applied to the deepest vāsanā of all — "I am this body, here, now".
+
+    **What it is like when it is seen.** Not a vision, not a special experience: rather a quiet obviousness, like noticing that the screen was there through the whole film. The world goes on, more vivid if anything; but it no longer feels like a container one is trapped inside. One is not in the world; the world is in what one is. <span class="parallel">मय्येव सकलं जातं मयि सर्वं प्रतिष्ठितम् । मयि सर्वं लयं याति तद्ब्रह्माद्वयमस्म्यहम्</span> (Kaivalya 19).
+
 ## Verse 2.3.1 { #2-3-1 }
 
 <p class="shloka">
@@ -127,6 +175,7 @@
 - **Brahmāṇḍa-nikāya — not one universe.** त्रैलोक्यगणकोटयः: crores of three-world systems, clusters of universes — not just one. The Rāmacaritamānasa: <span class="parallel">ब्रह्मांड निकाया निर्मित माया रोम रोम प्रति बेद कहै</span> — *clusters of universes formed by māyā, in every pore of His body, says the Veda.* They cannot be counted; they are waves (तरङ्ग) in the ocean of the supreme awareness (पराम्भोधि).
 - **The conclusion already here.** The world is अध्यस्त, and this परम बोध is its अधिष्ठान. Grasp this carefully.
 - **Adhyāsa — not āśraya.** Ordinarily things relate as आश्रय and आश्रित, support and supported: the body on the seat, the mike on the table. These can exist apart. But a film on a screen is not "supported" by the screen: without the screen there is no film. For this Vedānta coined other words — **अधिष्ठान** (substratum) and **अध्यस्त** (superimposed). अध्यास: अधि, "upon", and आस, "to set" — to set one thing upon another, imaginarily. Is the body on the five elements āśrita or adhyasta? Adhyasta: the shape cannot be taken out of the elements; it is the elements appearing as a shape. So too the pot on clay, the wave on water. (Hair on the head, by contrast, is āśrita: it can leave.) Āśraya and āśrita can be separate; the adhyasta can never be separate from the adhiṣṭhāna — *but the adhiṣṭhāna has no relation at all with the adhyasta.* The screen has no relation with the picture; the five elements have nothing to do with the body's height or breadth. The whole of Vedānta runs on this.
+- **To see adhyāsa directly:** see the reflection at the top of this sarga, section 4.
 
 ## Verse 2.3.7 { #2-3-7 }
 
@@ -185,6 +234,7 @@
 - **The Bṛhadāraṇyaka** describes the dreamer making his own world: <span class="parallel">स्वयं विहत्य स्वयं निर्माय स्वेन भासा स्वेन ज्योतिषा प्रस्वपिति</span> — *he himself destroys, himself creates, and dreams by his own light* (4.3.9).
 - **Three bodies, three states, one consciousness.** Everyone has three bodies — स्थूल, सूक्ष्म and कारण शरीर — and there is a fourth thing, चैतन्य. In jāgrat all three bodies are present; in svapna the subtle and causal; in suṣupti only the causal; and in the samādhi of knowledge even the causal body is negated. But caitanya is present in all of them. This is the method of अन्वय-व्यतिरेक: what persists through every state is distinct from what comes and goes.
 - **Consciousness has no deśa, kāla or vastu.** The caitanya of suṣupti is consciousness free of deśa, kāla and vastu — which is why there is ānanda there. If deśa, kāla and vastu were its own properties (धर्म), it could never let them go. The same consciousness is present in svapna, with the dream's place, time and objects superimposed (अध्यस्त, अध्यारोपित) on it. In jāgrat this is harder to see, but it is the same consciousness — the one of suṣupti has not "entered the body". Consciousness without deśa-kāla, and the deśa-kāla now seen, can be together only if this deśa-kāla is superimposed on that consciousness, as the dream's was. And if it had a shape it would need space, and the shape would be found in suṣupti; so it is beyond space: all-pervading.
+- **To see this, not only to understand it:** see the reflection at the top of this sarga, sections 1–4.
 
 ## Verse 2.3.10 { #2-3-10 }
 
