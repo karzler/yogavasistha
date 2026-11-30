@@ -67,7 +67,7 @@
 
 - **A sharp question.** If Śuka merged like a drop in the ocean (2.1.45), and Janaka said Śuka surpassed Vyāsa (2.1.39), is Vyāsa, sitting here in the hall, not free? Rāma thinks clearly and asks directly.
 - **Embodied and disembodied freedom.** Behind the question is a real issue: is liberation only at death (विदेहमुक्ति), or can one be free while living (जीवन्मुक्ति)? Vasiṣṭha answers in Sarga 4.
-- **Jīvanmukti and videhamukti.** Rāma raises his hand, as it were, with a doubt. One who knows "I am Brahman" while living in this body is जीवन्मुक्त; not receiving another body after the body falls, once knowledge has dawned, is विदेहमुक्ति. How then is Śuka released from the body, while Vyāsa — who appears in every kalpa — is only jīvanmukta? Vasiṣṭha will come back to this; first he lays the foundations (see the reflection above).
+- **Jīvanmukti and videhamukti.** Rāma raises his hand, as it were, with a doubt. One who knows "I am Brahman" while living in this body is जीवन्मुक्त; not receiving another body after the body falls, once knowledge has dawned, is विदेहमुक्ति. How then is Śuka released from the body, while Vyāsa — who appears in every kalpa — is only jīvanmukta? Vasiṣṭha will come back to this; first he lays the foundations (2.3.4–2.3.17).
 
 ## Verse 2.3.4 { #2-3-4 }
 
