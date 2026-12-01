@@ -78,6 +78,13 @@
 - **For the peace of the world.** लोकशान्त्यर्थम् — the teaching was given from compassion, not for display. Śāntideva's whole work turns on the same wish: *may all beings be at peace*.
 - **At the beginning.** The knowledge is as old as creation. It is not a late philosophy but the original medicine for the original disease.
 - **Not original — and not meant to be.** Vasiṣṭha does not claim the knowledge as his own: "what the lotus-born Brahmā taught, that I tell you." Such is the humility and the style of these teachers. Nothing here is "original": truth is not original; truth remains one.
+- **The purpose of adhyātma-śāstra.** "For the peace of the world" (लोकशान्त्यर्थम्): the main purpose of the science of the Self is to end all sorrow, for all time and in every place, and to establish one in supreme ānanda. Note: adhyātma-śāstra will not change circumstances; it may not bring wealth. Every other branch of learning — zoology, botany, physics, chemistry, commerce — works on the five great elements; even wealth is part of them. Adhyātma does not work on the five elements.
+- **Science shrank deśa and kāla — but did not touch sukha.** When it is said that science has advanced, it means only this: it has shrunk time and space — "the world is a global village"; a letter that took ten or fifteen days goes in a second; work of ten hours is done in minutes. It has increased the efficiency of action, and it deserves congratulation. But science has done no work on sukha and duḥkha, because they are of the nature of consciousness (चेतनात्मक); science has worked on the inert (जड). It has increased सुविधा (convenience), not सुख.
+    - सुख belongs to the level of the Ātmā; सुविधा to the body. Sukha is of a notion; suvidhā is of some configuration of the five elements. Sukha is inner (अन्तरङ्ग); suvidhā is outer (बहिरङ्ग).
+    - One may have great sukha and little suvidhā — Bhagavān Rāma; another great suvidhā and no sukha — Rāvaṇa. Keep the two apart, though we usually say them together ("सुख-सुविधा").
+    - Perhaps sukha has even decreased with science: so many gadgets have multiplied desires. The *standard* of living has gone up; the *quality* of life has gone down.
+- **Then why study all this? Because of the cause of duḥkha.** <span class="parallel">आत्मनि परिच्छिन्नबुद्धिः जगति पूर्णबुद्धिः सत्यत्वबुद्धिः — एतयोः दुःखस्य कारणम्</span>: taking the Self as limited, and the world as full and real — this is the cause of duḥkha. We take our incomplete aham into the world to complete it there; and so deep is this saṃskāra that we never accept defeat. Vasiṣṭha takes his time over this because the world troubles us — and there is still every possibility of being troubled, of grief, tears and anger. The Utpatti Prakaraṇa, and what follows, says this again and again. It is amṛta: it removes the sense "I die".
+- **No super-intelligence needed.** The teaching may feel tangled at first — adhiṣṭhāna, adhyāsa — but with steady śravaṇa it becomes clear. Vedānta does not need super-intelligence; common sense is enough, provided one is committed.
 
 ## Verse 2.3.2 { #2-3-2 }
 
@@ -157,6 +164,7 @@
     - *And the dream proves it in miniature.* A whole dream-world — mountains, people, cities — is made of nothing but vṛtti. A world in the form of vṛtti is not a hypothesis; it is what one experiences every night.
     - *So:* the manifest world is the last stage of a sequence that begins in consciousness, passes through vṛtti, and only then appears as "things". The waking world is vṛtti grown dense (2.3.14) — and what arises from vṛtti returns to it, and from it to the seed, every night and at every pralaya.
     - *What can and cannot be checked:* that one's own world unfolds as avyakta → vṛtti → vyakta can be watched every night and morning. That the cosmos as a whole follows the same order is an inference from that pattern (यथा पिण्डे तथा ब्रह्माण्डे), confirmed by śāstra — the Nāsadīya and Hiraṇyagarbha Sūktas of the Ṛg Veda, and Gītā 2.28 and 9.7. Science sees order arising by stages too, but does not accept a vṛtti behind it; the discourse's answer is that order is always found with intelligence, never without it.
+- **Vasiṣṭha explains a Brahma Sūtra.** "The aham from which the whole creation comes, in which its birth, sustenance and dissolution take place — that consciousness is avikārī, one and pūrṇa." This is the second Brahma Sūtra itself: <span class="parallel">जन्माद्यस्य यतः</span> — *that from which the birth and the rest of this world come* (1.1.2). Vasiṣṭha is commenting on it here.
 
 ## Verse 2.3.5 { #2-3-5 }
 
@@ -746,6 +754,12 @@
 **Pointers for Reflection:**
 
 - **The Mahābhārata, again.** Vyāsa's great work is not a one-time event; it is renewed each cycle. Scripture is spoken anew for each age.
+- **What makes a Veda a Veda.** Vyāsa comes in every kalpa and divides the Veda again — but he does not *edit* it; the Vedas are not editable. For a student of Vedānta: the Veda is a fixed body of words (निश्चित शब्दराशि), not made by any human being (अपौरुषेय), and:
+    1. it is **beginningless** (अनादि);
+    2. it has **ānupūrvī** (आनुपूर्वी) — a fixed sequence: the order of the words is exactly as the ṛṣi heard it;
+    3. it has **svara** — udātta and anudātta, the accents.
+    What fulfils these, and is of Īśvara, is the Veda. To "add a little modern matter to the Veda" would destroy its very Vedatva. That is why chanting must keep its svara: Vedic chanting is not meaning-dominant but sound-dominant — the power (शक्ति) of the word, its vibration, is primary. To sing "ॐ सह नाववतु" to harmonium and tabla as a tune misses the point.
+- **The tradition's generosity.** By Bhagavān's grace, so vast a body of scripture has been given — Vyāsa after Vyāsa, Purāṇa after Purāṇa.
 
 ## Verse 2.3.30 { #2-3-30 }
 
@@ -851,6 +865,7 @@
 
 - **The granary.** Grain goes out, grain comes in; the heap seems the same, yet is never the same grain. So the world.
 - **Impermanence.** The Buddha's *anicca*: everything that arises is subject to change. The Yoga Vasiṣṭha shares this observation fully, and places beneath it the changeless Self.
+- **Now is the chance.** The world comes again and again and goes again and again; so do the jīvas — from birth to birth, century to century, creation to creation. The Gītā: <span class="parallel">भूतग्रामः स एवायं भूत्वा भूत्वा प्रलीयते</span> — *this same host of beings, coming into being again and again, dissolves* (8.19); <span class="parallel">प्रकृतिं स्वामवष्टभ्य विसृजामि पुनः पुनः । भूतग्राममिमं कृत्स्नमवशं प्रकृतेर्वशात्</span> — *I send forth again and again this whole host of beings, helpless (अवश), under the sway of prakṛti* (9.8). अवशम् — no one asks whether one wishes to go. Between pralaya and the next creation lie crores of years; in pralaya there is no awareness of anything — it is deep sleep — and then one returns, who knows where, with whatever karma. It will not happen by itself. Now is the chance: as an animal there would be no sādhanā, only chewing the cud.
 
 ## Verse 2.3.35 { #2-3-35 }
 
@@ -895,3 +910,9 @@
         4. So the knower is not *made* calm; he is unveiled as calm.
     - *Seeing it:* In a quiet moment, notice the background stillness that is present even when thoughts move — the sky behind the clouds.
     - *So:* The goal is not to produce peace but to stop covering it.
+- **Two lines to mark.** The discourse singles out both lines of this verse.
+    - **आश्वस्तान्तःकरण** — one in whom the *idam* is seen as superimposed on the *aham*: the world appears in the aham, and he does not take himself to be a part of the world.
+    - **शान्तविकल्प** — his vikalpa is stilled: the aham-vṛtti, the first vikalpa on which all the others rest, is at peace.
+    - **स्वरूपसारमय** — made of the essence of his own nature.
+    - **परमशमामृततृप्त** — satisfied with the amṛta of supreme peace; there is immortality in it.
+    - **निरावरण** — the veil of ajñāna is broken.

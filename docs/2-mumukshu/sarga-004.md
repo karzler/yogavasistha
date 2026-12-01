@@ -10,6 +10,36 @@
     3. Indra, Brahmā, Viṣṇu and Śiva are spoken of as reaching their states by effort (2.4.13–2.4.16).
     4. Effort is of two kinds, past and present; present effort overcomes past. Effort must be guided by scripture (2.4.17–2.4.20).
 
+!!! note "Reflections: whose liberation?"
+    Rāma asked why Vyāsa is only jīvanmukta while Śuka is videhamukta. This sarga answers: the two are one. To see why, the word "mukti" itself has to be examined, because it misleads.
+
+    **The word misleads.** We picture mukti as an event: a prisoner freed from jail, children freed when the class ends, a cow untied. So we think: one day there will be a time when I am set free. Saying so is harmless in speech, but the picture is wrong.
+
+    **Two "I"s.** There is the pure consciousness: pūrṇa, one, avikārī, nitya, all-pervading, ananta — call it **number one**. And there is the aham, the ahaṅkāra, consciousness reflected in the vṛtti: apūrṇa, many, identified with the body — **number two**. Number two keeps changing: as a child it was one aham, now another; one aham in the morning, another now; one before eating, another after. It is vikārī.
+
+    **Whose is mukti?** Think it through.
+
+    - *If mukti belongs to number one,* then number one must have been bound. But it was always free.
+    - *If mukti belongs to number two,* was number two really bound? If the mukti is real, the bondage was real; then something was done to become free. But whatever is produced by an action ends when the momentum of that action is spent — and then bondage would return. So where is the freedom? And after being "freed", is number two still there? If it is, it is still number two. If it "became number one" — that "became" is an event, and what has become can un-become.
+
+    **The resolution.** It is not that number one and number two are two separate things. Number one itself, through avidyā, *appears* as number two. Mukti, then, is this: number two discovers, "I am not number two; I am number one." So no mukti happened — the *bhrama* of not being free fell away; the *bhrama* of bondage fell away.
+
+    **Not an event in time.** That is why one cannot say "on this day he was freed". A mukti that happened on a day would be inside space-time, and what begins in time ends in time. In a dream there are two "I"s: the dream-person and the dream-seer. Suppose the dream-person is "freed" — at what time, by the dream's clock? If he was freed by the dream's clock, he is still in bondage, still inside the dream. The moment he is truly free, the dream's place and time all become mithyā. Mukti means just this: the mithyātva of the world becomes certain, and the pūrṇatva of the aham is established. The bhrama "I am not the seer" is removed; there is only the seer — and even when he did not know it, he was the seer. That is jīvanmukti. There was never a time when we were not free; the only difference is that we did not know it. A picture coming on the screen does not spoil the screen.
+
+    **Aham eva — not "I was awesome".** The Catuḥślokī Bhāgavata: <span class="parallel">अहमेवासमेवाग्रे नान्यद्यत्सदसत्परम् । पश्चादहं यदेतच्च योऽवशिष्येत सोऽस्म्यहम्</span> — *I alone was in the beginning, nothing else, neither the gross nor the subtle nor what is beyond; afterwards too it is I — all this is I, and what remains is I* (Bhāgavata 2.9.32). (Not "I was awesome": अहम् एव आसम् एव — I alone was!) This is not the mukti of Vaikuṇṭha, sāyujya or sālokya; even the Bhāgavata, at its height, speaks of jīvanmukti, and the Upaniṣads are firmer still: they take no interest in reaching other lokas.
+
+    **There is no "somebody" who is liberated.** "Body" already means different from others. "Jīvanmukta" is a word of vyavahāra, spoken from the standpoint of bondage, by the unknowing: "here is a man who has been freed." From his standpoint he is not a jīvanmukta; he is not one person among many saying, "I am freed, you are not — come, get free, and we'll walk together." For him there are not two; everything appears in him.
+
+    **Then what is sādhanā and knowledge for?** Knowledge is not for *gaining* mukti; it is for removing the bhrama of bondage — the fierce identification with the number-two aham. Mukti already is. When clouds move, the sun does not rise; it was always there, only hidden from view. "The clouds cleared and the sun came out" is the language of vyavahāra.
+
+    **The jīvanmukta in the world.** In him two things are present. The knowledge "aham pūrṇa" shines bright; and the vyāvahārika aham, with its prārabdha, is also there — but known to be mithyā, like an actor in a drama who plays his part, knowing well who he really is. He may become a guru, or a disciple. <span class="parallel">कृष्णो भोगी शुकस्त्यागी नृपौ जनकराघवौ । वसिष्ठः कर्मकर्ता च पञ्चैते ज्ञानिनः समाः</span> — *Kṛṣṇa the enjoyer, Śuka the renouncer, Janaka and Rāghava the kings, Vasiṣṭha the priest-worker: these five are equal as jñānīs.* The number-two aham is not the problem; its *reality* is the problem. If it is real, the idam becomes real; if it is mithyā, the world is mithyā. It is the first vikalpa, on which every saṅkalpa and vikalpa rests. The Upaniṣad gives him leave: no kartavya for him — if he is not the doer, what is to be done? If not the enjoyer, what is to be enjoyed? He may live where he likes, as he likes; he may work a great deal or not at all — and the one who does not work is not in tamas: his number-one aham shines all the time. We, by avidyā, are drowned in number two.
+
+    **What is videhamukti?** When the prārabdha of number two is exhausted — prārabdha belongs to number two, not to the Ātmā — the gross body returns to the five elements, as everyone's does. And the subtle and causal bodies? In an ordinary person, the subtle body travels on with the causal body. In the knower: <span class="parallel">गताः कलाः पञ्चदश प्रतिष्ठा देवाश्च सर्वे प्रतिदेवतासु । कर्माणि विज्ञानमयश्च आत्मा परेऽव्यये सर्व एकीभवन्ति</span> — *the fifteen parts go back to their sources, the senses to their deities; his karmas and the self made of understanding all become one in the supreme imperishable* (Muṇḍaka 3.2.7). His subtle body merges in Hiraṇyagarbha, his causal body in the cosmic māyā; there is no prārabdha left for number two, and no subtle body in which consciousness could be reflected for another birth. That is videhamukti. (So for mahātmās one does not say "he passed away" or "he died", but "he attained samādhi"; devotees may say "he became a resident of Vaikuṇṭha, Goloka, Sāketa".) To say that after the body falls he will not be born again is only a way of explaining. This sarga's point: there is no difference between the two.
+
+    **Why the ordinary subtle body travels.** Because there is vāsanā, ajñāna, desire. As at the market with a shopping list — groceries and vegetables done, but the toothpaste, the shoes, the spectacles still remain, each at a different shop — so the vāsanā that "a good child should have come in this life" does not go. Along with ajñāna — "I am limited, the world is real, someone is mine, someone is not" — the whole inner story must be "picturised". Then comes a new birth: a small baby, with a big history — an old jīva in a new body. It will grow, open its bundle of vāsanā and karmaphala, build its relations, deal with kāma and krodha for fifty or eighty years — or perhaps become a sādhaka, a sādhu — and then the subtle and causal bodies travel on again. The Upaniṣads come to stop this.
+
+    **And Vyāsa?** It is not that Vyāsa had jīvanmukti but not videhamukti; he had both. Why does he come again and again? As an avatāra — not under any compulsion. So too Rāma and Kṛṣṇa come again and again: <span class="parallel">जन्म कर्म च मे दिव्यम्</span> — *My birth and action are divine* (Gītā 4.9).
+
 ## Verse 2.4.1 { #2-4-1 }
 
 <p class="shloka">
@@ -64,6 +94,8 @@
 
 - **Seen from outside.** We see Vyāsa's body and think he is bound like us. But the body is only what we see. His inner state is invisible to the eye.
 - **Don't judge by appearance.** The Gītā: <span class="parallel">अवजानन्ति मां मूढा मानुषीं तनुमाश्रितम्</span> — *the deluded disregard Me, seeing Me in a human body* (9.11).
+- **पदार्थवत् — padārtha, not viṣaya.** In the discourse: the jīvanmukta lives only for what the body needs — he bathes, eats, drinks, sleeps, perhaps sits quietly. And he sees everything as **पदार्थ**, not as **विषय**. A padārtha is simply "the meaning of a word" — this paperweight: the word, and the thing it means. A thing becomes a viṣaya when it begins to bind: when it pleases very much, when it cannot be shared, when gaining it brings great sukha and losing it great duḥkha. For him everything stays padārtha.
+- **नास्य पुनर्विघ्नः — no relapse.** He will not be caught again. It is not that one becomes jīvanmukta and then bound again, all the effort wasted. "What if he forgets?" Forgetting and remembering happen in vṛtti-jñāna. An engineer forgets his subjects, a doctor who stops practising forgets, Sanskrit studied long ago fades — because that was vṛtti-jñāna. But the aham is not a vṛtti-jñāna, so it cannot be forgotten. "I have not heard Vedānta for a long time, so I forgot" — that will not happen.
 
 ## Verse 2.4.4 { #2-4-4 }
 
@@ -81,6 +113,7 @@
 **Pointers for Reflection:**
 
 - **Awareness is the substance.** A liberated being *is* awareness, not a body that has awareness. The body's presence or absence changes nothing essential.
+- **Water with and without waves.** One is सदेह-मुक्ति (jīvanmukti), the other अदेह-मुक्ति (videhamukti). What is the difference? The same water, in the form of waves, is "with body"; without waves, "without body".
 
 ## Verse 2.4.5 { #2-4-5 }
 
@@ -116,6 +149,8 @@
 
 - **Not provable from outside.** One cannot establish another's freedom by observation. It is known only from within. Hence Vasiṣṭha speaks as one who shares it: "for us too".
 - **Kena Upaniṣad:** <span class="parallel">यद्वाचानभ्युदितं येन वागभ्युद्यते</span> — *that which speech cannot express, but by which speech is expressed* (1.5).
+- **One knowledge, not two.** सदेहा वा विदेहा वा मुक्तता न प्रमास्पदम्: there is no separate pramā (valid knowledge) for each; it is one and the same knowledge in both. अस्माकमपि तस्यास्ति — in us too, as in him, it is **स्वैकता अविभागिनी**: the experience of one's own oneness, in which there is no division.
+- **"First let the antaḥkaraṇa be right."** One may say: jīvanmukti will be seen when it comes; first kāma and krodha must come under control, sleep too, āsakti must go, satsaṅga should be heard daily, sādhana and bhajana done — that is what keeps being missed; jealousy and ahaṅkāra remain. Jīvanmukti will surely come, but this is not coming. What is written for that? The very next verses: the seed of the next teaching — effort (2.4.8).
 
 ## Verse 2.4.7 { #2-4-7 }
 
@@ -152,6 +187,7 @@
 - **The great theme: पौरुष.** "Manliness", in the sense of human effort, self-exertion. Sargas 4–9 are the Yoga Vasiṣṭha's famous treatise on effort versus fate. Before the highest knowledge, Vasiṣṭha cures Rāma's passivity.
 - **Why begin here?** Rāma has said nothing in the world is worth doing (Book 1). The danger of dispassion is to slide into helplessness. The Gītā: <span class="parallel">मा ते सङ्गोऽस्त्वकर्मणि</span> — *let there be no attachment to inaction* (2.47).
 - **Śāntideva:** <span class="parallel">वीर्ये बोधिर्यतः स्थिता</span> — *awakening rests on effort* (Bodhicaryāvatāra 7.1).
+- **The key line: सम्यक्प्रयुक्तात्सर्वेण पौरुषात्समवाप्यते.** Everything in saṃsāra is gained by rightly applied effort — a lot of effort. "But it will happen by Bhagavān's kṛpā!" If one makes no effort, where will kṛpā come from? This is the seed of the following sargas, on पुरुषार्थ.
 
 ## Verse 2.4.9 { #2-4-9 }
 
@@ -206,6 +242,8 @@
 
 - **Effort with direction.** Pauruṣa is not mere busyness. It is effort guided by the wise and by scripture. Undirected effort is "a madman's thrashing" — much energy, no result.
 - **The Gītā:** <span class="parallel">यः शास्त्रविधिमुत्सृज्य वर्तते कामकारतः । न स सिद्धिमवाप्नोति</span> — *one who abandons scripture and acts from desire does not reach perfection* (16.23).
+- **What puruṣārtha means here.** साधूपदिष्टमार्गेण: effort towards the goal the sādhus have shown and śāstra describes — that alone is called puruṣārtha, and it surely bears fruit. This is not worldly (लौकिक) puruṣārtha. A seeker goes to the Guru, and the Guru says: the goal of life is to experience anantatā in the Ātmā and to be certain of the world's mithyātva. The seeker understands — "but my duḥkha does not go." "Because there are too many doṣas in your antaḥkaraṇa; remove them, and it will become clear." "I gave up tea, coffee, cornflakes, even milk when a wave of criticism came; I do japa; still duḥkha comes. Gurudev, where am I going wrong?" This is a sādhaka's question: no one reading the Yoga Vasiṣṭha has the world as his goal; one without vairāgya would have closed the book at the Vairāgya Prakaraṇa.
+- **Effort is at the level of the mind.** An animal's bodily strength is great, but it can change nothing in its mind and intellect: the lion will not turn vegetarian in old age, nor the cow take to meat for vitamin B12. Man's special power is at the level of the mind: he can make a great change there. That is where effort belongs — in three ways, described below (2.4.17–2.4.19).
 
 ## Verse 2.4.12 { #2-4-12 }
 
@@ -312,6 +350,14 @@
 
 - **The key distinction.** What we call "fate" is simply past effort (2.6.1). It is not a power over us; it is our own earlier action. And present action can overcome it.
 - **Not denial of karma, but its mastery.** Karma is real; it is also ours. The Buddha: *kammassakā, māṇava, sattā* — *beings are owners of their actions, heirs of their actions* (Majjhima Nikāya 135). What one owns, one can change.
+- **The first puruṣārtha: dharma — building emotional immunity.**
+    - **What dharma-vṛtti is.** Dharma-vṛtti is that by which the world does not enter within. If there is no krodha, then even when someone makes a big mistake against one's ahaṅkāra, that person does not come inside and burn one. If there is no ahaṅkāra, then when someone underestimates one, or one does not get a place, no wish arises in the mind. If there is no lobha, whatever wealth comes is taken without a sense of incompleteness. Dharma-vṛtti is like armour — the shield of old, made of hippopotamus or tortoise hide, a sword in one hand and a shield in the other. With it, when someone fails one's expectations, it makes no difference — because one has none.
+    - **The marks of dharma.** A verse recited in the discourse lists them: akrodha (freedom from anger), vairāgya, jitendriyatva (mastery of the senses), kṣamā, dayā, being dear to all, freedom from greed, dāna, and the loss of śoka and moha. And the Gītā: <span class="parallel">अमानित्वमदम्भित्वमहिंसा क्षान्तिरार्जवम् । आचार्योपासनं शौचं स्थैर्यमात्मविनिग्रहः ॥ इन्द्रियार्थेषु वैराग्यमनहंकार एव च । जन्ममृत्युजराव्याधिदुःखदोषानुदर्शनम्</span> (13.7–8).
+    - **Bhagavān Rāma.** Kaikeyī could not burn him inside; having no money did not trouble him; his giving was such that he gave everything away; and everyone loved him: <span class="parallel">पुरजन परिजन गुरु पितु माता । राम सुभाउ सबहि सुखदाता</span>. The more one grows dharma-vṛtti, the higher one's emotional immunity. In the same cold one person catches a chill while another walks about with his shirt open; the cold is the same, the immunity different.
+    - **Dharma makes the world objective.** It stops one from "subjectifying" the world: the matter becomes objective — "it is as it is." Two or three vegetables were not there today — one sufficed; no vegetable — roti with ghee and salt; no ghee — roti with salt; salt is never lacking: Bhagavān has made the most necessary things cheap. Comparing oneself with others as inferior or superior, "what will others think?", "my clothes are not good enough" — one comes out of all this. Effort is needed exactly here.
+    - **Effort at the level of the vṛtti — the gap.** Effort here does not mean the gym and the treadmill. Īśvara is within, and has every vṛtti in fullness; effort is to bring out that vṛtti again and again, and not to bring out the adhārmika one — forcing oneself a little, with some discomfort. Example: an insult — "he said that to me; am I a fool?" Right there one has the vṛtti of nirabhimānatā, for even Rāma and Kṛṣṇa were spoken against: "I am not important; I have come to make Bhagavān great and the Guru great; let them say what they like; it is enough that I love Bhagavān." Forced a little, again and again, the vṛtti settles into the subconscious mind. Anger comes fast: "anger will waste my time; it will spoil my tongue; be calm" — <span class="parallel">चन्दनं शीतलं लोके चन्दनादपि चन्द्रमाः । चन्द्रचन्दनयोर्मध्ये शीतला साधुसंगतिः</span>. The hardest thing is this: the more gap there is between thinking and doing, the more time a vṛtti takes to become action, the better. That a vṛtti becomes action at once is the animal's way: a dog sees a stranger and barks — it does not stop to ask whether this is a Swamiji. The vṛtti became karma at once, became real at once on the body; it has no freedom not to express it. Man's distinctive power is this: between the vṛtti and its becoming action, he can bring in śāstra, Guru and Īśvara, stop that vṛtti, and bring a new one. Effort is here. And one day the effort needed to bring that vṛtti will itself end — as with driving: the first day every gear and pedal needs thought and the car jerks; with practice the driving becomes smooth.
+    - **Do not be too sure that you are thinking right.** The more impulsive and adhārmika a person, the less gap; he expresses at once and repents later. Had the Kauravas paused before the disrobing of Draupadī, or asked the elders, they would not have committed so great a blunder.
+    - **Why adhyātma is hard: no pressure.** On Monday and Tuesday one is in the office on time — there is pressure. On Sunday one lies in bed, gets up and lies down again. In the inner life no one forces anything: anger comes — let it simmer; kāma comes — fantasise; ahaṅkāra comes — dwell on how great one is: "I built three houses, married off two sisters and a daughter, sent the son to study, joined an AI course online — I am an innovative person; people praised my dinner as if a hotel had catered it; my siblings work carelessly…" — alone in a room. Filled so full of himself, when he goes out into vyavahāra — "no one ever understood me as I understand myself" — and it goes wrong. He kept no gap between vṛtti and action: that is the mark of the saṃsārī. The sādhaka too gets the thought: "see how well I did — never missed a class, came early, chanted the whole Viṣṇu Sahasranāma, every syllable clear, though many come late." But then another thought comes: "It was Bhagavān's grace that you came; a day will come when the chanting goes on and you cannot come, however much you want. Be grateful; be humble; bow to all; if someone did not come, perhaps his circumstances were such. — Oh, sorry, how proud I am! Bhagavān, forgive me for thinking so." That is the sādhaka's puruṣārtha. No one forces one to think so; one keeps a little pressure within, so that when one is wrong, something inside checks one. That is the effort of dharma.
 
 ## Verse 2.4.18 { #2-4-18 }
 
@@ -330,6 +376,10 @@
 
 - **Three ingredients.** Firm practice (अभ्यास), wisdom (प्रज्ञा), and zeal (उत्साह). Practice without wisdom is blind; wisdom without zeal is idle.
 - **Śāntideva** defines effort as <span class="parallel">कुशलोत्साहः</span> — *zeal for the good* (Bodhicaryāvatāra 7.2): not mere exertion, but enthusiasm directed rightly.
+- **The second puruṣārtha: upāsanā and bhakti — connecting every event to Bhagavān.**
+    - **The prasādātmaka view.** A situation comes: "such good people here — all sādhakas, discussing the Yoga Vasiṣṭha! Bhagavān has brought me among them." Pain comes: take the medicine — but take it as Bhagavān's prasāda: "this is not brahmānanda; this is ghuṭanānanda (knee-ānanda)!" — and bow to it. Giving every event a प्रसादात्मक, रसात्मक व्याख्या — reading it as grace, as sweetness — is bhakti. If something was taken away, remember what Bhagavān gave and what he took: he gave much more and took little. "Take it if you wish; you gave so much." Stay sweet within, soft within, grateful within. <span class="parallel">ऐसो को उदार जग माहीं । बिनु सेवा जो द्रवै दीन पर राम सरिस कोउ नाहीं</span> (Vinaya-patrikā).
+    - **The night japa — a thank-you session.** Before sleeping, do not just jump into bed. Go to the altar, even for five minutes — "ॐ नमः शिवाय" eleven times, counted on the hand, no mālā needed — fold the hands and say: "Bhagavān, you gave so much today; it was a good day; there was no vikṣepa; you are so good."
+    - **Tie the vṛtti to an action.** Going to bathe, take water in the hand and say: <span class="parallel">मम उपात्तसमस्तदुरितक्षयद्वारा श्रीपरमेश्वरप्रीत्यर्थं स्नानं करिष्ये</span> — five seconds; the same when putting on clothes. Until a vṛtti is joined to some action, it remains prātibhāsika and cannot become vyāvahārika: joined to action, it becomes real. Bathing was a pūjā; eating was a pūjā: in the old homes no one entered the kitchen with shoes on; it was not a kitchen but a pūjā-room, and people took off their footwear to eat. Their niyama and niṣṭhā were greater, and so was their tejas. This is bhakti — it is not natural; it has to be cultivated; it is culture.
 
 ## Verse 2.4.19 { #2-4-19 }
 
@@ -347,6 +397,11 @@
 **Pointers for Reflection:**
 
 - **Effort needs a rudder.** The same energy that builds can destroy. Scripture is the rudder. The Gītā: <span class="parallel">तस्माच्छास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ</span> — *let scripture be your authority in deciding what to do and not to do* (16.24).
+- **The third puruṣārtha: Self-knowledge — discriminating the two "I"s.**
+    - **Śravaṇa, abundantly.** "I forget." Keep listening. "Whom should I listen to?" Whoever one likes listening to — there will be someone. Listen, and listen a great deal.
+    - **Number one and number two.** And again and again, when the aham reacts, discriminate between the number-one aham and the number-two aham (see the reflection at the top of this sarga). Increase the distance between the two; make number two a neighbour. Practise watching the ahaṅkāra: "see how unhappy he is today; see how happy he is; this morning he was wilted — he slipped on the stairs; now he is very happy; he will go home and be unhappy again." Seeing it objectively — that is the puruṣārtha of jñāna.
+    - **Why it is hard.** This is more inward, and thoughts are very strong. That is why the sādhanā of an ahaṅkārī person is very difficult: he is very stubborn and cannot change his thought (compare 1.15).
+    - **Effort governed by śāstra.** This is what the verse means by शास्त्रनियन्त्रितपौरुष: effort guided by the Guru and śāstra in these three — dharma, bhakti, jñāna — brings the hoped-for fruit; otherwise it brings harm.
 
 ## Verse 2.4.20 { #2-4-20 }
 
