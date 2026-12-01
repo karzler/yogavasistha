@@ -758,7 +758,7 @@
     1. it is **beginningless** (अनादि);
     2. it has **ānupūrvī** (आनुपूर्वी) — a fixed sequence: the order of the words is exactly as the ṛṣi heard it;
     3. it has **svara** — udātta and anudātta, the accents.
-    What fulfils these, and is of Īśvara, is the Veda. To "add a little modern matter to the Veda" would destroy its very Vedatva. That is why chanting must keep its svara: Vedic chanting is not meaning-dominant but sound-dominant — the power (शक्ति) of the word, its vibration, is primary. To sing "ॐ सह नाववतु" to harmonium and tabla as a tune misses the point.
+    What fulfils these, and is of Īśvara, is the Veda. To "add a little modern matter to the Veda" would destroy its very Vedatva. That is why chanting must keep its svara: Vedic chanting is not meaning-dominant but sound-dominant — the power (शक्ति) of the word, its vibration, is primary.
 - **The tradition's generosity.** By Bhagavān's grace, so vast a body of scripture has been given — Vyāsa after Vyāsa, Purāṇa after Purāṇa.
 
 ## Verse 2.3.30 { #2-3-30 }
@@ -865,7 +865,7 @@
 
 - **The granary.** Grain goes out, grain comes in; the heap seems the same, yet is never the same grain. So the world.
 - **Impermanence.** The Buddha's *anicca*: everything that arises is subject to change. The Yoga Vasiṣṭha shares this observation fully, and places beneath it the changeless Self.
-- **Now is the chance.** The world comes again and again and goes again and again; so do the jīvas — from birth to birth, century to century, creation to creation. The Gītā: <span class="parallel">भूतग्रामः स एवायं भूत्वा भूत्वा प्रलीयते</span> — *this same host of beings, coming into being again and again, dissolves* (8.19); <span class="parallel">प्रकृतिं स्वामवष्टभ्य विसृजामि पुनः पुनः । भूतग्राममिमं कृत्स्नमवशं प्रकृतेर्वशात्</span> — *I send forth again and again this whole host of beings, helpless (अवश), under the sway of prakṛti* (9.8). अवशम् — no one asks whether one wishes to go. Between pralaya and the next creation lie crores of years; in pralaya there is no awareness of anything — it is deep sleep — and then one returns, who knows where, with whatever karma. It will not happen by itself. Now is the chance: as an animal there would be no sādhanā, only chewing the cud.
+- **Now is the chance.** The world comes again and again and goes again and again; so do the jīvas — from birth to birth, century to century, creation to creation. The Gītā: <span class="parallel">भूतग्रामः स एवायं भूत्वा भूत्वा प्रलीयते</span> — *this same host of beings, coming into being again and again, dissolves* (8.19); <span class="parallel">प्रकृतिं स्वामवष्टभ्य विसृजामि पुनः पुनः । भूतग्राममिमं कृत्स्नमवशं प्रकृतेर्वशात्</span> — *I send forth again and again this whole host of beings, helpless (अवश), under the sway of prakṛti* (9.8). अवशम् — no one asks whether one wishes to go. Between pralaya and the next creation lie crores of years; in pralaya there is no awareness of anything — it is deep sleep — and then one returns, who knows where, with whatever karma. It will not happen by itself. Now is the chance: in an animal birth there would be no sādhanā.
 
 ## Verse 2.3.35 { #2-3-35 }
 
