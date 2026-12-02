@@ -64,6 +64,8 @@
 
 - **Fate dissolved into action.** This is Vasiṣṭha's core claim: "fate" is not a second power alongside our deeds; it is our deeds seen from the side of their results.
 - **Jaina teaching** is close: there is no creator who assigns fortunes; the soul binds itself by its own karma and frees itself by its own effort.
+- **यथा संयतते — mark this line.** As one strives, so one experiences. Do not bring prārabdha or Bhagavān into it. And by "effort" is meant three things: **śraddhā in one place, the saṅkalpa for it day and night, and tapas for it.** With these three a person can become something else altogether.
+- **Undivided trust.** Deep trust in Bhagavān comes when there is no trust left in saṃsāra. Trust here and trust there — in the world and in Bhagavān — and the trust in ten places takes the mind to ten places, weakens the saṅkalpa, divides the effort, and the result is small: one remains an under-performer.
 
 ## Verse 2.5.4 { #2-5-4 }
 
@@ -99,6 +101,9 @@
 
 - **The ram fight.** A vivid image: past tendencies butt heads with present resolve. Neither wins by right; the stronger wins. So one must make the present stronger.
 - **Hope in a simple law.** If the stronger wins, then the outcome is not sealed. One can always add strength to the present side.
+- **Two bulls fighting.** Past saṃskāra and karma, and present saṃskāra — these are the two fighting; the weaker loses and the stronger wins. Mark these verses: such verses will not be found elsewhere. The Upaniṣad does not speak this way; it simply says "you are Brahman" — prārabdha belongs to the jīva, which it has already shown to be mithyā. The Yoga Vasiṣṭha meets the seeker where he stands.
+- **Can prārabdha be changed?** It depends on how big the prārabdha is and how big the puruṣārtha. There is strong (प्रबल), middling (मध्यम) and weak (निर्बल) prārabdha. Three people go to a doctor with stomach pain. To the first: "gastric flu — this medicine, and you will be fine in a week." To the second: "appendicitis — it must be operated; rest three months; we hope there will be no complications." To the third, after scans and a biopsy: "fourth-stage cancer — no curative treatment, only palliative; three or four months; please pray." Weak, middling, strong. The first needs no special pāṭha. The second needs some — Sundarakāṇḍa, the Durgā Saptaśatī. The third needs a great deal — because the prārabdha is of 500 kilos. If one defeats it — there are people who did so, and the reports changed.
+- **So do sādhanā in proportion.** "My nature is very bad" — then do sādhanā: a hundred mālās, a hundred and fifty, sit four hours before Bhagavān, pray, weep, sing. Why can it not change?
 
 ## Verse 2.5.6 { #2-5-6 }
 
@@ -116,6 +121,9 @@
 **Pointers for Reflection:**
 
 - **Method and skill.** Not brute force but तन्त्र (technique) and योग (skilful application). The Gītā: <span class="parallel">योगः कर्मसु कौशलम्</span> — *yoga is skill in action* (2.50).
+- **अतः पुरुषयत्नेन यतितव्यं यथा तथा — somehow or other, keep striving.** Single, firm śraddhā; one saṅkalpa; much tapas — then the result comes. With a thousand saṅkalpas, propped up in a thousand places, Bhagavān too will say: there is nothing special here; he keeps throwing his hands everywhere.
+- **Why sādhanā may not bear fruit.** Either something is wrong in the anuṣṭhāna itself — anger during it; or one has not received a blessing, or has insulted someone who is displeased; or the mind is thrown in all directions, with ten thousand undertakings. Then the fruit comes slowly, drop by drop, as water trickles when the supply is low: "it is a little better, Swamiji" — because the sādhanā was small and the fruit of the past was large.
+- **The aim: let the present defeat the past.** Act so that the present effort defeats the faulty nature of the past — this is chiefly for svabhāva. Any great achiever, in adhyātma or anywhere, shows these three: he was very firm that he had to get it, he let everything else go, and he made great effort. "God helps those who help themselves": the person must make the effort; Īśvara changes the fruit.
 
 ## Verse 2.5.7 { #2-5-7 }
 
