@@ -44,6 +44,7 @@
 **Pointers for Reflection:**
 
 - **Eagerness as merit's fruit.** The longing to know is itself a sign of past good. The Gītā: <span class="parallel">बहूनां जन्मनामन्ते ज्ञानवान्मां प्रपद्यते</span> — *at the end of many births the wise one comes to Me* (7.19).
+- **महतः सुकृतोदयात् — mark this.** This knowledge comes from great merit (the ablative). One does not decide which teacher one will get or which text will come into one's hands: who knows a Yoga Vasiṣṭha even exists, or which book it is? Īśvara decides; such a conjunction is arranged. That it has come — with its explanation — is sukṛta.
 
 ## Verse 2.11.3 { #2-11-3 }
 
@@ -301,6 +302,7 @@
 **Pointers for Reflection:**
 
 - **Royal knowledge.** The Gītā: <span class="parallel">राजविद्या राजगुह्यं पवित्रमिदमुत्तमम्</span> — *this is the royal knowledge, the royal secret, the supreme purifier* (9.2). And: <span class="parallel">एवं परम्पराप्राप्तमिमं राजर्षयो विदुः</span> — *handed down in succession, the royal sages knew it* (4.2). In the Upaniṣads, kings like Janaka, Ajātaśatru and Pravāhaṇa teach brahmins.
+- **Given first to kings.** अध्यात्मविद्या … पूर्वं राजसु वर्णिता — hence it is also called rāja-vidyā, the kings' knowledge. So do not say "I am unlucky." One says it when what one wanted went to another — not that one lacked food or water. There is no perfectly lucky person; what one has, another may not. Do not draw quick conclusions — "everyone has it but me; my karma must be bad." *Do not define oneself from the standpoint of prārabdha; define oneself from the standpoint of Īśvara and of the Ātmā.*
 
 ## Verse 2.11.18 { #2-11-18 }
 
@@ -404,6 +406,9 @@
 **Pointers for Reflection:**
 
 - **Disgust is not dispassion.** Turning away from what is ugly is natural; turning away from what is attractive, because one sees through it, is wisdom.
+- **सतामुत्तमवैराग्यं विवेकादेव जायते — mark this.** Who does not turn away after seeing something repulsive? At a funeral one resolves to read the whole Gītā — "there is nothing in the world" — and two months later it has flown: *śmaśāna-vairāgya*, dispassion from losing something, forgotten once something else is gained (see 2.11.28). The vairāgya of the great is born of **viveka** alone: of sukha and duḥkha, of seer and seen, of eternal and non-eternal, of real and unreal. First of all, see: has sukha been found anywhere? There is no sukha out there, only a semblance of sukha; sukha is the nature of the Ātmā alone.
+- **Vairāgya is not helplessness.** It is not "things went wrong, so I renounced"; nor is the āśrama a place for those who failed. Gurudev was an achiever, excellent in English, a journalist; Swami Tapovan Maharaj came from a good family and was an accomplished writer and scholar. What they saw: *what I want inside, I cannot get from the world.*
+- **Churn this.** Find one relationship that gave exactly what one wanted — one place, one meal, one work, one achievement. What one wants: sukha at all times; in all places; from every person; without action; and the innermost sukha — more than physical, more than emotional, more than intellectual: spiritual. Which thing can give that? If joy comes from one thing, it will not be at another time and place. *It is a contradiction* — like trying to put the plate into the bowl. Viveka needs Bhagavān's grace too: He provides its infrastructure. Churn from within: suppose one got it — became prime minister — would one be happy, with that tension? Everything here is so transient: an aircraft lost within about a minute of take-off, its passengers a moment before laughing, with tea, passports and phones, people waiting to receive them — all अशाश्वत. Is it worth it?
 
 ## Verse 2.11.24 { #2-11-24 }
 
@@ -421,6 +426,7 @@
 **Pointers for Reflection:**
 
 - **A sign of purity.** Causeless dispassion shows a mind already cleansed by past practice. The Gītā on the one fallen from yoga: <span class="parallel">तत्र तं बुद्धिसंयोगं लभते पौर्वदेहिकम्</span> — *there he regains the understanding of his former life* (6.43).
+- **Without any cause.** ते महान्तो महाप्राज्ञाः निमित्तेन विनैव — for the great, vairāgya comes without an external trigger; they do not need something to go wrong. Their mind is pure. It is a sign of maturity not to see joy in the world: *the more one sees joy in it, the more immature, and the more one must be sad.*
 
 ## Verse 2.11.25 { #2-11-25 }
 
@@ -506,6 +512,7 @@
 **Pointers for Reflection:**
 
 - **Prepared soil.** The teacher's seed needs soft ground. The Buddha's parable of the sower makes the same distinction between soils (Saṃyutta Nikāya 42.7).
+- **अकृत्रिम — natural.** One becomes dispassionate naturally: a healthy mind that has already concluded, *what is in my mind, this world will never give me; only knowledge of the Self can.* Therefore योग्योऽसि — you are qualified.
 
 ## Verse 2.11.30 { #2-11-30 }
 
@@ -524,6 +531,9 @@
 
 - **Grace, after all.** After so much on effort, Vasiṣṭha names grace (प्रसाद). The two are not rivals: effort prepares, grace fulfils. The Kaṭha: <span class="parallel">यमेवैष वृणुते तेन लभ्यः</span> — *it is attained by the one whom it chooses* (1.2.23).
 - **Effort and grace together.** Śāntideva's path too joins heroic effort with deep reliance on the Buddhas' blessing.
+- **शुभा बुद्धिर्विवेकमनुधावति.** By the Lord's grace, the auspicious intellect of such a person runs after viveka, not after sense objects. It keeps asking: *what is truth? will this give me joy — how long, with everybody, at all times?* That question keeps running in the seeker's mind.
+- **Gurudev:** *the moment a person puts a question mark on all his achievements, he becomes a seeker.* One may do pūjā and japa and not be a seeker. The seeker is no fool about what he has and can have; he simply sees: it is not going to cure my problem — it will not give fearlessness, remove attachment, or give the peace I want. Reach the moon, become Indra — Indra has problems too: in charge of the universe, able to send rain or flood, yet he entered Diti's womb to break her embryo, and was infatuated with Ahalyā, taking Gautama's form by saṅkalpa — such power, yet he could not remove kāma, because ajñāna was there. Where this knowledge is, even the devas wish to come.
+- **A continuous practice.** Whenever one wants something, especially in the world, ask: *on getting it, will I be at peace? Will it be my final destination?* <span class="parallel">परीक्ष्य लोकान् कर्मचितान् ब्राह्मणो निर्वेदमायान्नास्त्यकृतः कृतेन । तद्विज्ञानार्थं स गुरुमेवाभिगच्छेत् समित्पाणिः श्रोत्रियं ब्रह्मनिष्ठम्</span> (Muṇḍaka 1.2.12).
 
 ## Verse 2.11.31 { #2-11-31 }
 
@@ -677,6 +687,7 @@
 **Pointers for Reflection:**
 
 - **Enduring the opposites.** The Gītā: <span class="parallel">मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः । आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत</span> — *contacts of the senses bring cold and heat, pleasure and pain; they come and go; endure them* (2.14). Knowledge gives the strength to endure.
+- **ज्ञानयुक्ति — without it, no one bears the opposites.** Cold, wind and heat; sukha and duḥkha; honour and dishonour. Why? *There is no finite receiver of sukha and duḥkha.* The moment ahaṅkāra receives anything, it blows it up and makes it very big. In the seer, it is not received; it is seen. Don't receive it, don't hold it, or one becomes a problematic person: *every problematic person holds on to something small.* Without this knowledge, the one who grasps the world's sorrows remains finite, saying "I am sad", "I am happy" — tackling that "I".
 
 ## Verse 2.11.40 { #2-11-40 }
 
@@ -694,6 +705,8 @@
 **Pointers for Reflection:**
 
 - **Dry grass.** The ignorant mind is dry fuel; every spark catches.
+- **The mūḍha keeps falling.** आपतन्ति प्रतिपदम् — at every step, again and again: "I am so troubled — Rāma, Rāma! What will become of me?" What happened? Duḥkha is the experience of smallness in *aham*: leaving aside all the good in the world, one has held one thing — "my son has gone", "my wife has gone", "he left me; I am alone; I have no one" — and defined *aham* by it. *Sadness is a habit* (see 2.2.5). As a flame burns dry grass, duḥkha-cintā burns the deluded.
+- **One who has heard Vedānta asks: who is sad?** "Are you consciousness or inert matter? A mixture of the two is impossible." Consciousness is full and infinite; matter is incomplete and finite; one is real, the other unreal. The jīva is a strange thing: *ahaṅkāra is not a possibility; it is a perceptibility.* A weight can be tied with a rope, because both have shape; space cannot be tied — make the knot, pull it tight, and the space is not bound. Consciousness is shapeless; it can form no knot with matter. <span class="parallel">जड़ चेतनहि ग्रंथि परि गई । जदपि मृषा छूटत कठिनई ॥</span> (Rāmacaritamānasa, Uttarakāṇḍa) — *the knot of the inert and the conscious has been tied; though false, it is hard to undo.* Then who can be sad, who happy? What is there to lose or gain? Without this knowledge there is no śānti and no sukha.
 
 ## Verse 2.11.41 { #2-11-41 }
 

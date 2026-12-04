@@ -80,6 +80,23 @@
 
 - **The text names itself.** मोक्षोपाय, "the means to liberation", is the Yoga Vasiṣṭha's own title. It is offered for both worlds: not only for monks.
 
+!!! note "Reflections: the sense of being deprived — and the knowledge that ends it"
+    Sargas 10 and 11 praise Self-knowledge. Why does the text rank it so high? The discourse begins from a simple measure.
+
+    **The greatest thing is what removes the greatest duḥkha.** Whoever has removed the most duḥkha from one's life becomes the most important person in it — even if not a relative. In the Kauṣītaki Upaniṣad (3.1), King Pratardana, having helped Indra defeat the asuras, is offered a boon; he asks for what is *most beneficial* (हिततमम्) for a human being. Indra, a knower at that time, teaches Self-knowledge — because from it all duḥkha goes.
+
+    **The hidden illness: "I was deprived".** Behind much duḥkha lies a sense of having been deprived (वंचित): by the husband or wife; in the office, where the opportunity that should have come did not; by parents, who did not send one to a good school; by everyone — "no one ever gave me the love I should have had"; "not one good person ever came my way" (not even mother?); "my prārabdha took it from me". It is such a common instinct. Note the word *myself*: "my body was deprived", "my education was deprived" — no objection. But "*I* was deprived" — repeat it three times and duḥkha comes. Love was not given? The sun and moon, the breeze that embraces one the moment one steps outside, the love of one's mother — and still the feeling does not go, not even for Indra.
+
+    **Checking the claim — "I am deprived" is false.**
+    - *It is not there all the time.* It comes now and then; when one smiles, laughs, or the topic changes, it is gone. A breeze passes through the mind; given no value, it passes. Given value and rehearsed — "yes, it is so, it is so" — it stays and hardens.
+    - *It is absent in deep sleep*, where *aham* is experienced as full; samādhi need not even be mentioned.
+    - *It has a seer.* "I am deprived" — is this seen, or not? If it is seen, the seer is not it. A verse cited in the discourse: <span class="parallel">दुःखी यदि भवेदात्मा कः साक्षी दुःखिनो भवेत्</span> — *if the Self itself became sorrowful, who would be the witness of the sorrowful?* When the vṛtti of duḥkha has gone, one says "I was sad this morning, and now I am not": there must be a common factor present at both times.
+    - *So:* duḥkha is a synonym for ajñāna, and sukha and ānanda are synonyms for jñāna. "I have gone through so much; that period damaged my health; I still cannot sleep" — stop playing that tune. Enter Vedānta: it is a joy that satisfies completely.
+
+    **Self-knowledge is not theory.** It is not "theory now, practical later", nor an academic interest. The Gītā: <span class="parallel">राजविद्या राजगुह्यं पवित्रमिदमुत्तमम् । प्रत्यक्षावगमं धर्म्यं सुसुखं कर्तुमव्ययम्</span> (9.2) — *very easy to practise* and directly experienced; and <span class="parallel">अश्रद्दधानाः पुरुषा धर्मस्यास्य परंतप । अप्राप्य मां निवर्तन्ते मृत्युसंसारवर्त्मनि</span> (9.3): without it one returns to the path of death and saṃsāra. Why? Because the "deprived" personality has a vāsanā; it is not deprived — its vāsanā is so large that, measured against it, it did not get enough. That vāsanā brings the next birth.
+
+    **No vidyā gives sukha; it gives facilities.** In the Chāndogya (7.1.2–3), Nārada comes to Sanatkumāra listing all the sciences he knows, and says: <span class="parallel">सोऽहं भगवः शोचामि</span> — *yet, Lord, I grieve*; <span class="parallel">तरति शोकमात्मवित्</span> — *the knower of the Self crosses sorrow* — *take me across.* In the Kaṭha, Yama offers Naciketas wealth, apsarās with attendants, chariots and horses; Naciketas answers: <span class="parallel">न वित्तेन तर्पणीयो मनुष्यः</span> (1.1.27) — *a human being is not satisfied by wealth*. Money reaches only the body; its comfort does not reach the mind; a duḥkha of the mind money cannot remove. "Then what do you want?" — the Self: <span class="parallel">अन्यत्र धर्मादन्यत्राधर्मात्</span> (1.2.14). So here, in Sargas 10 and 11, Self-knowledge is praised, and Rāma is praised for his jijñāsā. The Gītā: <span class="parallel">अध्यात्मविद्या विद्यानाम्</span> (10.32) — of all sciences, I am the science of the Self. The vidyā Bhagavān Rāma receives, Bhagavān Kṛṣṇa teaches, and Śiva as Dakṣiṇāmūrti gives — they did not speak of the weather.
+
 ## Verse 2.10.5 { #2-10-5 }
 
 <p class="shloka">
@@ -96,6 +113,11 @@
 **Pointers for Reflection:**
 
 - **How to listen.** Verses 5–7 describe the right inner posture for hearing: renouncing inwardly, calm, content, attentive. The Muṇḍaka: the teaching is given <span class="parallel">प्रशान्तचित्ताय शमान्विताय</span> — *to one whose mind is calm and who is self-controlled* (1.2.13).
+- **अपुनर्ग्रहणाय — so as not to be born again.** Not going up and down through many *ahams*. What is to be dropped is संसारवासना: the vāsanā to *become* some *aham*. "I have to become this" means: "I don't have now the joy I will get later. After marriage I will be happier; after the job; after the money; my good time will come" — which means now is not good. This vāsanā spoils the present, while the one *aham* that is greater than anything one wants to become, in which there is infinite sukha, is here *now*. The ocean forgot it was the ocean and thought it was a small wave: "one day, when I become a big wave, I will show everyone." That is saṃsāra-vāsanā.
+- **The distance is the area of worry.** *What I am today and what I want to become — that distance is the area of worry.* Wherever one thinks of becoming, there is anxiety: one has signed a contract — "unless I have this, become this, I will not be happy." Its cost: kāma, krodha, jealousy, tension, complexes — "he became what I wanted to become; he is a man of achievement; I am only a man."
+- **Brahma-vidyā is the foundation of all vidyās.** <span class="parallel">ब्रह्मा देवानां प्रथमः सम्बभूव … स ब्रह्मविद्यां सर्वविद्याप्रतिष्ठाम्</span> (Muṇḍaka 1.1.1). How the foundation? The sukha of whatever *aham* any vidyā makes one is already present in brahma-vidyā — as the ocean is the support of every wave. What will one become; how big? Not even a drop of this joy is had by all the kings of the world together — the Taittirīya builds its units of ānanda (2.8) through Indra, Bṛhaspati and Brahmā, and Brahmā's is but a drop of this. And one becomes fearless: <span class="parallel">अभयं वै जनक प्राप्तोऽसि</span> (Bṛhadāraṇyaka 4.2.4). It is told of a mahātmā in the forests near Ṛṣikeśa who stood face to face with a tiger and said, "If you must eat, eat; my purpose is fulfilled" — he was doing japa of *so'ham*. For the exposition of this vidyā the great texts exist; for it Swami Tapovan Maharaj and Gurudev came.
+- **If not happy today, no guarantee tomorrow.** Do not think the situation will be gone tomorrow: something else will come. There is nothing called a problemless situation.
+- **शमसंतोषौ संपूर्णौ, उदारया धिया** — with śama and santoṣa full, and a generous mind (the next sarga takes up śama).
 
 ## Verse 2.10.6 { #2-10-6 }
 
@@ -130,6 +152,7 @@
 **Pointers for Reflection:**
 
 - **Beyond pleasure and pain.** Not more pleasure but the end of the swing between them. The bliss that remains is not one side of a pair. The Gītā: <span class="parallel">सुखमात्यन्तिकं यत्तद्बुद्धिग्राह्यमतीन्द्रियम्</span> — *the final happiness, grasped by understanding, beyond the senses* (6.21).
+- **सुखदुःखक्षयकरं महानन्दैककारणम्.** The small sukhas and duḥkhas end; the great ānanda comes. मोक्षोपायमिमं … शृणु — hear this means to mokṣa.
 
 ## Verse 2.10.8 { #2-10-8 }
 
@@ -182,6 +205,7 @@
 **Pointers for Reflection:**
 
 - **A student's curiosity about lineage.** Who said it, why, and how did it reach you? These are fair questions to ask of any teaching.
+- **The lineage.** Rāma asks who taught this. Vasiṣṭha: Brahmā taught me, and Bhagavān Nārāyaṇa taught Brahmā. The teaching comes through a paramparā.
 
 ## Verse 2.10.11 { #2-10-11 }
 
@@ -201,6 +225,10 @@
 
 - **The story begins with consciousness.** Before Viṣṇu or Brahmā, there is चिदाकाश, the space of consciousness — one of the central terms of the Yoga Vasiṣṭha (glossary).
 - **The lamp in all beings.** The Kaṭha: <span class="parallel">तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति</span> — *all shines after it as it shines; by its light all this is lit* (2.2.15).
+- **What Bhagavān taught, in one line.** अस्त्यनन्तविलासात्मा — *there is* the Self whose play is endless: the substratum (adhiṣṭhāna) of māyā's play. सर्वगः — all-pervading; सर्वसंश्रयः — the support of all.
+- **चिदाकाश is figurative.** Consciousness is not a space. Because the world comes and goes in consciousness, it is spoken of figuratively as space: चित् आकाश इव — consciousness *as though* space (a karmadhāraya). (Cidākāśa, cittākāśa and bhūtākāśa are the three ākāśas of 1.17 and 2.3.) These words come again and again; make friends with them.
+- **अविनाशात्मा, प्रदीपः सर्वजन्तुषु.** (The अ of अविनाशात्मा is hidden by sandhi.) प्रदीपः is singular: *one* light in all beings — "my Self, your Self, her Self, all are one."
+- **The greatest bhāgya.** Brahmā spoke of this; that it is spoken of today is great fortune: the greater the duḥkha it removes, the greater the fortune. Bhaga is defined: <span class="parallel">ऐश्वर्यस्य समग्रस्य धर्मस्य यशसः श्रियः । ज्ञानवैराग्ययोश्चैव षण्णां भग इतीरणा</span> (Viṣṇu Purāṇa 6.5.74) — sovereignty, dharma, fame, prosperity, jñāna and vairāgya. Aiśvarya, yaśas and śrī are outer bhāgya; dharma, vairāgya and jñāna are inner — far greater, because the outer will go and the inner will not. One who has jñāna is the most fortunate, because duḥkha will not touch him.
 
 ## Verse 2.10.12 { #2-10-12 }
 
@@ -373,6 +401,9 @@
 
 - **ज्ञानादेव.** "By knowledge alone." The Śvetāśvatara: <span class="parallel">तमेव विदित्वाति मृत्युमेति नान्यः पन्था विद्यतेऽयनाय</span> — *knowing Him alone one passes beyond death; there is no other path to go* (3.8).
 - **Nirvāṇa** — the Yoga Vasiṣṭha uses the same word as the Buddha, and calls its sixth book by that name.
+- **What nirvāṇa means.** The root वा has two senses, *gandha* (smell) and *gati* (movement): the state of *aham* in which there is no vāsanā and no movement is nirvāṇa. A teacher's gloss: *nirgata-bāṇa* — that from which the arrows have gone: the arrow "I will die", the arrow "I am a fool", the arrow "I am sad". <span class="parallel">नमामीशमीशान निर्वाणरूपम्</span> (Rudrāṣṭaka, Rāmacaritamānasa, Uttarakāṇḍa).
+- **Rebirth is the journey from *aham* to *aham*.** That is wandering: one does not live life; *one has gone from one limited, finite "I" to another limited, finite "I"*. When that "I" was not there, one thought it better than this one; on reaching it, one finds another "I" better still — chasing some "I", one dies while chasing. That is punarjanma. The consciousness behind all these *ahams* is nirvāṇa — न जायते न म्रियते — attained by that knowledge alone.
+- **Tiredness comes from *aham*.** Someone one dislikes sits next to one, doing nothing — and one is tired at once and wants to move. Why? He once gave one a small *aham* ("you are a slow goods-train"); *one does not live with the person, one lives with the "I" given by that person.* That "I" may also come from one's own actions — "I am not good" — and it exhausts. *We tire of the aham, not of work.* "Let's go out, let's change something" — the *aham* goes along; a different meal will not change it. In sādhanā the *aham* grows large, because Īśvara comes in.
 
 ## Verse 2.10.22 { #2-10-22 }
 
@@ -390,6 +421,7 @@
 **Pointers for Reflection:**
 
 - **Not the means, but not useless.** They are not the direct means of liberation; they prepare the ground. The Gītā: <span class="parallel">यज्ञो दानं तपश्चैव पावनानि मनीषिणाम्</span> — *sacrifice, giving and austerity purify the wise* (18.5). Purification is preparation; knowledge is liberation.
+- **Action does not overcome *aham*.** Knowledge alone is the means; tapas, dāna and tīrtha are not the means — they may serve to cleanse the mind. *The "I" one gets from action remains after the action is over*; good and bad actions create an "I" that stays a long time, perhaps till death, and one keeps patching over it with more activity — and its colour returns.
 
 ## Verse 2.10.23 { #2-10-23 }
 
