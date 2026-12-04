@@ -246,6 +246,11 @@
 **Pointers for Reflection:**
 
 - **Effort for the highest aim.** Vasiṣṭha's praise of effort is not about worldly success alone. Its highest use is the crossing of saṃsāra. The Muṇḍaka: <span class="parallel">नायमात्मा बलहीनेन लभ्यः</span> — *this Self is not attained by the weak* (3.2.4).
+- **Step one: knowing hita and ahita.** Bhagavān has given man one special thing: he can recognise his own **hita** (what is truly good for him) and **ahita** (what harms him). It is not that animals lack intelligence — each has it in its own field: one a keen sense of smell, the vulture keen sight, another great speed. But man can think far ahead: will this bring sukha or duḥkha later? bondage or freedom? Used well, this faculty at least makes clear what is right and what is wrong. Before sādhanā, this must be known: āsakti will make one fall somewhere; krodha will burn; ahaṅkāra will cut one off from everyone. (This is still at the level of vyāvahārika vṛttis, not yet the Ātmā.) And if one does not know, there are śāstra and satsaṅga to make one feel, "this is where I suffered a great deal." No one can honestly say he has not suffered through āsakti, or through ahaṅkāra; a little honesty is all that is needed. Gosvāmī Tulasīdāsa: <span class="parallel">हित अनहित पसु पच्छिउ जाना</span> — even beasts and birds know what is good and bad for them. And Bharata, when the kingdom was offered to him: <span class="parallel">हित हमार सियपति सेवकाई । सो हरि लीन्ह मातु कुटिलाई</span> — *my good lies in serving the Lord of Sītā, and my mother's crookedness has taken that away* — he knew that by taking the kingdom the remorse of having caused another's suffering would never leave him.
+- **Every vṛtti is a vehicle.** Every vṛtti has its eyes and its gait; every vṛtti is a vāhana that will take one somewhere. A person does not go; his vṛtti takes him — to business, to theft, or to becoming a saint. The vṛtti of śraddhā has brought one here. A vṛtti of jijñāsā took Gurudev to Tapovan Mahārāj; a vṛtti of vairāgya took Tapovan Mahārāj from Kerala to Vārāṇasī, with nothing in his hands, no answer to his brother's question of when he would return. So it must be asked: will the saṃskāras within take one upward, or in ten years will one be more disturbed than today? How does one wish to see oneself in 2035 — or in the next life? Which good quality does one wish to see grown, which fault removed? The road-map of life should be a little clear. When Nārada was going in anger to curse Bhagavān Viṣṇu, Bhagavān himself met him on the way: "where are you going in such agitation?" — for anger is one of the gates of hell: <span class="parallel">त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः । कामः क्रोधस्तथा लोभः</span> (Gītā 16.21). As the physical eye sees the path, the pit and the stairs, there is a spiritual eye that sees: this vṛtti leads to saṃsāra, this to mokṣa; this will take me to some mother's womb, this will make me one with Brahman; this is śreyas, this preyas. At least this much must be clear. That is the first step.
+- **Step two: intense effort needs intense pain — and intense attraction.** Knowing right from wrong is good; but intense effort comes only when there is an intense experience of pain. If one sees a snake in one's room, one runs out at once and calls for help; one does not say, "it is late, stay the night; we'll talk tomorrow." One would not tolerate it for a second. People run hard from a fire, from an earthquake. Until there is an intense resolve to take up and to give up, sādhanā has no intensity. If there is āsakti and ahaṅkāra and no wish to remove them, how will effort be intense — and without effort, how will fruit come? Every action needs its quota of effort; mild effort brings mild fruit. The lukewarm approach — "somewhere, sometimes, a little" — does not work here, because the roots of our faults are deep. The second need is a very great attraction to the truth — as a very hungry man runs to food, a very thirsty man to water: "don't praise me now; give me water!" How much longing is there for meditation, for vairāgya, for Self-knowledge? Gurudev used to give the Vivekacūḍāmaṇi's example: one whose head is on fire does not say, "it can wait"; he runs to put it out. Here puruṣārtha is needed.
+- **Creating the pain.** A person can create this pain. A diabetic who goes on eating sweets while taking his medicine regularly is scolded by his doctor: "you are wasting your money and your time; your eyes, your kidneys, your feet will go." The doctor frightens him because he has seen many cases. That is why Gurus too scold a little: alcohol kills once; this will kill birth after birth. Without creating some pain, effort does not become intense — as one wearing a warm coat in a warm room bears it at first, out of hesitation, until the heat grows too great to bear. Śrī Rāmakṛṣṇa would weep every evening: "Another day gone, and still no darśan of Mother." The point of scolding is to create pain within over the mistakes one is making. One who keeps making mistakes and stays merry — why would he do japa, why come to satsaṅga? He does not see the pit ahead: death is coming, another birth; this time will not return; such teaching may not come again; very few attempts remain. Do not think that what one is getting now will go on coming. That is why puruṣārtha is needed — and ālasya is its greatest enemy.
+- **असद्दैवमधःकृत्वा.** Put the bad daiva — bad prārabdha from past lives, bad vṛtti, bad svabhāva — underfoot. How? नित्यमुद्रिक्तया धिया — with an intellect ever inspired, full of enthusiasm to go beyond it, to avoid the mistake. संसारोत्तरणम् — to cross saṃsāra: how many more times will one be unhappy, angry, tense, jealous? Effort means closing the distance between where one is now and where one needs to be, as one asks a slow driver to hurry when one must arrive on time.
 
 ## Verse 2.5.14 { #2-5-14 }
 
@@ -263,6 +268,8 @@
 **Pointers for Reflection:**
 
 - **Strong language.** "Donkeys among men" — Vasiṣṭha does not soften his words for the prince. Idleness wastes a human birth. Śāntideva: <span class="parallel">क्षणसम्पदियं सुदुर्लभा प्रतिलब्धा पुरुषार्थसाधनी</span> — *this rare opportunity, so hard to gain, which can accomplish the aims of a human being, has been won* (Bodhicaryāvatāra 1.4).
+- **Do not be without effort — "like donkeys among men".** न गन्तव्यमनुद्योगैः साम्यं पुरुषगर्दभैः: Vasiṣṭha says it plainly to Rāma — do not become like idle men. उद्योगस्तु यथाशास्त्रम् — effort according to śāstra — achieves both worlds (लोकद्वितय), whether svarga or mokṣa.
+- **Grace and effort.** "But Bhagavān's kṛpā…" In earning money no one waits at home for grace: eight hours of work, business plans, flights, meetings, overtime. Only in pūjā does one talk of grace. Grace does not come like that; when one strives a great deal, Bhagavān's heart melts. The Guru too: one person came on a Sunday to ask about the second verse of Gītā 15, and was told to come the next Sunday; he came, and was told the same — the third Sunday, the fourth, the fifth; meanwhile he tidied the room and did the dusting. Seeing such sincerity, the Guru feels: he deserves to be told. One is under serious observation by God and Guru — how much effort, how much one has obeyed, how much given up. The one who makes effort receives more help from Īśvara.
 
 ## Verse 2.5.15 { #2-5-15 }
 
@@ -281,6 +288,8 @@
 
 - **By oneself.** No one else can do it for us. The Dhammapada: *tumhehi kiccaṃ ātappaṃ, akkhātāro tathāgatā* — *you yourselves must strive; the Buddhas only show the way* (276).
 - **The lion.** Not a timid escape but a lion's power. The text constantly pictures the seeker as a lion (2.6.28).
+- **स्वयं बलात् — forcing oneself out of the pit.** कुहर is a pit, a well from which one cannot climb out alone; fallen into a well, one must call out: "Is anyone there? Hari Om!" Saṃsāra is that well; one must call Rāma, call much: <span class="parallel">जराजन्मदुःखौघतातप्यमानं प्रभो पाहि आपन्नमामीश शम्भो</span> (Rudrāṣṭakam). And one must push oneself — बलात्. "It's late, I'm tired, my body aches; ten mālās would take an hour; the schedule is so tight." Then do not lie on the bed — get up, sit on the āsana, take the mālā and start; if one yawns, that mālā is cancelled, and one begins again after ācamana. After one or two mālās the rhythm comes and the saṃskāra awakens. In life one has to force oneself a little.
+- **Like a lion from a cage** (हरिः पञ्जरादिव): break out of the enemy's cage of saṃsāra with effort.
 
 ## Verse 2.5.16 { #2-5-16 }
 
@@ -299,6 +308,8 @@
 
 - **Daily reflection on death.** Not morbid, but a spur to effort. The Buddha recommended daily recollection of death (*maraṇasati*): "I am of the nature to die; I have not gone beyond death" (Aṅguttara Nikāya 5.57).
 - **Animal and human.** Eating, sleeping, fearing and mating we share with animals; reflection and dharma are what make us human. The Hitopadeśa: <span class="parallel">धर्मो हि तेषामधिको विशेषो धर्मेण हीनाः पशुभिः समानाः</span> — *dharma is what distinguishes them; without it they are like animals*.
+- **प्रत्यहं प्रत्यवेक्षेत देहं नश्वरमात्मनः — mark this.** Every day, look at the perishable body. Write in a diary each morning: *this may be my last day.* Not "it is" — but it may be. How would one behave that day — how much would one quarrel, how much would one love? The noose hangs over all of us: if not today, then tomorrow. Do not stay asleep in the trivialities of food and comfort. Was the body given for this?
+- **संत्यजेत्पशुतुल्यं — give up what is like the animal.** There is an animal in every person — its attachments and reactions; give them up well. श्रयेत्पुरुषोचितम् — go to those who are great: those with better experience, better study, better meditation, better realisation than oneself. Learn from them: how they respond, what their peace is like, how disciplined their daily routine is, their tapas, their niyamas, their conduct.
 
 ## Verse 2.5.17 { #2-5-17 }
 
@@ -316,6 +327,7 @@
 **Pointers for Reflection:**
 
 - **A deliberately ugly image.** The comfortable life of mere eating and drinking is compared to a worm in a wound. Vasiṣṭha wants Rāma to feel revulsion at wasting life — the opposite of the comfortable numbness that passes for contentment.
+- **Do not be caught like a worm in a wound.** Food and drink, soft things, comforts at home — कलिलं कोमलम् — do not get stuck in them like a worm in a wound, and do not burn up your age, your youth, in them: it will not come back.
 
 ## Verse 2.5.18 { #2-5-18 }
 
@@ -333,6 +345,9 @@
 **Pointers for Reflection:**
 
 - **Simple and hard.** The rule is easy to state and hard to accept, because it removes every excuse. The Bṛhadāraṇyaka: <span class="parallel">पुण्यो वै पुण्येन कर्मणा भवति पापः पापेन</span> — *one becomes good by good action, bad by bad* (3.2.13).
+- **शुभेन पौरुषेणाशु शुभमासाद्यते फलम् — mark this.** Good effort quickly brings good fruit; bad, bad — there is no separate "daiva". **Śubha** means that whose saṅkalpa is for Īśvara, for Bhagavān, for the Guru's pleasure: intention is the most important thing in any action.
+- **The intense saṅkalpa in each path.** "How can we have an intense saṅkalpa day and night? We are not Upamanyu; we have work, home, office." **Karma-yoga** is exactly the intense saṅkalpa to please Īśvara while doing all one's work — <span class="parallel">ये तु सर्वाणि कर्माणि मयि संन्यस्य मत्पराः</span> (Gītā 12.6); and <span class="parallel">यत्करोषि यदश्नासि यज्जुहोषि ददासि यत् । यत्तपस्यसि कौन्तेय तत्कुरुष्व मदर्पणम्</span> (9.27): five times "yat" — whatever you do, even combing your hair, bathing, do it with the saṅkalpa of My pleasure. Karma-yoga is a prayerful attitude of surrender to God: before an action, one prays, "Bhagavān, let the fruit of this action be satsaṅga and vairāgya." Where one can win easily there is no prayer; prayer comes where one keeps losing — to laziness, to anger, to ahaṅkāra — which is why the Upaniṣads and the Rāmāyaṇa are so full of prayers. In **bhakti-yoga** the intense saṅkalpa is: "I am Bhagavān's alone." In **jñāna-yoga**: "I am Brahman" — in the morning one was Brahman; by evening the bhrama came back. आशु — quickly: Śiva is called आशुतोष, the quickly pleased.
+- **Do not bring prārabdha to the level of vṛtti.** "It is prārabdha, Swamiji — I can't come to you; I can't do japa; I can't control my anger." Do not bring prārabdha there. What is at the level of vṛtti is in one's hands; prārabdha belongs to the level of situation.
 
 ## Verse 2.5.19 { #2-5-19 }
 
@@ -368,6 +383,7 @@
 **Pointers for Reflection:**
 
 - **Fortune favours effort.** Lakṣmī, goddess of prosperity, does not stay with the passive. The proverb: <span class="parallel">उद्योगिनं पुरुषसिंहमुपैति लक्ष्मीः दैवेन देयमिति कापुरुषा वदन्ति</span> — *Lakṣmī comes to the lion-like man of effort; it is cowards who say "fate will provide"* (Hitopadeśa).
+- **Viśvāmitra.** By pauruṣa alone great ones like Viśvāmitra attained brāhmaṇatva. "Daiva drives me" is the talk of those whose understanding is burnt (दग्धधियाम्).
 
 ## Verse 2.5.21 { #2-5-21 }
 
@@ -385,6 +401,8 @@
 **Pointers for Reflection:**
 
 - **The first use of effort.** Not wealth or fame, but विवेक and study. Effort serves knowledge. The Bṛhadāraṇyaka: <span class="parallel">आत्मा वा अरे द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यः</span> — *the Self is to be seen, heard about, reflected on and meditated upon* (2.4.5).
+- **विवेकं पूर्वमाश्रयेत् — discernment first.** Recall the stages: sukha-duḥkha viveka, then jaḍa-cetana and draṣṭā-dṛśya viveka, then nitya-anitya, then sat-asat viveka (see 1.16). We discern all day — which vegetable, which clothes, whose company. Discern in the same way here: was this real? Did I gain a very big experience with this person for whom I gave so much time? So much effort for a dish whose taste lasts five minutes — and at sixty or sixty-five? The taste-vāsanā should decrease with age; instead it grows. Without sat-asat and draṣṭā-dṛśya viveka, japa becomes a burden; if one has done only two or three mālās for years, add one mālā every six months.
+- **आत्मज्ञानमहार्थानि शास्त्राणि प्रविचारयेत्.** Study the śāstras of Self-knowledge, the Upaniṣads; hear much, reflect much: how can the seer and the seen be one? If the seer is the illuminer of the seen, how can it be one with it? If we know "this is the body", how can we be tall or short? "It is not possible — then why do I feel 'I walk', 'I sat', 'I was insulted'?" When we weep, the seer remains at peace; it makes no difference to it; and it is right here, within. Reflect on that.
 
 ## Verse 2.5.22 { #2-5-22 }
 
@@ -402,6 +420,8 @@
 **Pointers for Reflection:**
 
 - **Again: thinking is not doing.** Verse 2 said it gently; here sharply. A spiritual life that stays in the head is wishful thinking (दुरीप्सित).
+- **Absorption in the work: Vācaspati Miśra.** चित्ते चिन्तयतामर्थं यथाशास्त्रं निजेहितैः — reflect according to śāstra, for one's own good. Vācaspati Miśra was writing his commentary on Śaṅkara's Brahma-sūtra-bhāṣya by lamplight when a strong wind blew the lamp out, and a woman came and relit it. "O devī, who are you?" "I am your wife." For twenty-five or thirty years she had served him silently, not wishing to disturb his great work; he had been so absorbed in the next sūtra that he had never noticed her. To honour her he named the commentary after her — the **Bhāmatī** — and to this day students ask, "what does the Bhāmatī say?" Such people are born once or twice in centuries.
+- **Fie on small desires.** For those who do not reflect on the anantatā of the Ātmā and fulfil only their small wishes — धिक् — fie on that. These are not the discourse's words but Vasiṣṭha's, in this verse.
 
 ## Verse 2.5.23 { #2-5-23 }
 
@@ -420,6 +440,7 @@
 
 - **Effort has limits.** Vasiṣṭha is not naive. Effort must work with the nature of things: you cannot squeeze a gem from ordinary rock. Effort is powerful within the order of the world, not against it.
 - **Reading note.** The first line is partly corrupt in the online text (नवानन्तं, अभिवाच्छ्यते); read as न वा अनन्तं … अभिवाञ्छ्यते.
+- **To know the jewel needs little effort.** It is not that an endless effort is needed. If a jewel is hidden within, one only has to recognise it, to know it — and knowing does not take much action. At least know that the jewel is within.
 
 ## Verse 2.5.24 { #2-5-24 }
 
@@ -455,6 +476,8 @@
 
 - **Three supports.** सच्छास्त्र, सत्सङ्ग, सदाचार — the triad that recurs throughout Book 2. Effort is the engine; these three are the road.
 - **The Buddha's triad** is similar: *sīla, samādhi, paññā* — conduct, concentration, wisdom. And Jainism's three jewels: right faith, right knowledge, right conduct (Tattvārtha Sūtra 1.1).
+- **Śāstra, satsaṅga, sadācāra.** Pauruṣa means making one saṅkalpa and pursuing it with intense śraddhā — śraddhā, saṅkalpa, tapas, and steady effort — through three things: **sadācāra** at the level of conduct — keep the character good, keep oneself in control; **satsaṅga** at the level of the intellect; and **śāstra**, which shows what is, to be reflected on. Then it bears its fruit within.
+- **How to begin.** First fix one's path — karma-yoga, bhakti-yoga or jñāna-yoga. How? With the Guru's help; if there is no Guru, pray to Bhagavān. Then make that saṅkalpa intense — as at the start: find out how great the loss will be if it does not happen; look at the pit into which one will fall, and at the anantatā that will be gained. Then go into śāstra, satsaṅga and sadācāra, and make the effort.
 
 ## Verse 2.5.26 { #2-5-26 }
 
@@ -472,6 +495,8 @@
 **Pointers for Reflection:**
 
 - **A promise.** Rightly directed effort is never lost. The Gītā: <span class="parallel">नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते</span> — *here no effort is lost and no harm results* (2.40).
+- **याति निष्फलयत्नत्वं न कदाचन — never fruitless.** Vasiṣṭha encourages: even a little effort will bear fruit. The Gītā: <span class="parallel">न हि कल्याणकृत्कश्चिद्दुर्गतिं तात गच्छति</span> — *no one who does good ever comes to a bad end* (6.40).
+- **Dhruva's bones.** When Dhruva was granted darśan in six months, the brāhmaṇas who had done tapas for years were upset: "Bhagavān is partial." Bhagavān came as a boatman and took them on the river, where heaps of blackened bones lay. "What are these?" "The bones of Dhruva's bodies, from the lives in which he was wondering how to do sādhanā." Further on, whiter bones: "these are from when he began the japa of ॐ नमो भगवते वासुदेवाय." So many births it had taken him. <span class="parallel">बहूनां जन्मनामन्ते ज्ञानवान्मां प्रपद्यते । वासुदेवः सर्वमिति स महात्मा सुदुर्लभः</span> (Gītā 7.19). One sees another's effect, not the effort it took to get there; he seems to walk about as a jñānī at ease, but it was not easy.
 
 ## Verse 2.5.27 { #2-5-27 }
 
@@ -489,6 +514,7 @@
 **Pointers for Reflection:**
 
 - **Hope for the poor.** Effort is not the privilege of princes. Those starting with nothing have risen highest. Rāma, a prince, has no excuse.
+- **From poverty to Indra's rank.** Even the poor and suffering reach equality with Indra by pauruṣa. A Purāṇa tells of a poor brāhmaṇa, a beggar outside the Mahākāla temple, who offered arghya to Sūrya every day and bowed again and again; in his next life he became a king. In Sanskrit, if one catches it, the meaning goes deep into the heart.
 
 ## Verse 2.5.28 { #2-5-28 }
 
@@ -506,6 +532,7 @@
 **Pointers for Reflection:**
 
 - **From childhood.** Habits laid down early carry one far. Rāma was raised in the company of sages; that early practice is now ripening.
+- **आबाल्यादलमभ्यस्तैः — from childhood, practise abundantly** — śāstra, satsaṅga and the rest; अलम् means "very much". Read the books one buys, thoroughly. स्वार्थ here means one's own true end: Self-knowledge, Self-realisation. Do not postpone it to old age — when the ears no longer hear, people listen to satsaṅga; when they can no longer sit, they meditate; when the eyes fail, they want to read śāstra. Meanwhile the days go by. Śaṅkara: <span class="parallel">दिनयामिन्यौ सायं प्रातः शिशिरवसन्तौ पुनरायातः । कालः क्रीडति गच्छत्यायुस्तदपि न मुञ्चत्याशावायुः</span> — *day and night, evening and morning, winter and spring come again and again; time plays, life ebbs away, and still the wind of desire does not let go*; <span class="parallel">अङ्गं गलितं पलितं मुण्डं दशनविहीनं जातं तुण्डम् । वृद्धो याति गृहीत्वा दण्डं तदपि न मुञ्चत्याशापिण्डम्</span> — *the body is worn, the head grey, the mouth toothless; the old man walks with a stick, and still he does not let go of the lump of desire*; <span class="parallel">भज गोविन्दं भज गोविन्दं गोविन्दं भज मूढमते । सम्प्राप्ते सन्निहिते काले नहि नहि रक्षति डुकृञ्करणे</span> (Bhaja Govindam).
 
 ## Verse 2.5.29 { #2-5-29 }
 
@@ -541,6 +568,7 @@
 
 - **Laziness as the root.** Śāntideva names laziness (आलस्य) as the opposite of effort: <span class="parallel">आलस्यं कुत्सितासक्तिर्विषादात्मावमन्यना</span> — *laziness, attachment to what is base, despondency and self-contempt* (Bodhicaryāvatāra 7.2).
 - **Mahāvīra** told his disciple Gautama again and again: *samayaṃ goyama mā pamāyae* — *Gautama, do not be careless for even a moment* (Uttarādhyayana Sūtra 10).
+- **What ālasya is.** If there were no ālasya in the world, who would not be rich and learned, who would not do sādhanā? The word: रस becomes लस (र and ल are treated as one), so अरस becomes अलस, and its state is आलस्य — when the duty is clear, but there is no रस, no taste, for it. "Offer a flower to Bhagavān" — "I'll do it after I've dressed." "You'll be late" — "going, going." One wonders how these verses catch every one of our nerves; each listener feels they are spoken to him.
 
 ## Verse 2.5.31 { #2-5-31 }
 
@@ -559,6 +587,9 @@
 
 - **Self-examination.** The adult task: look honestly at one's own strengths and failings. This is where effort begins — not with the world, but with oneself.
 - **Śāntideva** on vigilance: <span class="parallel">एतदेव समासेन संप्रजन्यस्य लक्षणम् । यत्कायचित्तावस्थायाः प्रत्यवेक्षा मुहुर्मुहुः</span> — *this, in short, is the mark of vigilance: examining again and again the state of body and mind* (Bodhicaryāvatāra 5.108).
+- **In youth, examine your virtues and faults.** Childhood went in play. In youth one has two strong arms — go and serve someone with them; keep the company of mahātmās and the learned; hearing again and again, the intellect becomes pure. कुर्वीत स्वगुणदोषविचारणानि — examine your own virtues and faults. While young one can change: the body is with one, the eyes can read, one can sit straight; later things go wrong. Come on — whip yourself a little.
+- **Gratitude.** How hard the saints work to wake us; praṇāms to them, and to the traditions that preserved these texts through so many invasions.
+- **The sarga in short.** Puruṣa is mainly for svabhāva. But if the prārabdha for meeting a Guru or for satsaṅga is not forming, do sādhanā for that too, and Bhagavān will open the way: much sādhana, much bhajana, much pūjā; keep saying "Rāma, Rāma" while walking about. Reflect on this — who knows when time will run out.
 
 ## Verse 2.5.32 { #2-5-32 }
 
