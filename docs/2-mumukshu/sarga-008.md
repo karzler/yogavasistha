@@ -362,6 +362,7 @@
 **Pointers for Reflection:**
 
 - **Powers from practice.** The yogic powers (सिद्धि) too are fruits of discipline. Patañjali lists them in the third chapter of the Yoga Sūtra, always as results of practice — and warns that they are obstacles to the final goal (3.37).
+- **Vasiṣṭha gives his own example.** It is very hard to give one's own example; the Lord does so in the Gītā: <span class="parallel">न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किंचन । नानवाप्तमवाप्तव्यं वर्त एव च कर्मणि</span> — *I have no duty in the three worlds, nothing unattained to attain, yet I go on acting* (3.22). Here Vasiṣṭha: "We too, Rāma, became munis by pauruṣa — not by recommendation; by pauruṣa alone we gained the power to move through the sky." The third saṅkalpa — of the Ātmā's infinitude — includes the first two: the attitude will be right, and he will already be a bhakta. A jñānī without bhakti is impossible, and bhakti without jñāna is incomplete — as one who has completed a master's degree has naturally passed the tenth class.
 
 ## Verse 2.8.22 { #2-8-22 }
 

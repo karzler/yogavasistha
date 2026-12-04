@@ -322,6 +322,7 @@
 **Pointers for Reflection:**
 
 - **The answer to Rāma's objection.** Accumulated karma is not abolished; it is shown to be one's own mind. There is no external fate — only oneself, in the form of habits.
+- **Daiva is karma; karma is mind; mind is consciousness — so daiva is not.** What is dear to Vedāntins: what you call prārabdha is your karma; karma is vṛtti; vṛtti rests on the Ātmā. Since nothing other than the Ātmā can be upon the Ātmā, the vṛtti only *appears*: from vṛtti the mind appears, from the mind karma, from karma prārabdha. What is there? Only the Ātmā. यदैवं तानि कर्माणि कर्म साधो मनो हि तत् — what is destiny was karma; karma is mind; मनो हि पुरुषः — the mind, resting on consciousness, is the person; and since nothing besides consciousness can stand, all of it is mithyā: तस्माद्दैवं नास्ति निश्चयः. When the mind itself is mithyā, the whole chain built on it — karma on mind, daiva on karma — is gone. (The Hindi editor of the printed edition sums up the whole sarga in one line: *to establish the mithyātva of daiva.*)
 
 ## Verse 2.9.19 { #2-9-19 }
 
@@ -357,6 +358,8 @@
 
 - **Six names, one thing.** The mind's wrong fixation (दुर्निश्चय) is the root. Correct it, and "fate" changes with it.
 - **Buddhist parallel:** the Abhidharma's careful analysis of mind (*citta*) and mental factors similarly shows that what we call self and fate are processes of mind.
+- **मनश्चित्तं वासना च कर्म दैवं च — all दुर्निश्चय.** Mind, citta, vāsanā, karma and daiva — in sequence — are all names of what cannot be firmly established: अनिर्वचनीय, inexplicable. Anirvacanīya is that whose effect is there but whose cause cannot be given; the world is like that. A false thing has no real cause; if the false had a real cause, the false would become true. This knowledge is the very fruit of the puruṣārtha spoken of in the previous chapters.
+- **Which matters most of the four? Vāsanā.** What appears as a situation — even a relationship — is the manifested form of some vāsanā of one's own: what was vṛtti has turned into ākṛti. If it gives one great authority, it is the fruit of some large vṛtti of one's own (see the reflection at the top of Sarga 2.6). **Vṛtti → kṛti → ākṛti**: from the ākṛti we usually produce vikṛti in the mind and fall back into vṛtti; if from the ākṛti we produce saṃskṛti, that very ākṛti becomes sādhanā.
 
 ## Verse 2.9.21 { #2-9-21 }
 
@@ -391,6 +394,7 @@
 **Pointers for Reflection:**
 
 - **A blessing.** Vasiṣṭha closes the argument with a wish for Rāma. The teaching is not a debate to win but a gift to give.
+- **Everything by puruṣakāra — "may it bring you good".** एवं पुरुषकारेण सर्वमेव रघूद्वह प्राप्यते — by this saṅkalpa everything is gained, and nothing by anything else: तस्मात्स शुभदोऽस्तु ते — so may it bring you good. Human birth is the result of mixed fruit — small and large vṛttis together; with only large vṛttis one would go to svarga, or to Brahmaloka for one who is to hear Vedānta.
 
 ## Verse 2.9.23 { #2-9-23 }
 
@@ -410,6 +414,7 @@
 
 - **Rāma's honest despair.** The argument has convinced his head; but he feels trapped by his own habits. This is the real question beneath all the theory.
 - **Arjuna's cry.** Rāma's word कृपण, "helpless, pitiable", is the very word Arjuna uses of himself: <span class="parallel">कार्पण्यदोषोपहतस्वभावः पृच्छामि त्वां धर्मसंमूढचेताः</span> — *my nature overcome by the flaw of helplessness, my mind confused about dharma, I ask you* (Gītā 2.7). Both princes stand at the same place: unable to act, asking their teacher. Arjuna's despair came from misplaced pity; Rāma's from misplaced detachment. Both are answered by a call to right action.
+- **Rāma's question.** "The net of past vāsanās directs me as it will; I stand helpless — कृपणः किं करोम्यहम् — what can I do?" How the vāsanā-wheel works is the next teaching. Meanwhile, find one's own sādhanā: one saṅkalpa — in karma-yoga, one attitude; in bhakti-yoga, one identity; in jñāna-yoga, *I am Brahman*. How to build that single saṅkalpa is the next topic.
 
 ## Verse 2.9.24 { #2-9-24 }
 

@@ -200,6 +200,7 @@
 **Pointers for Reflection:**
 
 - **Three sources.** Scripture, guru, self — the same three witnesses that confirmed Śuka (2.1.31–35). Each requires effort: study, service, reflection.
+- **Three sources of attainment.** शास्त्रतो गुरुतश्चैव स्वतश्चेति त्रिसिद्धयः — from śāstra, from the Guru, and from oneself (one's own manana and the rest): attainment comes in these three ways. Everywhere it is the form of puruṣārtha; daiva has no role here — sulking and waiting for "the right time" does nothing.
 
 ## Verse 2.7.12 { #2-7-12 }
 
@@ -218,6 +219,7 @@
 
 - **All scripture in one line.** Redirect the mind from harm to good. The Gītā: <span class="parallel">यतो यतो निश्चरति मनश्चञ्चलमस्थिरम् । ततस्ततो नियम्यैतदात्मन्येव वशं नयेत्</span> — *wherever the restless mind wanders, draw it back and bring it under the Self's control* (6.26).
 - **The Buddha's summary of all Buddhas' teaching:** *sabbapāpassa akaraṇaṃ kusalassa upasampadā sacittapariyodapanaṃ* — *not doing evil, doing good, purifying the mind* (Dhammapada 183).
+- **Move from aśubha to śubha.** Come out of the inauspicious, and take up the auspicious; begin doing śubha work.
 
 ## Verse 2.7.13 { #2-7-13 }
 
@@ -235,6 +237,8 @@
 **Pointers for Reflection:**
 
 - **श्रेयस्.** The truly good, as opposed to the merely pleasant (प्रेयस्). The Kaṭha: <span class="parallel">श्रेयश्च प्रेयश्च मनुष्यमेतस्तौ सम्परीत्य विविनक्ति धीरः</span> — *the good and the pleasant both come to a person; the wise one examines and separates them* (1.2.2).
+- **यच्छ्रेयो यदतुच्छं च — a very fine verse.** (Read य + अतुच्छम्: not tuccha, petty.) What is श्रेयस्, the best? That sukha from which no duḥkha emerges, no fear, no rebirth, no loss of peace, no mamatā, no sense of difference. Arjuna asked exactly this: <span class="parallel">यच्छ्रेयः स्यान्निश्चितं ब्रूहि तन्मे</span> (Gītā 2.7); <span class="parallel">यच्छ्रेय एतयोरेकं तन्मे ब्रूहि सुनिश्चितम्</span> (5.1) — "don't tell me the in-between; tell me the best." And the Kaṭha: <span class="parallel">श्रेयश्च प्रेयश्च मनुष्यमेतस्तौ सम्परीत्य विविनक्ति धीरः । श्रेयो हि धीरोऽभि प्रेयसो वृणीते प्रेयो मन्दो योगक्षेमाद्वृणीते</span> (1.2.2). अतुच्छ — not limited; अपायविवर्जित — without coming and going. तत्तदाचर यत्नेन — practise that with effort, पुत्र (son — the vocative), so the Gurus teach.
+- **Do not keep small goals.** How long will one get by with lollipops? "My only wish is to see my grandson married" — and then something else; "he went ahead and I fell behind; I do all the work and get no credit"; "I am so busy, so tired, I just hit the bed." तत् आचर — practise *that*. *Tiredness is the name of holding on to something small; relaxation is the name of settling in the higher and bigger Self.* Bodily tiredness goes with an hour or two of sleep and a glass of water. But mental exhaustion comes because one acts as an individual and not as a cosmic person — it is an obstruction to the flow of God. One sits for an hour and a half hearing of Bhagavān Rāma and does not feel tired; an hour of family complaints — a demanding relative, endless cooking — and one is worn out. Keep one's bhāva right on all three levels — at least master one: the attitude, the bhakta's identity, or *aham brahmāsmi*.
 
 ## Verse 2.7.14 { #2-7-14 }
 
@@ -252,6 +256,7 @@
 **Pointers for Reflection:**
 
 - **An affirmation to adopt.** Vasiṣṭha gives Rāma words to say to himself. What one repeats, one becomes (2.9.39).
+- **As the effort, so the fruit.** यथा यथा प्रयत्नो मे फलमाशु तथा तथा — as intense the saṅkalpa, so intense the fruit; little effort, little fruit; much effort, much. A limp saṅkalpa brings a limp fruit; sādhanā done "sometimes, somewhere, a little" brings what the weather report calls "light drizzle in the city" — a light drizzle of spirituality.
 
 ## Verse 2.7.15 { #2-7-15 }
 
@@ -269,6 +274,8 @@
 **Pointers for Reflection:**
 
 - **Fate as comfort.** Vasiṣṭha understands why people speak of fate: it softens pain. He does not mock the comfort; he refuses to let it become a philosophy of life.
+- **पौरुषाद्दृश्यते सिद्धिः पौरुषाद्धीमतां क्रमः — mark this.** By pauruṣa alone is siddhi seen — the siddhi "I am Brahman" — and this is the wise person's way of living.
+- **दैवमाश्वासनामात्रं दुःखे पेलवबुद्धिषु.** "My prārabdha is like this," say those of soft, tender intellect, weeping: for them daiva is only a consolation in sorrow.
 
 ## Verse 2.7.16 { #2-7-16 }
 
