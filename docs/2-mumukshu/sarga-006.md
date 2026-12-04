@@ -29,6 +29,12 @@
 
 - **The definition.** दैव = प्राक्पौरुष: "fate" is past effort. This single equation is the key to Sargas 4–9. Fate is not abolished; it is recognised as one's own.
 - **The Gītā holds both.** It names दैव as the fifth factor of action (18.14), and also says <span class="parallel">उद्धरेदात्मनात्मानम्</span> — *lift yourself by yourself* (6.5). Vasiṣṭha's teaching shows how they fit: the past (दैव) is real, but it is ours, and the present can lift us.
+- **Inner and outer wealth for the sādhaka.** A purely worldly person does not much need great peace or vairāgya: what he seeks is outer — wealth, family. When one becomes a sādhaka, one needs far more inner wealth — the six treasures, the four qualifications: great śraddhā, purity of mind, hope, freedom from pride, no krodha, no mātsarya, and mumukṣutva. And outwardly one needs a conducive environment: ample opportunity for satsaṅga; if the Guru is found, the Guru's love for a long time — the love of the world does not easily give way; a chance to stay near him and to hear a great deal (one or two years is very little). Hearing keeps one alert; one needs a support (आलम्बन). One cannot read and understand everything alone; laziness postpones even small tasks, and a text one does not understand is very hard to read alone. One needs like-minded people who do not disturb the mind, some solitude, no anxiety about money, a reasonably healthy body. *You need a lot of conduciveness in the situation, and a lot of qualification in the mind.*
+- **Deficiencies in svabhāva and in spiritual prārabdha.** Sitting down to sādhanā, one finds: there is ahaṅkāra in my mind, or krodha, or my situation has no peace. Some could not stay till the end, some came late — not because they wished to, but circumstances intervened; only one's own situation is truly known to oneself. So there is some deficiency in svabhāva and some in spiritual prārabdha. Chapters like these are rare: usually one hears that prārabdha does not change and nature does not change. Here Vasiṣṭha establishes pauruṣa very strongly. And the discourse speaks from experience: things that were not happening happened after some pauruṣa; things not understood came to be understood. This chapter gives new hope. Do not be fatalistic — "what has to happen will happen."
+- **The world is full of possibilities, and so is the mind.** The very lustful have been seen to become desireless, rogues to become saints, the poor to become rich. A girl who worked at the Gita Press in Gorakhpur could not find anyone to marry her because of her appearance; she went to Hanuman Prasad Poddar, who told her to do japa of Kṛṣṇa day and night. She did so with niṣṭhā for years, and her very face changed; then the same young men came to propose, and she no longer wished to marry. This is faith in the sādhu: what an ordinary person cannot see, the sādhu sees clearly. Much is possible here; one must know how to tap it, how to change. We sit with folded hands: "this cannot happen." Then make something right!
+- **Daiva and pauruṣa.** Two words will keep coming: **daiva** — prārabdha, together with one's present state of mind; and **pauruṣa** — what one does so that what is lacking in the mind goes, and the lack of spiritual opportunity in prārabdha (which is not long-lasting) goes too. Hold on to this.
+- **Material and spiritual puṇya.** There are two kinds of prārabdha: material and spiritual — the puṇya of objects (much money is also puṇya) and spiritual puṇya. One may have much material puṇya and no spiritual puṇya; or much spiritual and little material — like Sudāmā. Many combinations are possible. <span class="parallel">पुण्यस्य फलमिच्छन्ति पुण्यं नेच्छन्ति मानवाः । न पापफलमिच्छन्ति पापं कुर्वन्ति यत्नतः</span> — *people want the fruit of puṇya but not puṇya; they do not want the fruit of pāpa, yet commit pāpa with effort.* That will not do: one must work, give one's days to it, keep vigils, wear oneself out.
+- **Fruit against fruit.** Someone's wife had cancer, badly; a saint told him to write out the whole Rāmacaritamānasa by hand and keep saying "Rāma, Rāma" — and she recovered. The cancer was one fruit; the work done with this saṅkalpa made another; the two clashed. It is a matter of which is stronger. Another man was covered all over in itching black spots; a mahātmā told him: "you did not repay a debt in this life — so many lakhs. Now give it — to the poor, with interest." People think they are smart: they swallow someone's money and declare bankruptcy; the fruit of karma will not leave them. <span class="parallel">यथा धेनुसहस्रेषु वत्सो विन्दति मातरम् । तथा पूर्वकृतं कर्म कर्तारमनुगच्छति</span> — *as among a thousand cows a calf finds its own mother, so a deed done before follows its doer* (Mahābhārata). Wherever he is, the fruit finds him. And the new karma we are about to create will also count: if strong enough, its fruit will dominate the old.
 
 ## Verse 2.6.2 { #2-6-2 }
 
@@ -46,6 +52,8 @@
 **Pointers for Reflection:**
 
 - **Let fate mean effort.** Vasiṣṭha keeps the word but changes what it points to. Whatever comes to us is effort ripening — our own, earlier.
+- **यथा यथा प्रयत्नः — as the effort, so the fruit.** The greater the effort, the greater the fruit; this is called pauruṣa. The Gītā: <span class="parallel">पौरुषं नृषु</span> — *I am the manliness in men* (7.8).
+- **दैवं तु तदेव — daiva is just that.** When past pauruṣa is seen in the present, it is called daiva. What one calls prārabdha was karma; what one does now will in a while be called prārabdha.
 
 ## Verse 2.6.3 { #2-6-3 }
 
@@ -81,6 +89,8 @@
 **Pointers for Reflection:**
 
 - **The past is a child, the present a strong man.** The present has the advantage: it is alive, conscious and here. The past is only momentum.
+- **No daiva apart from past action.** प्राक्स्वकर्मेतराकारं दैवं नाम न विद्यते — "daiva" is only one's own past karma (and, the discourse adds, one's vṛttis). So present action can suppress past action, as a strong man can overpower a small boy. It is not that nothing can be done.
+- **The sack of chillies.** A sack is half full of chillies. How to make it sweet? Fill the rest of the sack to the brim with sugar: the taste will be of sugar, not of the bitter chillies. Do not put in a little sugar — some of it sinks down as the sack shakes; put in more than the chillies, in proportion: for half a kilo of chillies, a few kilos of sugar; for twenty kilos, ten grams will do nothing. The chillies are our bad karma and bad vṛttis; the sugar is satkarma. Do good deeds in abundance — give, speak lovingly to all, bow to all, give dakṣiṇā generously, not stingily — and the fruit of the bad is suspended. While the fruit of good karma is coming, do sādhanā and bhajana quickly — and be free before the sugar runs out. If the bad returns, increase the pauruṣa again.
 
 ## Verse 2.6.5 { #2-6-5 }
 
@@ -115,6 +125,7 @@
 **Pointers for Reflection:**
 
 - **Small greed, big loss.** Fatalism is comfortable: it lets one keep small pleasures and avoid hard work. The price is the whole of one's potential.
+- **Those who do not strive.** Vasiṣṭha piles up the adjectives: greedy for a little gain (लोभलवलम्पटाः), petty, crude, foolish, devoted to "fate" — those who do not strive by good pauruṣa to conquer their bad vṛttis and unfavourable prārabdha. "There is no Guru" — then do some japa, and the Guru will come. "There is no peace in my circumstances" — do something, and peace will come. It is possible. Hold this: तज्जयाय — *for the conquest* of bad vṛttis and unfavourable prārabdha.
 
 ## Verse 2.6.7 { #2-6-7 }
 
@@ -132,6 +143,8 @@
 **Pointers for Reflection:**
 
 - **Defeat explained.** Not fate, but a stronger effort — someone else's, or one's own past. Again the frame keeps everything within the realm of effort, and so within reach.
+- **If daiva destroys your effort, make a greater effort.** "I tried and nothing happened" — then daiva is very strong: wait for the time to pass; the wave is high now. But the verse adds: where daiva destroys what effort has done, know that a stronger pauruṣa is needed there — do more.
+- **Ātmadeva (Bhāgavata Māhātmya).** The brāhmaṇa Ātmadeva had no child; great yajñas did not help — it was not in his prārabdha; the cows he bought stopped giving milk, the trees he planted bore no fruit. A sannyāsī told him: "there is no child for you for seven births; come to sannyāsa." He refused — sannyāsa seemed dry — and threatened to give up his life; so the sannyāsī gave him a fruit for his wife, with his own saṅkalpa in it. His wife Dhundhulī, fearing the pains of pregnancy, fed it to a cow, and from the cow was born **Gokarṇa** — learned, in truth a form of that sannyāsī. Dhundhulī's own "son", Dhundhukārī, was really another's child, and caused Ātmadeva great suffering. At last Ātmadeva went to Gokarṇa, who taught him beautifully and told him to read the tenth skandha of the Bhāgavata; he left everything and was freed. Surrender and faith in the sannyāsī brought a great fruit that overpowered the prārabdha of no child; the fruit of not heeding the sannyāsī came too — a mixed fruit. He should not have spoken against sannyāsa; he should have asked for a good fruit that would bring more goodness within. Yet in the end, all was well.
 
 ## Verse 2.6.8 { #2-6-8 }
 
@@ -183,6 +196,8 @@
 **Pointers for Reflection:**
 
 - **The ram image again** (2.5.5). Repetition is the teacher's tool: Vasiṣṭha returns to key images until they become the student's own way of seeing.
+- **Two rams — the stronger wins in a moment.** One's effort on one side, prārabdha on the other. Do not say "nothing can be done"; we give up too quickly.
+- **Why good deeds need multiplying.** People do wrong with great intensity: in anger the mind does not wander; in kāma it does not wander; a shopkeeper counting money is completely focused; grooming one's hair, shaving — all intense. But in pūjā and good deeds the mind wanders, so their fruit is less. Hence the anuṣṭhāna of 1.25 lakh japa is to be done four times over in the Kali-yuga: the mind wanders, the fruit is reduced, and four times makes it equal.
 
 ## Verse 2.6.11 { #2-6-11 }
 
@@ -217,6 +232,8 @@
 **Pointers for Reflection:**
 
 - **The world as contest.** Vasiṣṭha speaks frankly of the struggle of life, as the Gītā speaks to Arjuna on a battlefield. The point is not violence but vigour: the passive are consumed.
+- **Teeth and food.** How much force do the teeth need? It depends on the food: soft food needs little; walnuts or a very hard laḍḍū need all one's strength. The food is daiva; the teeth are pauruṣa: as one grinds food with the teeth, so one grinds daiva with strong pauruṣa.
+- **Do something.** Do not sit hand on hand: "my luck is bad, everyone in the family dislikes me, I will leave and run away." Where will you run? Wherever you go there will be people — perhaps worse ones.
 
 ## Verse 2.6.13 { #2-6-13 }
 
@@ -251,6 +268,8 @@
 **Pointers for Reflection:**
 
 - **Fate is others' effort, unseen.** What is called luck — another's success, one's own setback — is often effort that went unseen. "Fate" is the name for causes one does not understand.
+- **शक्तस्य पौरुषं — mark this line.** For the capable, all is pauruṣa, whether its fruit is seen or yet unseen; the incapable call it "daiva" and do nothing: "when Bhagavān's grace comes, the japa will happen; the time has not come; everything happens in its time." A well-known sticker says: *no one gets anything before its time or beyond their fate.* The time has not come? Then make it come — you are not so powerless.
+- **Chhatrapati Śivājī.** When Aurangzeb imprisoned him at Agra, Śivājī let it be known that he was ill and was sending flowers and fruit to brāhmaṇas for pūjā in great baskets. The guards checked them for days. Then one day he arranged his bed to look as though he were asleep, and he and his son left Agra hidden in the baskets. Pursued by the army, he took the guise of a sādhu, went by way of Mathurā, and at last reached his own fort. That is a man of pauruṣa: he feels "I can change it" — not "I am trapped".
 
 ## Verse 2.6.15 { #2-6-15 }
 
@@ -319,6 +338,8 @@
 **Pointers for Reflection:**
 
 - **Not losing heart.** अनुद्वेग — steadiness without agitation. The decisive quality is not raw strength but endurance. The Gītā: <span class="parallel">दुःखेष्वनुद्विग्नमनाः</span> — *one whose mind is unshaken in sorrow* (2.56).
+- **ऐहिकः प्राक्तनं हन्ति — present effort kills the past.** And if the past is greater, it kills the present. Who wins? सर्वदा पौरुषस्पन्दः — the one whose effort never stops, and अनुद्वेगवान् — who is not shaken. Such people win. This is what was said before: one firm saṅkalpa, śraddhā, tapas, and continuity (सातत्य).
+- **Ambā and Śikhaṇḍī (Mahābhārata).** Bhīṣma carried off Ambā, Ambikā and Ambālikā for Vicitravīrya; Ambā loved King Śālva, so she was released — but Śālva refused her, having been humiliated before her. Bhīṣma, bound by his vow, would not marry her. She complained to Paraśurāma, who fought his disciple Bhīṣma until the devas intervened; still she got nothing. Then, with a single saṅkalpa — to bring about his death — she sat in the worship of Śiva. Śiva blessed her: not in this birth, but in the next. She was born as **Śikhaṇḍī**, and Bhīṣma, who had vowed not to fight a woman, would not raise his bow before her; with Arjuna behind her, he fell. That was her daiva — abducted, refused by all — overturned by pauruṣa: what even Paraśurāma could not do. There is great power in pauruṣa.
 
 ## Verse 2.6.19 { #2-6-19 }
 
@@ -353,6 +374,8 @@
 **Pointers for Reflection:**
 
 - **Even weather as effort.** Vasiṣṭha extends the frame to natural forces: they too are powers that act. The farmer who builds better defences prevails over the next storm.
+- **The cloud and the crop.** A crop is ripening, and a heavy downpour destroys it: as rain destroys the crop, so the stronger of the two destroys the other.
+- **Very strong prārabdha.** Sometimes there is no time even to think — an accident in a moment. That is अति प्रबल प्रारब्ध; nothing can be done then. The only way is to have done such good karma beforehand that it is kept in reserve for such times.
 
 ## Verse 2.6.21 { #2-6-21 }
 
@@ -389,6 +412,7 @@
 
 - **A reductio.** Death is the one thing none can prevent by worldly effort; if helplessness justified grief, we should mourn every day. Since that is absurd, grief over the impossible is absurd too.
 - **The Gītā:** <span class="parallel">जातस्य हि ध्रुवो मृत्युर्ध्रुवं जन्म मृतस्य च । तस्मादपरिहार्येऽर्थे न त्वं शोचितुमर्हसि</span> — *for the born, death is certain … so you should not grieve over the unavoidable* (2.27).
+- **Do not grieve where you are powerless.** यन्न शक्नोमि तस्यार्थे यदि दुःखं करोमि — where there is no capacity, what will grieving do? Do not grieve. Try again; if it did not happen in that place and time, make one more attempt — it takes time and effort for the old to be diluted.
 
 ## Verse 2.6.23 { #2-6-23 }
 
@@ -476,6 +500,7 @@
 
 - **Against passive dependence.** The target is the attitude "someone else decides everything for me, so I need do nothing." Verses 26–27 answer a well-known Mahābhārata verse (Vana Parva, in Draupadī's lament): <span class="parallel">अज्ञो जन्तुरनीशोऽयमात्मनः सुखदुःखयोः । ईश्वरप्रेरितो गच्छेत्स्वर्गं वा श्वभ्रमेव वा</span> — *this ignorant creature is not master of his joy and sorrow; driven by the Lord, he goes to heaven or to the pit.* Vasiṣṭha takes its words and turns them: such helplessness belongs to one who will not strive.
 - **And the Gītā?** Kṛṣṇa does say <span class="parallel">ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति</span> — *the Lord dwells in the heart of all beings* (18.61). But he ends with <span class="parallel">विमृश्यैतदशेषेण यथेच्छसि तथा कुरु</span> — *reflect on this fully, then do as you choose* (18.63). Surrender to God and responsible effort are not opposed; what Vasiṣṭha rejects is using God as an excuse for inertia.
+- **"Driven by Īśvara" — the man without effort.** Put effort in three places: dharma, faith in Īśvara, and Self-knowledge. With dharma purify the citta, remove ahaṅkāra, kāma and krodha — with great effort; "somewhere, sometimes, a little" will not do. "Swamiji, I get very depressed these days — even after satsaṅga, because I cannot remember any verse." But something was remembered; there is nothing to grieve in that. "Everything makes me sad." Then do japa, do pūjā, go to someone inspiring; pray. Do not panic. The one who does not set right even his small past karma by his own effort — अज्ञो जन्तुरनीशः — ignorant, a mere creature, without a master — goes to svarga or naraka "driven by Īśvara", ever dependent, like a beast. Such a person stands by the sea waiting for a wave to wet him rather than stepping into the water; then he goes to astrologers for gemstones, or searches the internet for remedies.
 
 ## Verse 2.6.28 { #2-6-28 }
 
@@ -493,6 +518,8 @@
 **Pointers for Reflection:**
 
 - **The lion again** (2.5.15). The image of the free seeker: dignified, powerful, unhurried. Freedom is not the escape of a frightened animal but the stride of a king.
+- **यस्तूदारचमत्कारः सदाचारविहारवान् — mark this.** The one who strives day and night, brilliantly (चमत्कार), not limply; who lives in sadācāra — he is dhārmika. Without dharma, all pūjā and pāṭha leak away. That is why, before pūjā, one remembers the Guru, mother and father, the pitṛs, the deities of the directions, and offers akṣata even for the bhūtas: *you are not one individual; you have a big family around you.* Do not be angry, do not speak ill of anyone — the fruit is lost. Such a one leaves the delusion of the world as a lion leaves its cage (मृगेन्द्र इव पञ्जरात्).
+- **Madhusūdana Sarasvatī.** A great scholar in Vārāṇasī, he asked for sannyāsa and was told first to write a commentary on the Gītā. One day he returned from bathing in the Gaṅgā to find an avadhūta sitting on his seat. He bowed and sat below. The avadhūta asked: "When you win a debate, are you happy? When someone argues too much, do you get irritated?" "A little." "Then you are still at the level of the antaḥkaraṇa; knowledge has not come; that purity is not there. Do japa of ॐ नमो भगवते वासुदेवाय until you have darśan of Kṛṣṇa." He did the anuṣṭhāna — three times, lakhs of japa — and nothing happened; he threw down the mālā. Someone offered to have him perfect a mantra of a spirit instead; he did that japa too, and the spirit did not come: it said his japa had made it burn. Then the avadhūta met him again: "Close your eyes. What do you see?" "Three black mountains, burning." "Your three anuṣṭhānas have burned up this much of your sañcita karma; one more mountain remains." Encouraged, he began a fourth — and before it was complete, Kṛṣṇa came. He became a great devotee of Kṛṣṇa and wrote the *Bhaktirasāyana*; a great Vedāntin and a great bhakta. That is उदारचमत्कार — magnanimous, not easily satisfied. "Nothing is happening; I don't find a Guru; there is no satsaṅga" — have you done anything for what is not coming? "One or two hours." Then the fruit to be overcome is large, and one or two hours fall short: increase the intensity — do the japa more deeply; call harder; pray harder.
 
 ## Verse 2.6.29 { #2-6-29 }
 
@@ -510,6 +537,7 @@
 **Pointers for Reflection:**
 
 - **Choose your company.** Fatalism is contagious. The Buddha advised avoiding fools: *na bhaje pāpake mitte* — *do not associate with bad friends* (Dhammapada 78). Company shapes effort.
+- **"Someone else makes me do it."** कश्चिन्मां प्रेरयत्येवम् — the ordinary person imagines: "someone makes me commit mistakes"; "the stars are against me — Mars is retrograde, Rāhu aspects it; the paṇḍit said this is a bad time." Others should keep away from such talk: it pours its own depression into them. Vasiṣṭha calls such a one अधम. The best example is Duryodhana: <span class="parallel">जानामि धर्मं न च मे प्रवृत्तिर्जानाम्यधर्मं न च मे निवृत्तिः । केनापि देवेन हृदि स्थितेन यथा नियुक्तोऽस्मि तथा करोमि</span> — *I know dharma, yet I am not drawn to it; I know adharma, yet I do not turn from it; as some god seated in my heart directs me, so I act.*
 
 ## Verse 2.6.30 { #2-6-30 }
 
@@ -527,6 +555,7 @@
 **Pointers for Reflection:**
 
 - **Action without likes and dislikes.** The Gītā: <span class="parallel">सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ । ततो युद्धाय युज्यस्व</span> — *treating alike pleasure and pain, gain and loss, victory and defeat, then engage in battle* (2.38).
+- **व्यवहारसहस्राणि … यथाशास्त्रं विहर्तव्यम् — mark this verse.** In the thousands of transactions of life, with their gains and losses, give up sukha-duḥkha and rāga-dveṣa, and act as śāstra teaches. "I have lost everything" — begin again. There is always scope to think rightly about a situation in the world: do not look at a thing from outside; look at which vṛtti formed in you. Do not hold on to "this gave me sukha", "I'm very upset with you". Keep putting effort in three places. An uncontrolled person cannot do upāsanā: he sits two minutes, gets up for a snack, sits again, checks the phone. Do not waste time. The greatest loss of anger is time: it does not come and go; it carries over — six or seven hours of a disturbed mind, a headache, medicine, sleep, a day lost.
 
 ## Verse 2.6.31 { #2-6-31 }
 
@@ -544,6 +573,7 @@
 **Pointers for Reflection:**
 
 - **The ocean keeps its shore.** The ocean is full of treasures because it does not overflow its bounds. मर्यादा (glossary) — keeping within limits — is not a restriction of greatness but its condition.
+- **One's own role, offered to Īśvara.** यथाशास्त्रमनुच्छिन्नां मर्यादां स्वाम् — whatever role Bhagavān has given, offer it to Īśvara; keep that one saṅkalpa: "as a mother, I will please Bhagavān." The karma-yogī's single saṅkalpa is to please Īśvara and so come out of all duties — asking something great of him. As a bhakta: "I will do pūjā, pāṭha, japa — for what? Bhagavān, give me Self-knowledge quickly; be pleased." All karma ends; one vṛtti is needed — the brahmākāra-vṛtti. In karma-yoga there are many vṛttis and many actions, but one attitude; in bhakti-yoga, one vṛtti, and vyavahāra reduced; in jñāna-yoga, knowledge of Īśvara's svarūpa, which Bhagavān himself will give. All the sādhanas are for this.
 
 ## Verse 2.6.32 { #2-6-32 }
 
@@ -561,6 +591,8 @@
 **Pointers for Reflection:**
 
 - **A definition.** Pauruṣa = one-pointed effort towards one's goal, governed by scripture. Three elements: focus, purpose, guidance.
+- **स्वार्थप्रापककार्यैकप्रयत्नपरता — mark this.** One effort only, directed to one's true end (स्वार्थ — knowledge, through śravaṇa, manana and the rest): that is called pauruṣa, and it is perfected by being governed by śāstra (शास्त्रयन्त्रिता).
+- **Do not give up.** See how much weight is given to this: you have the opportunity; do not sit down defeated so quickly. It can be set right. Even if prārabdha does not change, the mind will be set right. Work at it a little.
 
 ## Verse 2.6.33 { #2-6-33 }
 
