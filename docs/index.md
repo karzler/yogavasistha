@@ -1,6 +1,6 @@
 # योगवासिष्ठ — Yoga Vasiṣṭha
 
-*A verse-by-verse study: the Sanskrit text, word-by-word meanings, an English translation, and pointers for reflection.*
+*A verse-by-verse study: the Sanskrit text, word-by-word meanings, an English translation, and pointers for reflection — drawing also on the discourses of Swami Abhedananda (Chinmaya Mission South Africa).*
 
 ## What is the Yoga Vasiṣṭha?
 
@@ -115,12 +115,13 @@ It aims to:
 
 - **Keep the Sanskrit in view.** Every verse is given in Devanagari with its words in prose order and their meanings, so the translation can be checked word by word, and a reader can slowly learn to read the original.
 - **Read the text as scripture.** The pointers for reflection connect each verse to the Bhagavad Gītā and the Upaniṣads, quoted in Sanskrit, so that the Lord as student can be read beside the Lord as teacher. Where they shed light, Buddhist and Jaina teachings are added too — the Buddha's discourses, Śāntideva's *Bodhicaryāvatāra* (*The Way of the Bodhisattva*), and the Jaina sūtras — in keeping with the text's own synthesis.
+- **Learn from a living tradition.** Many of the pointers and reflection boxes draw on the Hindi discourses on the Yoga Vasiṣṭha given by **Swami Abhedananda** of **Chinmaya Mission South Africa**, in the teaching line of Pūjya Gurudev Swami Chinmayananda. His explanations of key words, his examples from daily life, and his guidance on sādhanā are presented here in English, impersonally, under the verses they explain. Any errors in rendering them are the site's, not his.
 - **Invite reflection, not replace it.** The pointers for reflection are not a finished commentary. They open doors: a key word to dwell on, a link to another verse, a question the verse raises, a parallel in the Gītā or the Upaniṣads. The reflection itself is left to the reader, because this text is meant to be contemplated, not only read.
 - **Make every verse reachable.** Each verse has its own link, everything is searchable, and it works on any device, so a single verse can be shared with a friend or a study group.
 - **Stay open.** The work is freely licensed, so it may be shared, quoted, corrected and built upon.
 - **Support study as practice.** The text itself teaches that freedom comes through विचार, inquiry. Reading slowly, word by word, is a form of that inquiry (स्वाध्याय).
 
-**How it is made.** The word-by-word meanings, translations and pointers are drafted from the Sanskrit with AI assistance and reviewed for accuracy. Mistakes are still possible, especially in long compounds; corrections are welcome through the repository's issues on GitHub.
+**How it is made.** The word-by-word meanings, translations and pointers are drafted from the Sanskrit with AI assistance and reviewed for accuracy; where a pointer follows Swami Abhedananda's discourses, it is drawn from notes of those talks. Mistakes are still possible, especially in long compounds; corrections are welcome through the repository's issues on GitHub.
 
 ## How to use this site
 

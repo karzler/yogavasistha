@@ -2,6 +2,8 @@
 
 **The Yoga Vasiṣṭha studied verse by verse: the Sanskrit text, word-by-word meanings, an English translation, and pointers for reflection.**
 
+Many of the pointers and reflection boxes draw on the discourses on the Yoga Vasiṣṭha by Swami Abhedananda of Chinmaya Mission South Africa.
+
 **Read it online:** https://yogavasistha.bhaktology.com/
 
 ---
