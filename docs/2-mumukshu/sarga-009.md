@@ -569,6 +569,38 @@
 - **The regress argument.** Consciousness cannot be produced by another consciousness without an infinite chain. So consciousness is self-luminous, the ultimate knower.
 - **The Bṛhadāraṇyaka:** <span class="parallel">न दृष्टेर्द्रष्टारं पश्येः … विज्ञातारमरे केन विजानीयात्</span> — *you cannot see the seer of seeing … by what could one know the knower?* (3.4.2, 2.4.14).
 
+!!! note "Reflections: the root vāsanā and its three branches"
+    **The inner controls the outer.** One sees the nose breathing; the heart, which one does not see, does the real work. Living outward in the world, attention seldom reaches what is within. The core level of the personality — which governs all of life: action, feeling, sukha and duḥkha, relationships, ambition, every interaction, every attitude — is what this sarga calls **vāsanā**.
+
+    **The root vāsanā: "I am incomplete".** One vāsanā supports all the others: the vāsanā of **apūrṇatā** — incompleteness — in oneself, together with the vāsanā that the jagat is real. Note: one can say "this is a book", "this is a person"; but sukha and duḥkha can never be pointed out as "this" (इदम्) — they are vṛttis. Their locus is this incomplete *aham*: in it the heaviest duḥkha and the greatest sukha are felt.
+
+    **No one can hurt one where one lacks nothing.** Sorrow can be given only in the direction where one has a sense of lacking. Two people have no money: one longs for it, one does not. Tell each, "You have no money." The first is hurt — a hidden wound has been scratched. The second says, "No, I don't" — for him "without money I am incomplete" was not a vṛtti, not a vāsanā. Duḥkha comes only from the area where *aham* feels a lack — not where the object is missing: Alexander and Napoleon had the whole world, and the lack remained. The object outside may be plentiful; the felt lack within is the vāsanā of *aham*.
+
+    **Aśubha and śubha, defined.** When one tries to fill this inner lack with things outside — that is **aśubha vāsanā**. When one fills it with jñāna and bhakti — that is **śubha vāsanā**. And in the end, the śubha vāsanā too is dropped (2.9.42).
+
+    **Three branches of aśubha vāsanā.** Broadly, all others are subsets of these:
+    1. **Sensual** — sukha from the contact of sense and object. <span class="parallel">विषयेन्द्रियसंयोगाद्यत्तदग्रेऽमृतोपमम् । परिणामे विषमिव तत्सुखं राजसं स्मृतम्</span> — *nectar at first, poison in the end* (Gītā 18.38). Whole markets and malls run on this one.
+    2. **Mama** — "mine": family, relations, house, qualifications, body, grandchildren — a long list.
+    3. **Ahaṅkāra** — being someone.
+
+    **Every duḥkha has one of these three causes.** All the times one has suffered — and they run to crores — either the senses did not get their object, or mamatā did not get its response, or no one made one's ahaṅkāra big. There is no other cause of duḥkha.
+    - *Mamatā's diet is very large.* It needs response: the one I love must love me, and not someone else as much; must stay near me, listen to me, think well of me, however bad I may be; pay attention day and night. *I should be a world for you.*
+    - *Ahaṅkāra is the strongest.* Wherever one is, "no one does this work as well as I"; if someone else does it well, one does not like it. One picks out something — family, taste, qualification — to place oneself above others in one's own mind, and rejects them. "I do so much and they don't value me; they neglect me" — clothes, jewellery, decoration, an antique for the drawing room, and no one praises it. The pain is right here.
+
+    **Four problems with aśubha vāsanā.**
+    1. **It cannot be fulfilled.** Not "unsatisfied" but *unsatisfiable*. Where there is much mamatā and ahaṅkāra, nothing one does will satisfy — the master scolded his cook daily; the day the cook made an excellent meal, he was angrier still: "If you could cook like this, why didn't you before?" So do not strain to please anyone: whoever is to be pleased will be pleased with a little. Otherwise one keeps enlarging a "demander" in one's life, and one day one is exhausted.
+    2. **Prārabdha always falls short.** Because it arises from forgetting Īśvara, it is ajñāna-based, and it asks for something that prārabdha can never match. Match vāsanā to prārabdha and one is happy. The wise way: as a tailor measures and cuts the cloth to the body, *tailor the vāsanā to the prārabdha*. Prārabdha cannot be tailored; vāsanā can. Prārabdha is erratic — plenty today, nothing tomorrow; a good room, then a poor one; attached bathroom, then detached; sometimes people who appreciate, sometimes no one.
+    3. **It involves.** One task leads to four, four to eight, eight to twenty; now one cannot go back — one is riding a tiger: get off, and it eats you. Find out who, in one's life, is the tiger one can no longer dismount. Much of what is labelled "duty" is this; drop it and people fall upon one: "You've changed." Then one misses the days when one did not have these involvements. Aṅgada said: *I can go to Laṅkā, but I cannot come back.*
+    4. **It brings the next birth** — and there the same things come again. There is no *iti* (the end — written at the close of a Sanskrit text) in it, only *ati* (excess).
+
+    **Śubha vāsanā is the opposite on each count.**
+    1. It depends not on the jagat but on vṛttis like japa, pūjā, dhyāna, satsaṅg — which one can bring up at any time: not situation-based but vṛtti-based, śraddhā-based. Japa, pūjā, pāṭha, satsaṅg, sevā — whenever one wishes. There is great control here, because "I" am not in it.
+    2. It depends not on prārabdha but on śraddhā, and it never runs short: śāstra never runs short, the Guru's presence never runs short, japa never runs short — no one ever planned ten mālās and found the mālā ran out after five. *Rāma-nāma kī lūṭa hai, lūṭa sake to lūṭa.* Finish the Gītā, and one finds one has not understood much of it; read it again — it is infinite; a thousand years would not be enough. Śāstra says <span class="parallel">नानुध्यायाद्बहूञ्छब्दान्</span> (Bṛhadāraṇyaka 4.4.21) — *do not dwell on many words* — but that is for one whose doubts and confusions are gone: when the illness has gone, the medicine is not needed. Rather, time runs short: śāstra, Guru and Bhagavān have so much to give that one cannot take it all. Prārabdha does not have everything: "I have been asking Bhagavān for so long to fulfil that wish."
+    3. Instead of involvement, **evolvement**. It does not multiply one into two into three; it takes one inward. It frees one from outer things, and so gives more time and space to be with oneself. Bihārī: *jyoṁ jyoṁ būḍai śyāma raṅga, tyoṁ tyoṁ ujjvala hoi* — the deeper one sinks into Kṛṣṇa's dark colour, the whiter and brighter one becomes.
+    4. It leads to mokṣa.
+
+    This is very important to understand, because it controls everything — eating, drinking, sleeping, waking, interacting, relating, planning.
+
 ## Verse 2.9.30 { #2-9-30 }
 
 <p class="shloka">
@@ -586,6 +618,8 @@
 
 - **The river image** — one of the most quoted verses of the Yoga Vasiṣṭha. One does not create the water; one directs it. Spiritual life is the patient work of digging channels.
 - **Patañjali:** <span class="parallel">अभ्यासवैराग्याभ्यां तन्निरोधः</span> — *by practice and dispassion they are restrained* (Yoga Sūtra 1.12). Vyāsa's commentary uses the same image: the river of the mind flows towards good or evil; dispassion closes one channel, practice opens the other.
+- **शुभाशुभाभ्यां मार्गाभ्यां वहन्ती वासनासरित् — mark this; very popular and important words.** A river flows within, with both śubha and aśubha vāsanās in it — and in most of us it is mixed: a vāsanā for japa and a little for bhoga; some surrender, and a mixture of ahaṅkāra; involving in some places, evolving in others; some things left to Bhagavān, some not; self-control in some areas, the senses uncontrolled in others. पौरुषेण प्रयत्नेन योजनीया शुभे पथि — try to take the śubha vāsanā alone.
+- **Why प्रयत्नेन.** One will fail; try again. "I have failed so many times I cannot try any more." Try again: every failure means the tapas was a little less, the saṅkalpa a little weak. One day one will win. पौरुष, as said before, is the single saṅkalpa (see the reflection at the top of Sarga 2.6).
 
 ## Verse 2.9.31 { #2-9-31 }
 
@@ -603,6 +637,11 @@
 **Pointers for Reflection:**
 
 - **Restated as a command** (cf. 2.7.12). Rāma is called "best of the strong" — he has strength; he must use it inwardly.
+- **A remedy for each level.** Remove the aśubha and bring the śubha — स्वं मनः पुरुषार्थेन बलेन. For problems at the level of the **senses**, a little saṅkalpa-śakti, will-power; for vāsanā at the level of the **mind** (mamatā), bhakti; for problems at the level of **ahaṅkāra**, jñāna. Hence Bhagavān Rāma's three vāsanās (see 2.9.27): renunciation of the jagat, mamatā in Śiva, and delight in the Ātmā — and nothing for food, drink, ambition, rule, authority, child, wife, parents or fame. For us, vāsanā whips everyone along like a horse: go out, go to a hotel, the same dal every day won't do, we need a change; a trip to the hills because it has rained; then to check on the child who sits quietly — the vāsanā makes one dance all day.
+- **The senses: sustenance, not pampering.** The vāsanā for dharma sets the senses right: the eye, the tongue, the ear, touch, do not need much. Sensory requirement is *for sustenance of the body, not for pampering the sense organs*. If a fan will do, no more is needed; and every extra need has to be maintained, so one must earn more and cannot get free. Self-control has its own ānanda: sitting straight when the body says "move" — "my āsana-siddhi: I won't move for three hours", as Patañjali teaches; a day without sweets, without spice, even without salt. The joy of conquering the senses is very great — poison at first, nectar in the end: <span class="parallel">यत्तदग्रे विषमिव परिणामेऽमृतोपमम् । तत्सुखं सात्त्विकं प्रोक्तमात्मबुद्धिप्रसादजम्</span> (Gītā 18.37) — *one feels "I have grown over something"*, and one's space enlarges. There should be a vāsanā to conquer the world — "I never oversleep."
+- **Mamatā: turn it to Īśvara.** Instead of phoning someone, sit before Bhagavān. Make an altar at home; when troubled or happy, sit before it — weep, laugh, play, adorn Him, do āratī, recite pāṭha to Him. The fulfilment that came from children and spouse now comes from there; when that sukha comes from Him, the wish to go elsewhere ends. Emotional needs are met by Bhagavān. Find out how many days one can live without emotional support from those closest — without phone calls — seven days, ten.
+- **Ahaṅkāra: make Brahman great.** The vāsanā to make oneself great becomes the vāsanā to know Brahman as the greatest, through satsaṅg and Self-knowledge. These three are vṛtti-based, and that vṛtti leads to knowledge of the Ātmā and frees.
+- **Deal with it — no need to finish it.** One does not have to finish the aśubha vāsanā; one deals with it, as with a difficult relative: explain, keep the relationship so that it stays controllable and manageable, give a little time, "Hari Om — see you soon".
 
 ## Verse 2.9.32 { #2-9-32 }
 
@@ -639,6 +678,7 @@
 
 - **Little by little.** The Gītā: <span class="parallel">शनैः शनैरुपरमेद्बुद्ध्या धृतिगृहीतया</span> — *little by little one should become still, with an intellect held by steadiness* (6.25).
 - **The child-mind.** Neither harsh nor indulgent — the way one raises a child. Śāntideva likewise says the mind must be guarded with care, like a wound in a crowd (Bodhicaryāvatāra 5.19).
+- **The spoiled child.** The citta is a बालक — and a spoiled one: given everything it asked for, it never learned to hear "no"; refused, it screams, lies down and kicks. समता सान्त्वनेनाशु न द्रागिति — द्राक् means fast: *don't expect fast change*; शनैः शनैः — slowly, slowly. <span class="parallel">शनैः शनैरुपरमेद्बुद्ध्या धृतिगृहीतया । आत्मसंस्थं मनः कृत्वा न किंचिदपि चिन्तयेत्</span> (Gītā 6.25). The saying: <span class="parallel">शनैः पन्थाः शनैः कन्था शनैः पर्वतलङ्घनम्</span> — walking, sewing, crossing a mountain — all slowly; so too mukti and bhakti. Eat slowly — only as much as one can chew. "Nothing happens for me" — go slowly: the moss of many births is not cleared in one. Coax the mind, with पौरुष and यत्न.
 
 ## Verse 2.9.34 { #2-9-34 }
 
@@ -656,6 +696,11 @@
 **Pointers for Reflection:**
 
 - **Practice made you; practice can remake you.** Whatever one is now, one became by repetition. The same method works in the other direction.
+- **शुभमद्य घनीकुरु — mark this.** वासनौघ — a collection of vāsanās; many, some very intense and unstable, which will express themselves no matter what: those are घनीकृत. Now make the śubha vāsanā so dense that the denseness of the aśubha goes. *This is in your hands.*
+- **What a dense vāsanā looks like.** Someone asked Caitanya Mahāprabhu whether he might take the Lord's name while bathing or in the toilet; he was told not to say it aloud. The next day he was seen holding his tongue — and Caitanya said, "the rule is not for you; you may take it." When the vāsanā for dhyāna is so dense that one says "I cannot break my dhyāna", "take my food and water, but don't take away my pūjā" — that is घनीभूत. People were warned not to speak of the Divine Mother before Śrī Rāmakṛṣṇa, for he would go into samādhi.
+- **Dense vāsanā needs no occasion.** Where a vāsanā is very strong, one goes into that area very quickly; where it is weak, it takes a long time — so the instructions to sit straight, close the eyes, watch the breath, are needed because the vāsanā for dhyāna is weak. (If the mind merges into prāṇa, one goes into deep sleep; if prāṇa merges into the mind, into samādhi.) The kāmī needs no special environment — a picture is enough; the angry person flares at a glance: there is gunpowder inside; a spark and it explodes. Coal has to be fanned and coaxed because its tendency is not to burn at once. With a weak vāsanā for dhyāna, any small reason will do — a mosquito, the heat. When Kṛṣṇa played the flute in the rāsa-līlā (Bhāgavata 10.29), the gopīs ran as they were — one leaving the milking, one the cooking, one with collyrium in one eye only, one half-dressed — because the Kṛṣṇa-vāsanā was so dense. As a mother hears someone speak of her child abroad and is absorbed at once, perhaps in tears.
+- **Hold on to the original words.** These meanings do not come out openly in translation; the Sanskrit words have their own power. घनीकुरु — *make it intense*.
+- **Make each practice dense.** The japa-vāsanā — japa with dhyāna. The pūjā-vāsanā — not glancing at the clock. The pāṭha-vāsanā — "the same Sundarakāṇḍa again?" is the mistake: recite it *to* Hanumān-jī, to one's iṣṭa; watch His face — did He smile? It is mantra, not just words and meaning. Jagadguru Rāmabhadrācārya is said to have recited the Rāmacaritamānasa some eight thousand times. A tired reading with the eyes only is not intense. When there are many vāsanās, one is never intense; intense in one thing, the dense śubha vāsanā cuts the dense aśubha. *Intense alone can tackle the intense.*
 
 ## Verse 2.9.35 { #2-9-35 }
 
@@ -690,6 +735,8 @@
 **Pointers for Reflection:**
 
 - **Every moment counts.** Habits are forming right now, whether we choose them or not. The only question is which.
+- **अभ्यासवशतः — mark this.** Your vāsanā will become dense through practice; one becomes more focused; what one does with focus over a long time slowly becomes a tendency. So शुभाभ्यासमुपाहर — practise the good.
+- **Sādhanā is not ānanda-pradhāna.** "I don't enjoy it" is not a criterion. Sādhanā is *śraddhā-pradhāna, āvṛtti-pradhāna* (repetition) and *kartavya-pradhāna*: the Guru has said it, so it is to be done, liked or not. Ānanda comes later. Taking medicine is not ānanda-pradhāna but doctor-pradhāna: bitter or not, one takes it. *A treatment is going on; it is not indulgence.*
 
 ## Verse 2.9.37 { #2-9-37 }
 
@@ -724,6 +771,7 @@
 **Pointers for Reflection:**
 
 - **When in doubt, do good.** One need not diagnose oneself perfectly first. Good practice is never wasted. The Gītā: <span class="parallel">न हि कल्याणकृत्कश्चिद्दुर्गतिं तात गच्छति</span> — *no one who does good, dear one, comes to a bad end* (6.40). Kṛṣṇa too calls Arjuna तात here.
+- **Doubt will come; do it forcefully.** संदिग्धायामपि — at first there will be doubt: "the mind does not settle in japa; is this the right mantra?" भृशम् — do it with force. अस्यां वासनावृद्धौ शुभाद्दोषो न कश्चन — there is no harm at all in increasing the śubha vāsanā, because it brings **niṣkāmatā, nirahaṅkāratā, niḥsaṅgatā, nirdvandvatā** — and even the satisfaction of completing something.
 
 ## Verse 2.9.39 { #2-9-39 }
 
@@ -742,6 +790,10 @@
 
 - **You become what you practise.** The Chāndogya: <span class="parallel">यथाक्रतुरस्मिँल्लोके पुरुषो भवति तथेतः प्रेत्य भवति</span> — *as a person's resolve is in this world, so he becomes on departing* (3.14.1).
 - **The Buddha:** *yaññadeva bhikkhave bhikkhu bahulam anuvitakketi … tathā tathā nati hoti cetaso* — *whatever one frequently thinks about, that becomes the inclination of the mind* (Majjhima Nikāya 19).
+- **यद्यदभ्यस्यते लोके तन्मयेनैव भूयते — mark this.** (Gurudev used to quote it.) As one practises, so one becomes. *Abhyāsa* means: there is the "I" one now takes oneself to be, and there is another "I" that śāstra gives; abhyāsa is removing the distance between them — *forcing myself to remember the "I" that scripture is giving me*. One does not merely say "Śrī Rāma jaya Rāma jaya jaya Rāma": with it goes "I am Rāma's". One does not merely say "oṁ namo bhagavate vāsudevāya": with it goes "I am Kṛṣṇa's". *It is reducing the distance between what I think I am and what the Bhāgavata, the Rāmāyaṇa, tells me I am.* आकुमारम् — from a child to the wise, this is seen: tell a child "from today your name is Ramesh", and in time he simply is Ramesh. संदेहवर्जितम् — do not doubt.
+- **Doing sādhanā and being in sādhanā.** Cleaning a house is one thing — an hour's process; keeping it clean is another — wiping the spilt tea at once, not "later". Doing sādhanā is intensely making a one-to-one vṛtti of God for a time; being in sādhanā is being aware of one main thought all day and night, even while dealing with the world — a drone (*śruti*) set within: *asaṅgo'ham, asaṅgo'ham*, again and again. One need not say it aloud; because sādhanā was done, a mood has formed — a string inside keeps sounding, as a film song heard at a crossroads is still being hummed at home. When one thought is held day and night, that vāsanā becomes firm.
+- **Only two options.** Either *accept* that one is Bhagavān's bhakta, or *know* that one is the seer. There is no third sādhanā. Mother, father, brother, sister, son, daughter — related through Rāma: given by Bhagavān to be worshipped; the Mission, the āśrama's work — given for His worship.
+- **Without the drone, ahaṅkāra's drone plays.** If one does not sit and tune for a while, the drone of ahaṅkāra starts — "no one understands the work I do; I am fed up with this person; I don't know how long this prārabdha will last; I'll go away myself; I have borne it for years; even stone is softer than these people" — running all day, even while eating. So sitting for sādhanā is essential, even half an hour: *it is tuning time*. Make-up needs a foundation; a canvas is primed before painting; *sādhanā is not a part-time job*. Powder, scent and sandal are useless without a bath; after a bath, even with nothing applied, one feels fresh — exclusive time given to the body. Sitting sādhanā is that exclusive time.
 
 ## Verse 2.9.40 { #2-9-40 }
 
@@ -759,7 +811,7 @@
 **Pointers for Reflection:**
 
 - **The practical summary.** Good tendencies, strong effort, mastered senses.
-- **Reading note.** The first words are corrupt in the online text (यूभासना युक्त…, पोरुष); read as शुभवासनया युक्त… पौरुष, in keeping with the surrounding verses.
+- **भव भूतये — become fit for mokṣa.** भूति here means mokṣa: for its sake be endowed with śubha vāsanā; परं पौरुषमाश्रित्य — rest on that supreme pauruṣa; and the five senses will be conquered of themselves.
 
 ## Verse 2.9.41 { #2-9-41 }
 
@@ -777,6 +829,7 @@
 **Pointers for Reflection:**
 
 - **Scaffolding.** Until one sees for oneself, one relies on those who have seen. Rules are a support for the unripe mind. The Gītā: <span class="parallel">तस्माच्छास्त्रं प्रमाणं ते</span> — *therefore let scripture be your authority* (16.24).
+- **Till when?** One who has not begun asks "till when?" अव्युत्पन्नमनाः — while understanding has not yet dawned, यावत् भवान् अज्ञाततत्पदः — until you have known that state, the Self — गुरुशास्त्रप्रमाणैः निर्णीतं तावदाचर — stay with what the Guru and śāstra have determined; decide with them, practise with them, hold the support (ālambana). Without the Guru one becomes lazy: report to him; one needs some correction now and then.
 
 ## Verse 2.9.42 { #2-9-42 }
 
@@ -795,6 +848,7 @@
 
 - **Even the good is left behind.** Good habits are a raft to cross the river; once across, one does not carry the raft. This is the Buddha's own simile: *kullūpamo mayā bhikkhave dhammo desito nittharaṇatthāya no gahaṇatthāya* — *the teaching is like a raft, for crossing over, not for holding on to* (Majjhima Nikāya 22).
 - **The Gītā:** <span class="parallel">बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते</span> — *one joined to wisdom leaves behind both good and bad deeds here* (2.50).
+- **शुभोऽप्यसौ त्वया त्याज्यः — mark this; one will hardly find this said anywhere.** Drop even the śubha vāsanā — but only when the kaṣāyas (rāga and dveṣa) are ripened and gone, one is free of duḥkha, and the Reality is known: पक्वकषायेण विज्ञातवस्तुना निराधिना. Do not drop it at the start. Some, in the name of Vedānta, drop it at once: "what pūjā, what pāṭha — all is Ātmā!" — while kāma and krodha, which a thousand attempts did not drop, remain. That is laziness under the pretext of Vedānta: no faith, no tapas, and body-identification still strong.
 
 ## Verse 2.9.43 { #2-9-43 }
 
@@ -813,3 +867,4 @@
 
 - **Two stages.** First follow the good; then let go even of the good and simply be. This sums up the whole spiritual path: discipline, then freedom from discipline.
 - **साधु तिष्ठ — abide well.** The last word is not "do" but "stand", "remain". Effort ends in rest.
+- **The road map.** When all the mind's distortions are gone, give up those vāsanās too, अधिगमय पदं सदा विशोकम् — abide in the sorrowless state, the Ātmā — and तदनु तदप्यवमुच्य साधु तिष्ठ — remain as the Ātmā, the kūṭastha. *This is your road map for sādhanā* — very important; taken seriously, it brings great benefit.
