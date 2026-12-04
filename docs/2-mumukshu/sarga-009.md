@@ -434,6 +434,46 @@
 
 - **The trap is the door.** Because the past is only tendency, it can be changed by present effort. The very thing Rāma fears — that his habits drive him — is what makes effort meaningful.
 
+!!! note "Reflections: mānanā and jānanā — śubha and aśubha vāsanā"
+    Verses 2.9.25–2.9.30 divide vāsanā into śubha and aśubha. The discourse defines the two exactly, starting from duḥkha.
+
+    **Duḥkha is a mithyā belief being contradicted.** Vedānta says again and again: duḥkha is not in the situation; it comes when some mithyā belief (मान्यता) of one's own is cut. Had the belief been true, it could not have been cut. "This is a watch" — no one can contradict that. "This watch is *mine*" — that can be cut: if it is stolen, the "mine" goes, and that brings duḥkha. Whatever is mithyā has this nature: sooner or later it is sublated (बाधित). What is true is unsublatable — अबाधितत्वं सत्यत्वम्.
+
+    **The sādhanā.** When duḥkha comes — and it will, over some issue — instead of only suffering, find out: *which belief of mine was cut today? Which notion of my mind has been contradicted?* Be brutally honest with oneself. This need not be said to anyone; it is a sādhanā for oneself, as a seeker of truth.
+
+    **Two kinds of belief.** One can be cut, one cannot. The belief that cannot be cut is called **śubha vāsanā**; the one that can be cut is **aśubha vāsanā**.
+
+    **Mānanā and jānanā.** To *know* (जानना) is always through a pramāṇa. "There is smoke outside." — "How do you know?" — "I saw it": the eye was the pramāṇa. What is not established by any pramāṇa is called false: "someone is outside" — one goes, no one is there — "I *felt* there was someone"; a feeling has no value as proof. Duḥkha, too, is not established by any pramāṇa. And note: knowledge of a thing is the same for everyone who uses the pramāṇa — the sun shines for all; milk, of cow or goat, is white for everyone. Knowledge does not vary: the definition of a pramāṇa is that what it gives is **असंदिग्ध** (free of doubt), **अनधिगत** (not already known) and **अबाधित** (never contradicted). Where one's "knowledge" of something keeps changing, it is not knowledge but belief (मानना); and where there is belief, there is vāsanā, not pramāṇa. So there are two areas — pramāṇa and vāsanā — and vāsanā has two areas, śubha and aśubha. Most of life's interaction is with this second area.
+
+    **Belief has a place.** A bhajan line says: *Guru brahma-rūpa jāno, Śiva kā svarūpa māno* — *know* the Guru as Brahman, *accept* him as Śiva. Brahma-rūpa must be known, through jñāna; Śiva-rūpa can be accepted even without jñāna. In school mathematics one begins, "Let the number of mangoes be *x*" — a hypothesis — builds the equation, and reaches the answer. Much is unknown at first: one goes to an āśrama and accepts that the Guru is Bhagavān; one is given a śālagrāma and accepts it as Bhagavān; the mantra is Bhagavān, accepted, and japa begins; śāstra is Bhagavān, accepted; Bhagavān Kṛṣṇa's avatāra, accepted. Without some acceptance there would be no movement at all — not even the inclination to come and listen. Listening, the belief is either confirmed or not; if not, continuing is hard. This holds of every relationship.
+
+    **But "the seer is infinite" is to be known, not accepted.** For that a pramāṇa comes. If one only *accepts* it, it becomes ahaṅgraha-upāsanā — meditating on oneself as Brahman — and such people go to Brahmaloka: <span class="parallel">ते ब्रह्मलोकेषु परान्तकाले परामृताः परिमुच्यन्ति सर्वे</span> (Muṇḍaka 3.2.6).
+
+    **"I am a human being" is a belief.** It is not proven. *Aham* cannot be human, because humanness is seen and *aham* is the seer. This belief gets contradicted: the body will remain one day and the jīva will not. Even leaving the Ātmā aside — even if one holds oneself to be a jīva, as the Gītā concedes after teaching the Ātmā's freedom: <span class="parallel">अथ चैनं नित्यजातं नित्यं वा मन्यसे मृतम्</span> … <span class="parallel">जातस्य हि ध्रुवो मृत्युः</span> (2.26–2.27) — the jīva still cannot be the body, for it leaves the body; it cannot be tall, dark, fair. Every wrong belief takes great effort to maintain: one who is not beautiful must work to look beautiful; one who is not intelligent must work to appear intelligent.
+
+    **Śubha vāsanā turns into knowledge.** A vāsanā that later turns into jñāna is śubha. "Gāyatrī japa brings radiance and clarity" — accepted. Nothing seemed to change; a mahātmā asked, "How many mālās?" — "One." — "What will one do? At least ten, in one āsana, without moving." Thirty mālās at one sitting, and all the agitation went; the mind was seen as separate. What was accepted about Gāyatrī turned into knowledge.
+
+    **Aśubha vāsanā: cut, and still held.** The strange thing: the belief is cut, it gives duḥkha, and still one does not let it go. The world says, "I am nothing to you; don't run after me" — and one keeps following. The world says, "You are not so great" — and one still feels great. *That is called saṃsāra*: one whose false belief keeps getting cut, who keeps suffering, and cannot drop it. That is aśubha vāsanā. The sādhaka — Gurudev called him a hero — sees that a vāsanā is hurting him and says, "Dismiss it." He is not dry: the greater the sādhaka, the greater the premī.
+
+    **Three interactions.** One interacts in three places — with the jagat, with Īśvara, and with oneself. Īśvara one meets constantly: as the giver of karmaphala whenever one acts, and as the **antaryāmī** within, who comments on every act. "Late again — you meant to rise at four; it is two minutes past six; at least get up now." And after a good act: "the japa was good; you sat straight in class today despite the pain; you did pāṭha and pūjā early — finish the remaining japa before evening." This is why **glāni** (remorse) arises — an immediate fruit, after an act or thought that Īśvara did not want. Animals have no glāni. No scripture is needed for it: it is inbuilt, as a baby monkey clings to its mother untaught. One who smokes his first cigarette under pressure feels glāni, hides it from his parents, and is left with a natural sadness; by the fifth, he has practised not hearing the inner reproach. That antaryāmī makes a mahātmā: in the worldly person its voice is very faint; in the mahātmā it is loud, and he does not override it — "with what face will I meet Him within?" When Īśvara within is pleased, He opens Himself (निरावरण) — as one opens one's heart to someone one is happy with and closes up to someone one is not. Mahātmās do not speak from reading: Svāmī Karpātrī-jī, a great scholar, said he became learned not by study but by the grace of Īśvara and Bhagavatī — by upāsanā; he did four hours of stotras daily and the Saptaśatī pāṭha with saṃpuṭa in śīrṣāsana. *Whoever has least suppressed the antaryāmī* — that is tuning; one must sensitise oneself. Those who live with a Guru learn what he would and would not like; no one outside will correct one day and night, for they see only a small part of one's twenty-four hours. Only when the Guru is established (प्राण-प्रतिष्ठा) in the heart does sādhanā go well; without Guru-bhakti, Īśvara-bhakti does not grow much. In śubha vāsanā one has a happy, positive, inspiring interaction with Īśvara, and to such a one He readily shows whether a thing will happen or not — which is why people ask sādhus to touch their plans, and not someone who has beaten down his antaryāmī until he is confused about everything.
+
+    **Who is the jīva?** One who knows none of the three: <span class="parallel">माया ईस न आपु कहुँ जान कहिअ सो जीव</span> (Rāmacaritamānasa, Araṇyakāṇḍa 15). What is not known but must be dealt with, one begins by accepting. If the belief proves right, it is śubha vāsanā; if it is cut — today, or later — it is aśubha.
+
+    **Test each belief.**
+    - "This is my brother" — will be cut, and will make one weep. "My husband", "my wife", "my son" — will be cut.
+    - "This child is Bhagavān's; He has given him to me for a few days, to make him good and return him" — will not be cut.
+    - "I am Bhagavān's and no one else's" — will not be cut. "Bhagavān is mine" — will not be cut. "I am very small before Bhagavān and before all" — will not be cut. "I know very little" — will not be cut.
+    - "You should give me respect" — will be cut.
+
+    Sit quietly some day and check: will this belief be cut, or not? — the beliefs one accepts so easily.
+
+    **Checking the claim — "duḥkha is a contradicted belief".**
+    - *Claim:* duḥkha does not come from the situation; it comes when a mithyā belief is contradicted.
+    - *Reasoning it out:* the same event — a watch stolen — brings duḥkha to the one who held "mine" and none to the passer-by. The event is the same; the difference is the belief. And where the belief is true ("this is a watch"), no event can cut it, and no duḥkha arises from it.
+    - *Seeing it:* take the last time duḥkha arose. Ask what one expected or assumed — "he should listen to me", "I deserve better" — and see whether the duḥkha is exactly the size of that assumption.
+    - *So:* duḥkha is a signal pointing to a belief, not a verdict on life.
+    - *What can and cannot be checked:* that a given duḥkha traces to a given belief can be checked directly, each time. That *all* duḥkha is of this kind is checked case by case, not at once.
+
 ## Verse 2.9.25 { #2-9-25 }
 
 <p class="shloka">
@@ -450,6 +490,7 @@
 **Pointers for Reflection:**
 
 - **An honest inventory.** Every being carries both kinds. The task is to know which is active now.
+- **Not for the jñānī.** This division is for one who still has to accept: the jñānī does not need to "let it be *x*"; he has known the number. His old vāsanās may remain, but they are sublated and do not trouble him. ते — *in you*: Vasiṣṭha addresses Rāma. Accept that both kinds are in oneself.
 
 ## Verse 2.9.26 { #2-9-26 }
 
@@ -467,6 +508,7 @@
 **Pointers for Reflection:**
 
 - **Ride the good current.** Where good tendencies flow, follow them. Effort here means cooperation, not struggle.
+- **One śubha vāsanā brings the next — क्रमेण.** Śubha vāsanās are a family. A vāsanā that "the Rāmāyaṇa is very good" leads to a saint, from the wish to know what is in it; that leads to wanting to hear; hearing, to the wish to serve; sevā brings anugraha, grace; grace brings jñāna; and jñāna frees. That is तत्क्रमेण — step by step — to शाश्वतं पदम्, the lasting state called earlier the supreme puruṣārtha, the infinite. A śubha vāsanā does not leave one where one is. Many come to satsaṅg by chance — a flyer, a parent's suggestion, scrolling — and one thing led to the next; it did not stop there.
 
 ## Verse 2.9.27 { #2-9-27 }
 
@@ -484,6 +526,12 @@
 **Pointers for Reflection:**
 
 - **Resist the bad current.** Where bad tendencies pull, swim against them. Effort here means struggle. Wisdom is knowing which situation one is in.
+- **Aśubha vāsanā throws one into saṅkaṭa.** In the discourse's gloss, saṅkaṭa is where one is thoroughly cut. Note: prārabdha is one thing, vāsanā another. An aśubha vāsanā is "this is *mine*"; where there is "mine", one wants control — "you never listen to me". So the two great areas of suffering are spouse and children, where vāsanā is greatest; parents rarely cause it, because one has accepted them as they are — "he scolds; that is his nature". After a disappointment one says, "I suffered so much from him." No — one's aśubha vāsanā made one suffer. This does not mean "everything is my fault"; it means that where duḥkha is felt, there and of that is the duḥkha.
+- **It cuts slowly.** One aśubha vāsanā brings another; it is never fulfilled; it gets cut, and it cuts by giving duḥkha — not in one stroke but slowly, like a saw: disappointment, then anger, then tears.
+- **जेतव्यो भवता बलात् — conquer it by force.** Conquer aśubha vāsanā with śubha vāsanā. The force is in the vṛtti, not the body: spirituality needs no six-pack — Aṣṭāvakra was bent in eight places, and Janaka bowed to him. The hero stops a vṛtti of the citta and brings another in its place: removes the vṛtti of kāma as easily as one puts down a watch. The more ahaṅkāra, the less one can remove a vṛtti.
+- **Bhagavān Rāma's three vāsanās.** The renunciation of the world, mamatā towards Śiva, and Self-knowledge — and nothing else. With only these, where can duḥkha come from? All three are verifiable; no one can cut them. In the forest for fourteen years he slept on the ground, smiling; ate fruit from his hands; when Lakṣmaṇa was late with the fruit he sat quietly, without anger; drank water from cupped hands; wore bark that Lakṣmaṇa tied for him — and the smile was the same. No vāsanā to dress well, eat well, be honoured, meet his parents, be king. Even at the bow, he did not say "let me break it"; when the kings failed and others laughed, he alone did not, his eyes resting on his Guru's feet. In the discourse's words, he did no "great deed" — the greatest deed was having no vāsanā. He came to show the jīva: *you too should live like this.* Who can give duḥkha to one who is free of vāsanā? "I want nothing from you — so what duḥkha can you give me?"
+- **Rāvaṇa's vāsanās.** Not only for a woman — above all for ahaṅkāra and honour. Sītā said a little thing: <span class="parallel">सुनु दसमुख खद्योत प्रकासा । कबहुँ कि नलिनी करइ बिकासा ॥</span> — *listen, ten-headed one: can a firefly's light ever make the lotus bloom?* (Sundarakāṇḍa). Called a firefly, his kāma was gone at that moment; he raised his sword, and Mandodarī held him back. Vāsanā for honour, for women, for food, for victory, for making everyone look up to him — he had built every cause of duḥkha within, and all of them were cut. At Kailāsa, lifting the mountain, Śiva pressed it down with his toe and Rāvaṇa's arm stayed crushed until his Śiva-tāṇḍava-stotra pleased Śiva.
+- **The practice.** Apply a little force and bring a śubha vāsanā: "Bhagavān has given me my husband, my wife, as a gift; I will serve them and return them to Him. Nothing is mine; this house is Bhagavān's; these clothes are Bhagavān's. Whatever good is in me is Bhagavān's; the faults may be mine" — <span class="parallel">गुन तुम्हार समुझइ निज दोसा</span> (Rāmacaritamānasa, Ayodhyākāṇḍa). This is the intelligent, mature way: it removes from the mind the cause of being disturbed.
 
 ## Verse 2.9.28 { #2-9-28 }
 
